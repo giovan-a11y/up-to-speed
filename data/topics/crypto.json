@@ -1,10 +1,10 @@
 {
   "slug": "crypto",
   "refresh": "weekly",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "topic": "Crypto",
   "category": "Money",
-  "asOf": "16 Nov 2026",
+  "asOf": "23 Nov 2026",
   "tagline": "Bitcoin, wild price swings, and Hong Kong's push to be a crypto hub.",
   "why": "Crypto went from a niche internet experiment to something Wall Street, governments and your colleagues talk about. Bitcoin is now held by ETFs and companies, stablecoins are being regulated, and Hong Kong has positioned itself as a licensed crypto hub. It's polarising: some see the future of money, others a casino. Knowing the basics lets you join in without being lost or preachy.",
   "essentials": [
@@ -193,28 +193,28 @@
   ],
   "now": [
     {
-      "headline": "Bitcoin slides toward US$62k",
-      "detail": "Bitcoin hit a three-month low of about US$62,080 on 15 November, down roughly 15% in a week, before bouncing to around US$65,000."
+      "headline": "Bitcoin hits a two-year low",
+      "detail": "Bitcoin crashed to about US$55,640, its lowest in two years, before a Sunday relief rally took it back above US$61,000. It was trading around US$60,700 on 22 November."
     },
     {
-      "headline": "ETF money is leaving",
-      "detail": "US spot Bitcoin ETFs saw about US$1.91 billion of outflows over seven straight sessions from 5 to 13 November, per Farside Investors."
+      "headline": "A brutal November",
+      "detail": "Bitcoin is down about 22% this month and more than 30% this year, with a seventh straight weekly fall."
     },
     {
-      "headline": "A liquidation wave",
-      "detail": "About US$1.96 billion of leveraged crypto bets were wiped out in 24 hours, around US$750 million of them in Bitcoin and mostly longs."
+      "headline": "Half a trillion gone",
+      "detail": "The total crypto market has shrunk from over US$2.7 trillion on 1 November to about US$2.14 trillion."
     },
     {
-      "headline": "Altcoins hit harder",
-      "detail": "Ether is down to about US$1,790, Solana about US$70, and XRP has slipped below US$1."
+      "headline": "Altcoins slump",
+      "detail": "Ether slid below US$1,550 on 21 November before bouncing to about US$1,715; XRP dipped to US$0.86 and has been mostly under US$1 since 14 November."
     },
     {
-      "headline": "Rate-hike fears",
-      "detail": "Hot October inflation (CPI +0.4% on the month), a 10-year Treasury yield above 5% and a likely Fed hike in December are hitting crypto hardest."
+      "headline": "Stocks drag it down",
+      "detail": "A tech sell-off that gave the Nasdaq its worst week since 2020, plus an almost certain Fed hike in December, have hit risky assets hardest."
     },
     {
-      "headline": "Levels to watch",
-      "detail": "Glassnode flags a cluster of liquidations around US$60,000-62,000; below that, June's low of about US$58,559 is the floor traders talk about."
+      "headline": "What traders watch",
+      "detail": "After breaking below the US$58,000-62,000 zone, some, like Arthur Hayes, talk about US$50,000 if the Nasdaq keeps sliding."
     }
   ],
   "local": [
@@ -395,62 +395,62 @@
       "explain": "Launched in 2015."
     },
     {
-      "q": "Roughly how low did Bitcoin fall on 15 November 2026?",
+      "q": "Roughly how low did Bitcoin fall in its November 2026 crash?",
       "options": [
         "US$70,000",
         "US$62,000",
-        "US$55,000",
-        "US$48,000"
-      ],
-      "answer": 1,
-      "explain": "It touched about US$62,080, a three-month low.",
-      "current": true
-    },
-    {
-      "q": "About how much left US spot Bitcoin ETFs over seven sessions to 13 November?",
-      "options": [
-        "US$190 million",
-        "US$500 million",
-        "US$1.9 billion",
-        "US$9 billion"
+        "US$55,600",
+        "US$45,000"
       ],
       "answer": 2,
-      "explain": "About US$1.91 billion, per Farside Investors.",
+      "explain": "About US$55,640 was its lowest price in two years.",
       "current": true
     },
     {
-      "q": "Which major coin slipped below US$1?",
+      "q": "About how much is Bitcoin down in November 2026?",
       "options": [
-        "Solana",
-        "Ether",
-        "Dogecoin",
-        "XRP"
+        "5%",
+        "12%",
+        "22%",
+        "40%"
       ],
-      "answer": 3,
-      "explain": "XRP is around US$0.96.",
+      "answer": 2,
+      "explain": "Around 22% for the month and more than 30% for the year.",
+      "current": true
+    },
+    {
+      "q": "Below what price did Ether slide on 21 November?",
+      "options": [
+        "US$1,550",
+        "US$2,500",
+        "US$1,000",
+        "US$3,000"
+      ],
+      "answer": 0,
+      "explain": "It hit a multi-month low under US$1,550 before bouncing to about US$1,715.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "Bitcoin",
-      "value": "~US$65,000 (16 Nov)"
+      "value": "~US$60,700 (22 Nov)"
     },
     {
-      "label": "BTC 3-month low",
-      "value": "~US$62,080 (15 Nov)"
+      "label": "BTC 2-year low",
+      "value": "~US$55,640"
     },
     {
       "label": "Ethereum",
-      "value": "~US$1,790"
+      "value": "~US$1,715"
     },
     {
-      "label": "Solana",
-      "value": "~US$70"
+      "label": "XRP",
+      "value": "~US$0.92"
     },
     {
-      "label": "BTC 12-month high",
-      "value": "US$86,603 (21 Sep)"
+      "label": "Total crypto market",
+      "value": "~US$2.14tn"
     }
   ]
 }

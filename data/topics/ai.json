@@ -1,10 +1,10 @@
 {
   "slug": "ai",
   "refresh": "weekly",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "topic": "AI",
   "category": "Tech",
-  "asOf": "16 Nov 2026",
+  "asOf": "23 Nov 2026",
   "tagline": "Chatbots, chips and the trillion-dollar race everyone has an opinion on.",
   "why": "Artificial intelligence went from a research topic to everyday life when ChatGPT launched in late 2022. Now it's in workplaces, phones and the stock market, and everyone talks about which tools they use, whether AI will take jobs, and how fast it's improving. You don't need to be technical; knowing the key players, terms and debates is enough to hold your own.",
   "essentials": [
@@ -189,28 +189,28 @@
   ],
   "now": [
     {
-      "headline": "Anthropic lists this week",
-      "detail": "The Claude maker is expected to start trading on Nasdaq on 19 November, raising up to US$64.4 billion at a valuation of up to about US$1.4 trillion."
+      "headline": "Anthropic goes public",
+      "detail": "The Claude maker priced its IPO at US$83 a share on 18 November, raising about US$81 billion, the biggest IPO ever. Shares (ticker ANT) closed day one up 17% at US$97.17, then fell 8.5% on Friday in a tech sell-off."
     },
     {
-      "headline": "Nvidia without Huang",
-      "detail": "Nvidia reports on 17 November, its first results since Jensen Huang resigned. Colette Kress is interim CEO, Harvey Jones became board chair, and a CEO search is on."
+      "headline": "Nvidia's record quarter",
+      "detail": "Under interim CEO Colette Kress, Nvidia's revenue doubled to US$115.8 billion, but its shares fell more than 20% on the week. The board says it won't bring Jensen Huang back."
     },
     {
-      "headline": "New models",
-      "detail": "Anthropic released Claude Fable 5.2 and Mythos 5.2, reportedly 20% cheaper and up to 30% faster, while Google opened Gemini 4 Carbon to developers and AI Ultra subscribers."
+      "headline": "GPT-6.2 arrives",
+      "detail": "OpenAI released GPT-6.2 Astra for hard projects and GPT-6.2 Sol for everyday agent work on 17 November, for paid ChatGPT and Codex users."
     },
     {
-      "headline": "ChatGPT Wallet",
-      "detail": "OpenAI now lets ChatGPT agents buy things, with your approval for each purchase, built with American Express, Mastercard and Visa."
+      "headline": "Google's Gemini 4 Hydrogen",
+      "detail": "Google launched the cheaper Gemini 4 Hydrogen with a 1-million-token context, and an 'Orchestrator' that has Gemini 4 Carbon plan while Hydrogen does the work."
     },
     {
-      "headline": "OpenAI's sums",
-      "detail": "OpenAI reportedly made about US$10 billion of revenue in the September quarter with a US$10.9 billion operating loss (Bloomberg), even at a US$1.25 trillion valuation."
+      "headline": "Alibaba closes up Qwen",
+      "detail": "Alibaba's new Qwen4-Max is API-only, with no open weights, a change from its earlier open releases."
     },
     {
-      "headline": "Microsoft outage",
-      "detail": "Outlook, Teams and Copilot went down on Thursday and Friday, with complaints in 74 countries; Microsoft says it wasn't a cyberattack."
+      "headline": "Meta's Muse privacy row",
+      "detail": "Meta's Muse agent drew complaints after reports that staff could see users' private messages and bank balances; Meta says testers use internal versions."
     }
   ],
   "local": [
@@ -391,58 +391,58 @@
       "explain": "Nobel laureate 2024."
     },
     {
-      "q": "What is OpenAI's new feature that lets agents make purchases?",
+      "q": "At what price did Anthropic's IPO shares price?",
       "options": [
-        "ChatGPT Pay",
-        "ChatGPT Wallet",
-        "OpenAI Checkout",
-        "Operator Shop"
-      ],
-      "answer": 1,
-      "explain": "Built with Amex, Mastercard and Visa, with approval for each purchase.",
-      "current": true
-    },
-    {
-      "q": "When does Nvidia report its first results without Jensen Huang?",
-      "options": [
-        "19 November",
-        "12 November",
-        "17 November",
-        "10 December"
+        "US$70",
+        "US$78",
+        "US$83",
+        "US$111"
       ],
       "answer": 2,
-      "explain": "Tuesday 17 November.",
+      "explain": "Above the US$70-78 range; the first trade came at US$111.50.",
       "current": true
     },
     {
-      "q": "Who became Nvidia's board chair in the shake-up?",
+      "q": "What are OpenAI's two new GPT-6.2 models called?",
       "options": [
-        "Harvey Jones",
-        "Colette Kress",
-        "Lisa Su",
-        "Satya Nadella"
+        "Astra and Sol",
+        "Hydrogen and Carbon",
+        "Orion and Nova",
+        "Fable and Mythos"
       ],
       "answer": 0,
-      "explain": "Kress is interim CEO; Harvey Jones is the board's first chair.",
+      "explain": "Astra is for hard projects, Sol for everyday and agent tasks.",
+      "current": true
+    },
+    {
+      "q": "How much revenue did Nvidia report for its latest quarter?",
+      "options": [
+        "US$57bn",
+        "US$85bn",
+        "US$115.8bn",
+        "US$200bn"
+      ],
+      "answer": 2,
+      "explain": "Up 103% on a year ago, with about US$130 billion guided for next quarter.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "Anthropic IPO range",
-      "value": "US$70-78/share"
+      "label": "Anthropic IPO price",
+      "value": "US$83/share"
     },
     {
-      "label": "Anthropic valuation",
-      "value": "up to ~US$1.4tn"
+      "label": "Anthropic first-day close",
+      "value": "US$97.17 (+17%)"
     },
     {
-      "label": "OpenAI valuation",
-      "value": "US$1.25tn"
+      "label": "Anthropic raise",
+      "value": "~US$81bn, a record"
     },
     {
-      "label": "Nvidia market value",
-      "value": "~US$4tn (from US$5.8tn in Oct)"
+      "label": "Nvidia Q3 revenue",
+      "value": "US$115.8bn (+103%)"
     }
   ]
 }

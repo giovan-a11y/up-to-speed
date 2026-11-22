@@ -1,10 +1,10 @@
 {
   "slug": "k-pop-and-canto-pop",
   "refresh": "weekly",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "topic": "K-pop and Canto-pop",
   "category": "Culture",
-  "asOf": "16 Nov 2026",
+  "asOf": "23 Nov 2026",
   "tagline": "Idols, fandoms, comeback stages and Hong Kong's own pop legends.",
   "why": "K-pop is a global cultural force, and Canto-pop is the soundtrack of Hong Kong. Fans follow groups closely, buy albums, attend concerts and debate who's best. In Hong Kong, Canto-pop has had a revival led by boy band MIRROR, while legends like Leslie Cheung and Anita Mui still define the city's culture. Knowing the key names and fan language makes music small talk easy.",
   "essentials": [
@@ -201,24 +201,24 @@
   ],
   "now": [
     {
+      "headline": "BTS bring ARIRANG to Asia",
+      "detail": "BTS opened the Asia-Pacific leg of their ARIRANG tour in Kaohsiung on 19 November, with the Saturday show screened live in cinemas in more than 80 countries."
+    },
+    {
+      "headline": "Hong Kong is on the list",
+      "detail": "The leg has 21 concerts in seven Asian cities, including Bangkok, Kuala Lumpur, Singapore, Jakarta, Hong Kong and Bulacan; Hong Kong dates haven't been announced yet."
+    },
+    {
+      "headline": "Singapore and Jakarta in December",
+      "detail": "BTS play four shows at Singapore's National Stadium on 17, 19, 20 and 22 December and Jakarta on 29 December, then Melbourne and Sydney in February 2027."
+    },
+    {
       "headline": "BIGBANG's record Kai Tak run",
-      "detail": "G-Dragon, Taeyang and Daesung played XX: Cosmos shows on 13-15 November, with an added fourth show on Tuesday 17 November; the group say they've never played four shows in one city before."
+      "detail": "G-Dragon, Taeyang and Daesung played four XX: Cosmos shows at Kai Tak, including an added show on 17 November, their first four-show stand in one city."
     },
     {
-      "headline": "Officials in the crowd",
-      "detail": "Culture Secretary Rosanna Law went to the opening night and called the atmosphere 'electric'."
-    },
-    {
-      "headline": "BTS head back to Asia",
-      "detail": "The ARIRANG tour's Asian leg starts 19 November in Kaohsiung, with 15 shows in five cities including Bangkok and Kuala Lumpur."
-    },
-    {
-      "headline": "Busy November releases",
-      "detail": "TXT's PERFECT STORM (16 Nov), NAYEON and ENHYPEN (20 Nov) and TAEYEON's album Unspecial (30 Nov)."
-    },
-    {
-      "headline": "ARIRANG album",
-      "detail": "BTS's fifth full album, released in March, was their first as a full group since military service."
+      "headline": "More November releases",
+      "detail": "NAYEON and ENHYPEN dropped new music on 20 November, and TAEYEON's album Unspecial is out on 30 November."
     },
     {
       "headline": "Jennie's Netflix song",
@@ -404,39 +404,39 @@
       "explain": "YG Entertainment."
     },
     {
-      "q": "How many shows is BIGBANG playing at Kai Tak Stadium this month?",
+      "q": "Where did BTS start the Asia-Pacific leg of their ARIRANG tour?",
       "options": [
-        "Two",
-        "Four",
-        "Three",
-        "Six"
+        "Seoul",
+        "Kaohsiung",
+        "Tokyo",
+        "Bangkok"
       ],
       "answer": 1,
-      "explain": "13, 14 and 15 November plus an added show on the 17th.",
+      "explain": "Three shows at Kaohsiung National Stadium from 19 November.",
       "current": true
     },
     {
-      "q": "What is BIGBANG's 2026-27 world tour called?",
+      "q": "How many shows will BTS play at Singapore's National Stadium in December?",
       "options": [
-        "ARIRANG",
-        "Born Pink",
-        "XX: Cosmos",
-        "Made"
+        "One",
+        "Two",
+        "Four",
+        "Six"
       ],
       "answer": 2,
-      "explain": "XX: Cosmos, for their 20th anniversary.",
+      "explain": "On 17, 19, 20 and 22 December.",
       "current": true
     },
     {
-      "q": "Which BIGBANG members are on the tour?",
+      "q": "Where do BTS head after Asia, in February 2027?",
       "options": [
-        "G-Dragon, Taeyang and Daesung",
-        "T.O.P and Seungri",
-        "All five original members",
-        "G-Dragon only"
+        "London and Paris",
+        "Melbourne and Sydney",
+        "Los Angeles",
+        "São Paulo"
       ],
-      "answer": 0,
-      "explain": "Hong Kong gets G-Dragon, Taeyang and Daesung.",
+      "answer": 1,
+      "explain": "Five shows across Melbourne and Sydney wrap the Asia-Pacific leg.",
       "current": true
     }
   ],

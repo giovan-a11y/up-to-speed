@@ -1,10 +1,10 @@
 {
   "slug": "nba-basketball",
   "refresh": "weekly",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "topic": "NBA basketball",
   "category": "Sports",
-  "asOf": "16 Nov 2026",
+  "asOf": "23 Nov 2026",
   "tagline": "Thirty teams, 82 games, and the most talked-about athletes on social media.",
   "why": "The NBA is the world's top basketball league and probably the most global American sport, hugely popular across Asia. Its stars are celebrities on and off the court, and fans argue endlessly about who's the greatest, which trades make sense, and whether the league is better than it used to be. You can follow it casually through highlights, which come out during Hong Kong mornings.",
   "essentials": [
@@ -205,24 +205,24 @@
   ],
   "now": [
     {
-      "headline": "Spurs and Lakers tied at the top",
-      "detail": "San Antonio and LA are both 11-2, the league's best record, and meet on 27 November."
+      "headline": "Wemby drops 50",
+      "detail": "Victor Wembanyama scored 50 points, 32 in the first half, with 19 rebounds, five blocks and four steals as the Spurs beat New Orleans 114-91 on 21 November."
     },
     {
-      "headline": "Wemby's monster night",
-      "detail": "Victor Wembanyama scored 40 on 15-of-19 shooting with 11 rebounds and nine blocks against Phoenix on 9 November, part of a nine-game Spurs win streak."
+      "headline": "A dig at Luka",
+      "detail": "Afterwards Wembanyama joked he's 'not very good at stat padding', which was read as a shot at Luka Dončić."
     },
     {
-      "headline": "Luka's scoring spree",
-      "detail": "Luka Dončić leads the league at about 38.6 points a game; he had 32 points, 10 assists and five steals in a win over Atlanta."
+      "headline": "Three teams at 14-3",
+      "detail": "San Antonio and the Lakers share the West lead at 14-3 and meet on 27 November. Philadelphia are 14-3 too, top of the East on a five-game win streak."
     },
     {
-      "headline": "Rockets rising",
-      "detail": "Houston are 10-3, third in the West, after Alperen Şengün outplayed an injured Nikola Jokić in a 110-100 win over Denver."
+      "headline": "The chasing pack",
+      "detail": "Boston (11-4) and Detroit (10-5) follow in the East; Minnesota and Houston are 12-5 in the West."
     },
     {
-      "headline": "East pace-setters",
-      "detail": "Boston (10-2) lead the East from Philadelphia (10-3) and Detroit (8-3)."
+      "headline": "Rock bottom",
+      "detail": "Milwaukee are 1-16 and Sacramento 1-14 on an eight-game losing run."
     },
     {
       "headline": "Knicks are champs",
@@ -408,58 +408,58 @@
       "explain": "First to four wins."
     },
     {
-      "q": "Which two teams share the NBA's best record in mid-November 2026?",
+      "q": "How many points did Victor Wembanyama score against the Pelicans on 21 November?",
       "options": [
-        "Celtics and 76ers",
-        "Thunder and Nuggets",
-        "Spurs and Lakers",
-        "Knicks and Heat"
+        "38",
+        "44",
+        "50",
+        "61"
       ],
       "answer": 2,
-      "explain": "Both are 11-2.",
+      "explain": "He had 50 points and 19 rebounds in a 114-91 win.",
       "current": true
     },
     {
-      "q": "How many blocks did Wembanyama have in his 40-point game against Phoenix?",
+      "q": "Which team leads the Eastern Conference at 14-3?",
       "options": [
-        "Nine",
-        "Five",
-        "Seven",
-        "Twelve"
+        "Boston Celtics",
+        "Philadelphia 76ers",
+        "New York Knicks",
+        "Detroit Pistons"
       ],
-      "answer": 0,
-      "explain": "40 points, 11 rebounds and nine blocks.",
+      "answer": 1,
+      "explain": "The 76ers are on a five-game win streak; Boston are 11-4.",
       "current": true
     },
     {
-      "q": "Which team is third in the West at 10-3?",
+      "q": "Which team has the NBA's worst record at 1-16?",
       "options": [
-        "Oklahoma City",
-        "Denver",
-        "Golden State",
-        "Houston"
+        "Sacramento Kings",
+        "Washington Wizards",
+        "Milwaukee Bucks",
+        "Utah Jazz"
       ],
-      "answer": 3,
-      "explain": "The Rockets, led by Alperen Şengün.",
+      "answer": 2,
+      "explain": "Sacramento are 1-14, so Milwaukee are the only team with 16 losses.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "Best record",
-      "value": "Spurs & Lakers 11-2"
+      "label": "West leaders",
+      "value": "Spurs & Lakers 14-3"
     },
     {
       "label": "East leader",
-      "value": "Celtics 10-2"
+      "value": "76ers 14-3"
     },
     {
-      "label": "Scoring leader",
-      "value": "Dončić 38.6 ppg"
+      "label": "Wembanyama vs Pelicans",
+      "value": "50 pts, 19 reb"
     },
     {
-      "label": "Wembanyama",
-      "value": "30.3 ppg"
+      "label": "Worst record",
+      "value": "Bucks 1-16"
     },
     {
       "label": "Reigning champs",

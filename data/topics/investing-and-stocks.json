@@ -1,10 +1,10 @@
 {
   "slug": "investing-and-stocks",
   "refresh": "weekly",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "topic": "Investing and stocks",
   "category": "Money",
-  "asOf": "16 Nov 2026",
+  "asOf": "23 Nov 2026",
   "tagline": "Indexes, AI stocks, interest rates, and the eternal question: what are you buying?",
   "why": "Everyone in Hong Kong has an opinion on the market, from the Hang Seng to US tech stocks. Investing talk is about what's going up, what the central banks will do, and whether something is a bubble. You don't need to give advice; you just need to understand the vocabulary, the big names and the main schools of thought so you can follow along and ask good questions.",
   "essentials": [
@@ -205,28 +205,28 @@
   ],
   "now": [
     {
-      "headline": "The big AI week",
-      "detail": "Nvidia reports on Tuesday 17 November, its first results without Jensen Huang, with analysts expecting about US$109 billion in revenue. Anthropic is expected to start trading on Nasdaq on Thursday 19 November."
+      "headline": "Nasdaq's worst week since 2020",
+      "detail": "The Nasdaq fell about 10% in the week to 20 November and the S&P 500 dropped 8.6% to 6,910, more than 10% below its 6 October record, which makes it a correction. It fell every day of the week."
     },
     {
-      "headline": "Anthropic's giant float",
-      "detail": "At US$70-78 a share, Anthropic and some investors aim to raise up to US$64.4 billion by selling 825 million shares, valuing it at up to about US$1.4 trillion."
+      "headline": "Chips crash",
+      "detail": "The Philadelphia semiconductor index lost about 17%, its worst week since 2001. Nvidia, Micron, Marvell and CoreWeave each fell more than 20%."
     },
     {
-      "headline": "Nvidia after Huang",
-      "detail": "CFO Colette Kress is interim CEO after Huang resigned on 12 November; Nvidia's market value has fallen from about US$5.8 trillion in early October to roughly US$4 trillion."
+      "headline": "Nvidia beats, shares sink",
+      "detail": "Nvidia's revenue doubled to US$115.8 billion and it guided about US$130 billion next quarter, but a reported SEC probe and congressional questions over chip exports outweighed it. The board says Jensen Huang won't be reinstated."
     },
     {
-      "headline": "Fed hike coming?",
-      "detail": "Hot October inflation has markets pricing a quarter-point hike on 8-9 December; Fed minutes come out on Wednesday and the 10-year yield is about 5.15%."
+      "headline": "Anthropic's record IPO",
+      "detail": "Anthropic priced at US$83 a share, raising about US$81 billion, more than SpaceX's US$75 billion in June. It closed its first day up 17% at US$97.17, then fell 8.5% on Friday."
     },
     {
-      "headline": "Hang Seng down three days running",
-      "detail": "The HSI fell 1.55% to 23,637.60 on 13 November, with Tencent down 3.2%. Tencent, Alibaba, Baidu and JD.com all report this week."
+      "headline": "Hang Seng down 5% on the week",
+      "detail": "The HSI closed at 22,410.80 on Friday and the Hang Seng Tech index fell eight days in a row. Alibaba rose 3.5% on 64% cloud growth while NetEase sank 17.6%."
     },
     {
-      "headline": "New World's rights issue",
-      "detail": "New World Development plans a HK$25 billion rights issue after Bain Capital walked away from a possible investment."
+      "headline": "Fear gauge spikes",
+      "detail": "The VIX jumped from about 19 to almost 36. The US 10-year yield fell to about 4.93% as money ran to safety."
     }
   ],
   "local": [
@@ -412,62 +412,66 @@
       "explain": "The Hongkong and Shanghai Banking Corporation."
     },
     {
-      "q": "When does Nvidia report its first results since Jensen Huang quit?",
+      "q": "Which IPO did Anthropic's US$81 billion raise overtake as the largest ever?",
       "options": [
-        "13 November",
-        "17 November",
-        "19 November",
-        "8 December"
+        "Saudi Aramco",
+        "Alibaba",
+        "SpaceX",
+        "Facebook"
+      ],
+      "answer": 2,
+      "explain": "SpaceX raised US$75 billion in June 2026; Anthropic priced at US$83 a share.",
+      "current": true
+    },
+    {
+      "q": "What does it mean that the S&P 500 is 'in a correction'?",
+      "options": [
+        "It fell 5% in a day",
+        "It is more than 10% below its record",
+        "It is 20% below its record",
+        "Trading was halted"
       ],
       "answer": 1,
-      "explain": "Tuesday 17 November, two days before Anthropic lists.",
+      "explain": "It closed more than 10% below its 6 October record; a bear market is 20%.",
       "current": true
     },
     {
-      "q": "How much could Anthropic's IPO raise?",
+      "q": "Roughly how much did the Nasdaq fall in the week to 20 November?",
       "options": [
-        "Up to US$64.4 billion",
-        "Up to US$11 billion",
-        "Up to US$25 billion",
-        "Up to US$140 billion"
+        "2%",
+        "5%",
+        "10%",
+        "20%"
       ],
-      "answer": 0,
-      "explain": "825 million shares at US$70-78.",
-      "current": true
-    },
-    {
-      "q": "Which Hong Kong developer plans a HK$25 billion rights issue?",
-      "options": [
-        "Sun Hung Kai",
-        "Henderson Land",
-        "CK Asset",
-        "New World Development"
-      ],
-      "answer": 3,
-      "explain": "It follows Bain Capital ending talks on an investment.",
+      "answer": 2,
+      "explain": "About 10%, its worst week since March 2020.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "S&P 500",
-      "value": "7,561.67 (~+11% in 2026)"
+      "value": "6,910.39 (-8.6% on the week)"
     },
     {
       "label": "Nasdaq",
-      "value": "25,136.27"
+      "value": "22,617.73 (~-10%)"
     },
     {
       "label": "Dow",
-      "value": "52,347.55"
+      "value": "48,147.33"
     },
     {
       "label": "Hang Seng",
-      "value": "23,637.60"
+      "value": "22,410.80 (-5.2%)"
     },
     {
       "label": "US 10-year yield",
-      "value": "5.15%"
+      "value": "~4.93%"
+    },
+    {
+      "label": "VIX",
+      "value": "35.89"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "slug": "gaming",
   "refresh": "weekly",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "topic": "Gaming",
   "category": "Tech",
-  "asOf": "16 Nov 2026",
+  "asOf": "23 Nov 2026",
   "tagline": "Consoles, mobile hits, esports and the biggest entertainment industry on earth.",
   "why": "Gaming is bigger than film and music combined, and it's no longer just teenagers: most adults play something, from mobile games on the MTR to big console releases. Gamers talk about new launches, favourite franchises, platforms and the industry's drama. Knowing the key consoles, games and terms lets you connect with the many people who play.",
   "essentials": [
@@ -201,24 +201,28 @@
   ],
   "now": [
     {
-      "headline": "GTA VI out on Thursday",
-      "detail": "After two delays, Grand Theft Auto VI launches on 19 November on PlayStation and Xbox; reviews reportedly drop the day before."
+      "headline": "GTA VI breaks every record",
+      "detail": "Take-Two says Grand Theft Auto VI made about US$3.79 billion in retail sales on its first day, 19 November, calling it the biggest entertainment launch in history."
     },
     {
-      "headline": "A box with no disc",
-      "detail": "Retail boxes went on sale on 12 November with just a download code inside, and the install is about 230GB."
+      "headline": "Bigger than Endgame",
+      "detail": "One day of GTA VI beat Avengers: Endgame's entire lifetime box office of about US$2.94 billion; GTA V made about US$1 billion in its first three days."
     },
     {
-      "headline": "US$1 billion before launch",
-      "detail": "Sensor Tower estimates over 10 million pre-orders and about US$1 billion in sales; three in four are on PlayStation."
+      "headline": "32.5 million before launch",
+      "detail": "The game sold 32.5 million copies before release, a record, on PlayStation 5 and Xbox Series X|S."
     },
     {
-      "headline": "Record watch",
-      "detail": "GTA VI is expected to beat GTA V's record of US$815.7 million in its first 24 hours."
+      "headline": "Reviews are glowing",
+      "detail": "GTA VI reportedly sits at 99 on Metacritic."
     },
     {
-      "headline": "Game Awards nominees on 17 November",
-      "detail": "The show is 10 December; GTA VI and the Switch 2 Ocarina of Time remake (96 on Metacritic) are eligible."
+      "headline": "A shaky eve",
+      "detail": "A PlayStation Network outage on 18 November hit sign-ins and downloads before launch; the install is up to 212GB. A PC version is reportedly coming in early 2027."
+    },
+    {
+      "headline": "Game Awards on 10 December",
+      "detail": "GTA VI and the Switch 2 Ocarina of Time remake are among the titles in the running."
     }
   ],
   "local": [
@@ -400,58 +404,58 @@
       "explain": "Also Dark Souls."
     },
     {
-      "q": "When do GTA VI reviews reportedly go live?",
+      "q": "About how much did GTA VI make on its first day?",
       "options": [
-        "18 November",
-        "12 November",
-        "19 November",
-        "10 December"
+        "US$815 million",
+        "US$1.5 billion",
+        "US$3.79 billion",
+        "US$10 billion"
+      ],
+      "answer": 2,
+      "explain": "Take-Two's estimate of first-day retail sales, a record for any entertainment launch.",
+      "current": true
+    },
+    {
+      "q": "Which film's lifetime box office did GTA VI's first day beat?",
+      "options": [
+        "Avengers: Endgame",
+        "Titanic",
+        "Barbie",
+        "Frozen II"
       ],
       "answer": 0,
-      "explain": "A day before the 19 November launch.",
+      "explain": "Endgame made about US$2.94 billion in total.",
       "current": true
     },
     {
-      "q": "What's inside a GTA VI retail box?",
+      "q": "When is GTA VI reportedly coming to PC?",
       "options": [
-        "Two Blu-ray discs",
-        "A download code, no disc",
-        "A USB stick",
-        "A cartridge"
+        "Launch day",
+        "Christmas 2026",
+        "Early 2027",
+        "Never"
       ],
-      "answer": 1,
-      "explain": "Collectors were unhappy that there's no disc.",
-      "current": true
-    },
-    {
-      "q": "Roughly how big is the GTA VI install?",
-      "options": [
-        "50GB",
-        "100GB",
-        "350GB",
-        "230GB"
-      ],
-      "answer": 3,
-      "explain": "About 230GB.",
+      "answer": 2,
+      "explain": "Only PS5 and Xbox versions are out; reports point to early 2027 for PC.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "GTA VI launch",
-      "value": "19 Nov 2026"
+      "label": "GTA VI day-one sales",
+      "value": "~US$3.79bn"
     },
     {
-      "label": "GTA VI pre-sales (est.)",
-      "value": "~US$1bn"
+      "label": "Pre-launch copies",
+      "value": "32.5m"
+    },
+    {
+      "label": "Metacritic",
+      "value": "99"
     },
     {
       "label": "Install size",
-      "value": "~230GB"
-    },
-    {
-      "label": "PS / Xbox split",
-      "value": "75% / 25%"
+      "value": "up to 212GB"
     },
     {
       "label": "Game Awards",

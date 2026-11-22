@@ -1,10 +1,10 @@
 {
   "slug": "formula-1",
   "refresh": "weekly",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "topic": "Formula 1",
   "category": "Sports",
-  "asOf": "16 Nov 2026",
+  "asOf": "23 Nov 2026",
   "tagline": "Twenty-two drivers, 11 teams, 24 races, and more politics than a royal court.",
   "why": "Formula 1 is the top level of single-seater motor racing: the fastest circuit cars on earth, racing on a calendar that spans five continents from March to December. Netflix's Drive to Survive (2019 onward) and the 2025 Brad Pitt film F1 turned it into a mainstream obsession. Fans love the driver rivalries, the engineering arms race and the team drama as much as the racing itself.",
   "essentials": [
@@ -229,28 +229,28 @@
   ],
   "now": [
     {
-      "headline": "Las Vegas this week",
-      "detail": "Round 22 runs on the Strip on Saturday night, 21 November local time, which is noon on Sunday 22 November in Hong Kong. Qatar (29 Nov) and Abu Dhabi (6 Dec) close the season."
+      "headline": "Verstappen wins in Vegas",
+      "detail": "Max Verstappen won the Las Vegas GP on 21 November from pole, ahead of McLaren's Lando Norris and Oscar Piastri. It was his third win on the Strip."
+    },
+    {
+      "headline": "Antonelli's grid penalty",
+      "detail": "Champion Kimi Antonelli was quickest in qualifying but took a five-place penalty for engine changes, then faded to fourth late in the race."
+    },
+    {
+      "headline": "Ferrari pair penalised",
+      "detail": "Lewis Hamilton got 10 seconds for gaining an advantage off track and Charles Leclerc got 10 seconds for contact with him. A Safety Car came out after Sergio Pérez and Rafael Câmara collided."
+    },
+    {
+      "headline": "Fight for P2",
+      "detail": "Verstappen (304) now looks safe in second, with Hamilton (267), Russell (264) and Norris (264) scrapping for third with two races left."
     },
     {
       "headline": "Antonelli is world champion",
       "detail": "Mercedes' Kimi Antonelli clinched the 2026 title in Mexico City on 1 November at 20 years and 68 days, the youngest champion ever."
     },
     {
-      "headline": "Norris wins a wet Brazil",
-      "detail": "Lando Norris won the São Paulo GP on 8 November after Antonelli spun out of the lead in the rain, and Max Verstappen charged from 21st to second. Mercedes sealed their ninth constructors' title there."
-    },
-    {
-      "headline": "Fight for P2",
-      "detail": "Only 18 points cover Verstappen (279), Russell (262), Hamilton (261) and Leclerc (251) with three races left."
-    },
-    {
-      "headline": "2027 seats filling up",
-      "detail": "Ferrari junior Rafael Câmara joins Haas for 2027, and Liam Lawson and Arvid Lindblad stay at Racing Bulls. Esteban Ocon is out for the rest of this season after a row with the Haas boss."
-    },
-    {
-      "headline": "Alan Jones dies",
-      "detail": "Australia's 1980 world champion Alan Jones has died aged 80."
+      "headline": "Two to go",
+      "detail": "Qatar (29 November) and Abu Dhabi (6 December) close the season."
     }
   ],
   "local": [
@@ -441,62 +441,62 @@
       "explain": "Macau's Guia circuit hosts F3, GT and motorbike races."
     },
     {
-      "q": "Who won the wet 2026 São Paulo Grand Prix?",
+      "q": "Who won the 2026 Las Vegas Grand Prix?",
       "options": [
+        "Lando Norris",
         "Kimi Antonelli",
         "Max Verstappen",
-        "Lando Norris",
-        "Lewis Hamilton"
+        "Oscar Piastri"
       ],
       "answer": 2,
-      "explain": "Norris won after Antonelli spun out of the lead.",
+      "explain": "Verstappen won from pole, with Norris and Piastri completing the podium.",
       "current": true
     },
     {
-      "q": "Which team has signed Ferrari junior Rafael Câmara for 2027?",
+      "q": "Why did Kimi Antonelli not start from pole in Las Vegas?",
       "options": [
-        "Haas",
-        "Williams",
-        "Alpine",
-        "Racing Bulls"
+        "He crashed in qualifying",
+        "A five-place penalty for engine changes",
+        "His lap time was deleted",
+        "He started from the pit lane by choice"
+      ],
+      "answer": 1,
+      "explain": "He set the fastest qualifying time but power unit changes cost him five grid places.",
+      "current": true
+    },
+    {
+      "q": "Which two Ferrari drivers got 10-second penalties in Las Vegas?",
+      "options": [
+        "Hamilton and Leclerc",
+        "Leclerc and Sainz",
+        "Hamilton and Bearman",
+        "Leclerc and Ocon"
       ],
       "answer": 0,
-      "explain": "Câmara moves to Ferrari's customer team Haas.",
-      "current": true
-    },
-    {
-      "q": "From which grid slot did Verstappen recover to finish second in São Paulo?",
-      "options": [
-        "10th",
-        "15th",
-        "18th",
-        "21st"
-      ],
-      "answer": 3,
-      "explain": "He charged from 21st to second in the rain.",
+      "explain": "Hamilton for leaving the track and gaining an advantage, Leclerc for contact with Hamilton.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "Champion",
-      "value": "Kimi Antonelli, 390 pts"
+      "value": "Kimi Antonelli, 402 pts"
     },
     {
       "label": "2nd",
-      "value": "Verstappen 279"
+      "value": "Verstappen 304"
     },
     {
       "label": "3rd",
-      "value": "Russell 262"
+      "value": "Hamilton 267"
     },
     {
-      "label": "Constructors",
-      "value": "Mercedes 630 (9th title)"
+      "label": "Las Vegas winner",
+      "value": "Max Verstappen"
     },
     {
       "label": "Next race",
-      "value": "Las Vegas, noon 22 Nov HKT"
+      "value": "Qatar, 29 Nov"
     }
   ],
   "deep": [

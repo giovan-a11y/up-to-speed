@@ -1,10 +1,10 @@
 {
   "slug": "hong-kong-property",
   "refresh": "weekly",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "topic": "Hong Kong property",
   "category": "Money",
-  "asOf": "16 Nov 2026",
+  "asOf": "23 Nov 2026",
   "tagline": "The world's most expensive homes, nano flats, and everyone's favourite topic.",
   "why": "Property is Hong Kong's national obsession. Homes are among the most expensive on earth relative to income, so buying, renting, mortgages and prices come up at every family dinner. After years of falling prices since 2021, the market has been trying to find a bottom. Knowing the vocabulary, the big developers and the policy changes makes you fluent in the city's favourite small talk.",
   "essentials": [
@@ -185,28 +185,28 @@
   ],
   "now": [
     {
-      "headline": "Resale prices at a 20-week low",
-      "detail": "Centaline's CCL fell 0.17% to 159.11, its fourth straight weekly drop and 1.9% below August's peak of 162.16."
+      "headline": "Six weeks of falls",
+      "detail": "Centaline's CCL fell 0.66% to 157.56 in the week to 20 November, its sixth straight drop and a 25-week low. It is now 2.84% below August's peak of 162.16."
+    },
+    {
+      "headline": "Every district down",
+      "detail": "All eight CCL sub-indices fell in the same week for the first time since February 2025; New Territories East dropped 2.58%."
+    },
+    {
+      "headline": "Heading for 155?",
+      "detail": "Centaline expects the index to test 155 by year-end, though it is still up about 9% on the year."
     },
     {
       "headline": "New-home price war",
-      "detail": "Cheap launches are pulling buyers away from resale flats. Henderson Land sold eight flats at Chester II in Hung Hom for HK$68.8 million on Saturday, at HK$21,503-25,683 per sq ft."
+      "detail": "Developers keep pricing new launches aggressively, which pulls buyers away from resale flats."
     },
     {
-      "headline": "New World's rescue cash",
-      "detail": "New World Development plans a HK$25 billion rights issue after Bain Capital ended talks on a possible investment."
-    },
-    {
-      "headline": "Prices still up about 7% this year",
-      "detail": "Official data show private home prices rose 7.1% in the first nine months and 9.3% on a year ago."
+      "headline": "Market jitters",
+      "detail": "The Hang Seng lost 5% last week and the Fed is almost certain to hike in December, which worries buyers watching HIBOR. Most banks cap effective mortgage rates at 3.25%."
     },
     {
       "headline": "Rents at a record",
-      "detail": "The official rent index hit a new high in September, up 6.2% year on year; small flats yield about 3.5%."
-    },
-    {
-      "headline": "Rate-hike worry",
-      "detail": "With the US Fed expected to hike in December, buyers watch HIBOR; most banks cap effective mortgage rates at 3.25%."
+      "detail": "The official rent index hit a new high in September, up 6.2% year on year."
     }
   ],
   "local": [
@@ -387,50 +387,54 @@
       "explain": "Or the prime rate."
     },
     {
-      "q": "Roughly where is Centaline's CCL resale index now?",
-      "options": [
-        "About 140",
-        "About 159",
-        "About 175",
-        "About 190"
-      ],
-      "answer": 1,
-      "explain": "159.11, a 20-week low.",
-      "current": true
-    },
-    {
-      "q": "How many weeks in a row has the CCL fallen?",
+      "q": "How many weeks in a row has Centaline's CCL index fallen?",
       "options": [
         "Two",
-        "Three",
         "Four",
+        "Six",
         "Ten"
       ],
       "answer": 2,
-      "explain": "Four straight weekly drops, down 1.3% in total.",
+      "explain": "Six straight weekly falls took it to 157.56, a 25-week low.",
       "current": true
     },
     {
-      "q": "Which Hung Hom project did Henderson Land sell eight flats at on Saturday?",
+      "q": "What level does Centaline expect the CCL to test by year-end?",
       "options": [
-        "Highwood",
-        "Chester II",
-        "The Henley",
-        "Mount Pavilia"
+        "140",
+        "155",
+        "165",
+        "180"
       ],
       "answer": 1,
-      "explain": "Eight units fetched over HK$68.8 million.",
+      "explain": "About 155, roughly 1.6% below where it is now.",
+      "current": true
+    },
+    {
+      "q": "Which area's sub-index fell the most in the week to 20 November?",
+      "options": [
+        "New Territories East",
+        "Hong Kong Island",
+        "Kowloon",
+        "New Territories West"
+      ],
+      "answer": 0,
+      "explain": "NT East dropped 2.58%; all eight sub-indices fell.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "CCL",
-      "value": "159.11 (20-week low)"
+      "value": "157.56 (25-week low)"
     },
     {
-      "label": "Official prices YTD",
-      "value": "+7.1% (Jan-Sep)"
+      "label": "Below Aug peak",
+      "value": "-2.84%"
+    },
+    {
+      "label": "Centaline year-end call",
+      "value": "~155"
     },
     {
       "label": "Rents y/y",

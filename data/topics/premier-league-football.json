@@ -1,10 +1,10 @@
 {
   "slug": "premier-league-football",
   "refresh": "weekly",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "topic": "Premier League football",
   "category": "Sports",
-  "asOf": "16 Nov 2026",
+  "asOf": "23 Nov 2026",
   "tagline": "Twenty clubs, 38 games each, and the most-watched league on the planet.",
   "why": "The Premier League is England's top football division and the most popular sports league in the world, watched in almost every country. In Hong Kong it's the default sports small talk: people stay up for 10pm, midnight and 3am kick-offs and support a club for life, often one they picked as a kid in the 1990s or 2000s. You don't need to know tactics. Knowing which club someone supports, how that club is doing, and a few big names gets you a long way.",
   "essentials": [
@@ -213,24 +213,24 @@
   ],
   "now": [
     {
-      "headline": "International break",
-      "detail": "There are no league games until Matchweek 11 on 21-23 November. Arsenal visit Newcastle on the 21st and Liverpool host Manchester United on the 22nd."
+      "headline": "Pochettino's nightmare debut",
+      "detail": "Mauricio Pochettino's first game as Manchester United boss ended in a 4-0 defeat at Liverpool on 22 November after Leny Yoro was sent off in the 8th minute. Szoboszlai, Wirtz, Rio Ngumoha and Víctor Muñoz scored."
     },
     {
-      "headline": "Arsenal on top",
-      "detail": "After 10 games Arsenal lead on 27 points with nine wins and only five goals conceded. Their one defeat was 3-0 at Brighton."
+      "headline": "Carrick out, Pochettino in",
+      "detail": "United replaced Michael Carrick with Pochettino, who left his job as USA coach for his first club role since Chelsea in 2024. United are still in the bottom three on 8 points."
     },
     {
-      "headline": "Brighton's flying start",
-      "detail": "Fabian Hürzeler's Brighton sit second on 22, five points back, helped by 5-0 wins over Crystal Palace and at Coventry."
+      "headline": "Arsenal held at Newcastle",
+      "detail": "Noni Madueke's late goal rescued a 2-2 draw at St James' Park after Harvey Barnes and Malick Thiaw turned around Eberechi Eze's opener."
     },
     {
-      "headline": "Man United in trouble",
-      "detail": "United are 18th with 8 points, and Michael Carrick has one win in 10 games, so his job is being questioned."
+      "headline": "Still six clear",
+      "detail": "Arsenal lead on 28 points, with Brighton and Manchester City both on 22 after City dropped points again."
     },
     {
-      "headline": "Sack-race watch",
-      "detail": "Crystal Palace are bottom and Pierre Sage is expected to go, with Thomas Frank reportedly lined up. Enzo Maresca's City lost three straight before the break."
+      "headline": "Hull stun Brighton",
+      "detail": "Brighton missed the chance to close the gap, losing 2-0 at Hull to a late Jordan McBurnie goal."
     },
     {
       "headline": "City's 115 charges verdict",
@@ -430,62 +430,58 @@
       "explain": "One of the fiercest rivalries in England."
     },
     {
-      "q": "Who handed Arsenal their only league defeat of 2026-27 so far?",
+      "q": "Who took charge of Manchester United in November 2026?",
       "options": [
-        "Man City",
-        "Brighton",
-        "Chelsea",
-        "Liverpool"
-      ],
-      "answer": 1,
-      "explain": "Brighton won 3-0.",
-      "current": true
-    },
-    {
-      "q": "Who is Manchester United's manager this season?",
-      "options": [
-        "Ruben Amorim",
-        "Erik ten Hag",
+        "Mauricio Pochettino",
         "Thomas Frank",
-        "Michael Carrick"
-      ],
-      "answer": 3,
-      "explain": "Carrick has one win in 10 league games.",
-      "current": true
-    },
-    {
-      "q": "Where do Arsenal play first after the November break?",
-      "options": [
-        "Newcastle",
-        "Liverpool",
-        "Brighton",
-        "Aston Villa"
+        "Gareth Southgate",
+        "Erik ten Hag"
       ],
       "answer": 0,
-      "explain": "Newcastle v Arsenal on 21 November.",
+      "explain": "Pochettino replaced Michael Carrick; his first game was a 4-0 loss at Anfield.",
+      "current": true
+    },
+    {
+      "q": "What was the score when Liverpool hosted Manchester United on 22 November?",
+      "options": [
+        "1-1",
+        "2-1",
+        "3-2",
+        "4-0"
+      ],
+      "answer": 3,
+      "explain": "United played almost the whole game with ten men after Leny Yoro's 8th-minute red card.",
+      "current": true
+    },
+    {
+      "q": "Who scored Arsenal's late equaliser in the 2-2 at Newcastle?",
+      "options": [
+        "Bukayo Saka",
+        "Kai Havertz",
+        "Noni Madueke",
+        "Martin Ødegaard"
+      ],
+      "answer": 2,
+      "explain": "Eze had put Arsenal ahead before Barnes and Thiaw scored for Newcastle.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "Leaders",
-      "value": "Arsenal 27 pts (10 games)"
+      "value": "Arsenal 28 pts (11 games)"
     },
     {
-      "label": "2nd",
-      "value": "Brighton 22"
+      "label": "2nd/3rd",
+      "value": "Brighton & Man City 22"
     },
     {
-      "label": "3rd",
-      "value": "Man City 21"
+      "label": "Man Utd",
+      "value": "8 pts, in the bottom three"
     },
     {
-      "label": "Bottom 3",
-      "value": "Man Utd 8, Sunderland 8, Palace 7"
-    },
-    {
-      "label": "Back on",
-      "value": "21 Nov: Newcastle v Arsenal"
+      "label": "Liverpool v Man Utd",
+      "value": "4-0"
     }
   ],
   "deep": [

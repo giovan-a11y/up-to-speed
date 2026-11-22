@@ -1,10 +1,10 @@
 {
   "slug": "horse-racing",
   "refresh": "weekly",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "topic": "Horse racing",
   "category": "Sports",
-  "asOf": "16 Nov 2026",
+  "asOf": "23 Nov 2026",
   "tagline": "Wednesday nights at Happy Valley, Sundays at Sha Tin, and the world's richest betting pools.",
   "why": "Horse racing is Hong Kong's great shared pastime. The Hong Kong Jockey Club runs some of the best-attended, highest-quality and richest racing in the world, and its betting turnover is enormous. Even people who never bet know the big horses, and an evening at Happy Valley is a classic social night out. Knowing the basics lets you join in at work, at dim sum, and at the track.",
   "essentials": [
@@ -201,28 +201,28 @@
   ],
   "now": [
     {
-      "headline": "Ka Ying Rising returns on Sunday",
-      "detail": "Hong Kong's star sprinter breezed through a Sha Tin trial on 13 November and runs in the Jockey Club Sprint on 22 November."
+      "headline": "Ka Ying Rising is back",
+      "detail": "Hong Kong's superstar sprinter won the Jockey Club Sprint at Sha Tin on 22 November by 3¾ lengths from Raging Blizzard, a record third win in the race."
+    },
+    {
+      "headline": "Purton's magnificent seven",
+      "detail": "Zac Purton rode seven winners on the day, equalling his career best, and has now won the Jockey Club Sprint five years running."
+    },
+    {
+      "headline": "Straight to the big one",
+      "detail": "Trainer David Hayes says Ka Ying Rising will go to the HK$28 million Hong Kong Sprint on 13 December with gallops rather than a trial. He's chasing a first-ever third win in that race."
+    },
+    {
+      "headline": "A record-breaking career",
+      "detail": "That's 23 wins and three seconds from 26 starts, and about US$22.9 million in prize money. His 21-race streak ended when he was second to Tempted in The Everest on 17 October."
     },
     {
       "headline": "Poon's 300th winner",
       "detail": "Jockey Matthew Poon brought up his 300th Hong Kong win at Sha Tin on 14 November."
     },
     {
-      "headline": "Panasonic Cup upset",
-      "detail": "Trainer Pierre Ng switched Johannes Brahms to sprinting and he won the Class 2 Panasonic Cup at Sha Tin on 14 November under Vincent Ho."
-    },
-    {
-      "headline": "The streak that ended",
-      "detail": "Ka Ying Rising's 21-race winning run ended with second place in The Everest at Randwick in October."
-    },
-    {
-      "headline": "Romantic Warrior retires",
+      "headline": "Romantic Warrior retired",
       "detail": "The HKJC retired him in September with 24 wins, 15 Group 1s and a world-record HK$288.7 million in prize money."
-    },
-    {
-      "headline": "International Races on 13 December",
-      "detail": "Ka Ying Rising aims to be the first three-time winner of the HK$28 million Hong Kong Sprint."
     }
   ],
   "local": [
@@ -400,54 +400,54 @@
       "explain": "The 2000s sprinter."
     },
     {
-      "q": "Which jockey brought up 300 Hong Kong wins at Sha Tin on 14 November 2026?",
+      "q": "Who finished second to Ka Ying Rising in the 2026 Jockey Club Sprint?",
       "options": [
-        "Zac Purton",
-        "Matthew Poon",
-        "Jerry Chau",
-        "Vincent Ho"
+        "Raging Blizzard",
+        "Crimson Flash",
+        "Lucky Sweynesse",
+        "Tempted"
       ],
-      "answer": 1,
-      "explain": "Poon reached the milestone the same day a dirt race was abandoned.",
+      "answer": 0,
+      "explain": "He won by 3¾ lengths, with Crimson Flash a further length back in third.",
       "current": true
     },
     {
-      "q": "Which race is Ka Ying Rising's comeback on 22 November?",
+      "q": "How many winners did Zac Purton ride at Sha Tin on 22 November?",
       "options": [
-        "Hong Kong Sprint",
-        "The Everest",
-        "Jockey Club Sprint",
-        "Centenary Sprint Cup"
+        "Three",
+        "Five",
+        "Seven",
+        "Nine"
       ],
       "answer": 2,
-      "explain": "It's the traditional prep for December's Hong Kong Sprint.",
+      "explain": "Seven winners equalled his career best for a single meeting.",
       "current": true
     },
     {
-      "q": "Which trainer won the Panasonic Cup with Johannes Brahms?",
+      "q": "How will Ka Ying Rising prepare for the Hong Kong Sprint on 13 December?",
       "options": [
-        "David Hayes",
-        "Pierre Ng",
-        "John Size",
-        "Mark Newnham"
+        "Another race",
+        "A barrier trial",
+        "Gallops only",
+        "A trip to Japan"
       ],
-      "answer": 1,
-      "explain": "Ng's switch to sprinting paid off.",
+      "answer": 2,
+      "explain": "David Hayes plans to go straight there with gallops, no trial.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "Ka Ying Rising streak",
-      "value": "21 wins (ended Oct)"
+      "label": "Ka Ying Rising record",
+      "value": "23 wins from 26 starts"
     },
     {
-      "label": "Romantic Warrior prize money",
-      "value": "HK$288.74m"
+      "label": "Jockey Club Sprint margin",
+      "value": "3¾ lengths"
     },
     {
-      "label": "Jockey Club Sprint",
-      "value": "22 Nov"
+      "label": "Purton on 22 Nov",
+      "value": "7 winners"
     },
     {
       "label": "HK International Races",

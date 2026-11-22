@@ -1,10 +1,10 @@
 {
   "slug": "smartphones-and-gadgets",
   "refresh": "weekly",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "topic": "Smartphones and gadgets",
   "category": "Tech",
-  "asOf": "16 Nov 2026",
+  "asOf": "23 Nov 2026",
   "tagline": "iPhone vs Android, folding phones, and the gadgets everyone's carrying.",
   "why": "Your phone is the device you use most, so phones and gadgets are an easy topic with almost anyone. People compare iPhones and Androids, cameras and batteries, and talk about new launches like foldables and AI features. In Hong Kong you'll see the latest iPhones alongside Chinese brands like Huawei and Xiaomi, so knowing the landscape helps.",
   "essentials": [
@@ -185,28 +185,28 @@
   ],
   "now": [
     {
+      "headline": "Xiaomi 18 Pro goes global",
+      "detail": "Xiaomi launched the 18 Pro and 18 Pro Max in Europe on 17 November from €1,399 and €1,599. Both have a small rear screen, a 200MP main camera and a 200MP 5x periscope."
+    },
+    {
+      "headline": "Smaller batteries abroad",
+      "detail": "The global 18 Pro gets a 6,000 mAh battery and the Pro Max 7,050 mAh, less than the 7,000 and 8,500 mAh Chinese versions. No US launch is planned."
+    },
+    {
       "headline": "First touchscreen Mac",
-      "detail": "Apple's OLED MacBook Pro, its first touchscreen Mac, is shipping. The HomeView smart-home hub (7-inch screen, A18 chip) and a new Apple TV 4K launched on 13 November."
+      "detail": "Apple's OLED MacBook Pro, its first touchscreen Mac, is shipping, alongside the HomeView smart-home hub and a new Apple TV 4K."
     },
     {
-      "headline": "Ternus shakes up iOS",
-      "detail": "Under new CEO John Ternus, Apple is giving engineers six weeks of coding and two of integration per stage for iOS 28, according to Bloomberg's Mark Gurman."
+      "headline": "Apple's AI agent",
+      "detail": "Bloomberg reports Apple is in early work on its own AI agent that can control your computer."
     },
     {
-      "headline": "Xiaomi 18 Pro this week",
-      "detail": "Xiaomi launches the 18 Pro and 18 Pro Max globally in Paris on 17 November, with 200MP main and periscope cameras and a rear display; Oppo's Reno 17 launches in China on 16 November."
+      "headline": "Gemini glasses in December",
+      "detail": "Google's camera glasses with no display start at US$395 and reach US and Korean stores on 10 December."
     },
     {
       "headline": "iPhone Duo folds in",
       "detail": "Apple's first folding iPhone, the US$1,999 iPhone Duo, has more than 100,000 apps optimised for its two screens."
-    },
-    {
-      "headline": "Gemini glasses pre-orders",
-      "detail": "Google's camera glasses with no display start at US$395 and reach stores on 10 December in the US and Korea."
-    },
-    {
-      "headline": "Prices are rising",
-      "detail": "Apple raised iPhone prices in September; the 256GB iPhone 17 went from US$799 to US$899."
     }
   ],
   "local": [
@@ -387,58 +387,58 @@
       "explain": "Based in Shenzhen."
     },
     {
-      "q": "Who is Apple's CEO now?",
+      "q": "What is unusual on the back of the Xiaomi 18 Pro?",
       "options": [
-        "Tim Cook",
-        "Craig Federighi",
-        "Jeff Williams",
-        "John Ternus"
-      ],
-      "answer": 3,
-      "explain": "Ternus is pushing a faster software process for iOS 28.",
-      "current": true
-    },
-    {
-      "q": "What's the big first for Apple's new OLED MacBook Pro?",
-      "options": [
-        "It's Apple's first touchscreen Mac",
-        "It folds in half",
-        "It has no keyboard",
-        "It runs iOS"
+        "A second screen",
+        "A physical keyboard",
+        "A solar panel",
+        "A headphone jack"
       ],
       "answer": 0,
-      "explain": "It also brings back the lit Apple logo.",
+      "explain": "A 2.7-inch rear display (2.9-inch on the Pro Max) works as a selfie viewfinder and shows notifications.",
       "current": true
     },
     {
-      "q": "Which phone launches globally in Paris on 17 November?",
+      "q": "What is the Xiaomi 18 Pro's European starting price?",
       "options": [
-        "Galaxy S27",
-        "Oppo Reno 17",
-        "Xiaomi 18 Pro",
-        "Pixel 11"
+        "€799",
+        "€1,099",
+        "€1,399",
+        "€1,999"
       ],
       "answer": 2,
-      "explain": "With 200MP main and periscope cameras.",
+      "explain": "The Pro Max starts at €1,599.",
+      "current": true
+    },
+    {
+      "q": "How do the global Xiaomi 18 Pro phones differ from the Chinese ones?",
+      "options": [
+        "No 5G",
+        "Smaller batteries",
+        "No Leica cameras",
+        "Lower screen brightness"
+      ],
+      "answer": 1,
+      "explain": "6,000 mAh on the global Pro against 7,000 mAh in China.",
       "current": true
     }
   ],
   "numbers": [
     {
+      "label": "Xiaomi 18 Pro (EU)",
+      "value": "from €1,399"
+    },
+    {
+      "label": "Xiaomi 18 Pro Max (EU)",
+      "value": "from €1,599"
+    },
+    {
       "label": "iPhone Duo",
       "value": "US$1,999"
     },
     {
-      "label": "iPhone 17 (256GB)",
-      "value": "US$899"
-    },
-    {
       "label": "Gemini glasses",
       "value": "from US$395"
-    },
-    {
-      "label": "Xiaomi 18 Pro launch",
-      "value": "17 Nov"
     }
   ]
 }

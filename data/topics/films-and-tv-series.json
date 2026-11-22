@@ -1,10 +1,10 @@
 {
   "slug": "films-and-tv-series",
   "refresh": "weekly",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "topic": "Films and TV series",
   "category": "Culture",
-  "asOf": "16 Nov 2026",
+  "asOf": "23 Nov 2026",
   "tagline": "What everyone's streaming, the films worth seeing, and Hong Kong cinema's comeback.",
   "why": "'Watched anything good lately?' is the safest question in small talk. Streaming has turned TV into a global water-cooler, with Korean, Japanese and Hong Kong shows competing with Hollywood. Knowing the big franchises, the prestige series, the directors people admire and what's trending lets you recommend, react and swap opinions easily.",
   "essentials": [
@@ -197,16 +197,20 @@
   ],
   "now": [
     {
-      "headline": "Ebenezer tops the box office",
-      "detail": "Johnny Depp plays Scrooge in Ti West's take on A Christmas Carol, which opened at No. 1 in the US with about US$19 million on 13-15 November; it's his first wide release there since 2018."
+      "headline": "Hunger Games roars back",
+      "detail": "The Hunger Games: Sunrise on the Reaping opened to about US$120 million in the US and US$225 million worldwide on 20-22 November, despite GTA VI launching the same week."
     },
     {
-      "headline": "Godzilla's record drop",
-      "detail": "Godzilla Minus Zero fell about 75% to US$8.3 million in its second weekend, the worst second-weekend drop for a Godzilla film."
+      "headline": "Rocky biopic expands",
+      "detail": "I Play Rocky, about Sylvester Stallone making Rocky, jumped to No. 2 with US$9.3 million after going from 29 to 2,477 cinemas."
     },
     {
-      "headline": "Hunger Games on Friday",
-      "detail": "The Hunger Games: Sunrise on the Reaping opens 20 November, tracking for a US$50-70 million start."
+      "headline": "Ebenezer slips",
+      "detail": "Johnny Depp's Scrooge film Ebenezer fell 60% to US$7.7 million in its second weekend, for US$32.5 million so far."
+    },
+    {
+      "headline": "Godzilla fades",
+      "detail": "Godzilla Minus Zero is at about US$54.6 million in the US after another 68% drop."
     },
     {
       "headline": "Big December showdown",
@@ -214,11 +218,7 @@
     },
     {
       "headline": "Spider-Man rules 2026",
-      "detail": "Spider-Man: Brand New Day is the year's top film in the US with about US$958 million, ahead of The Odyssey."
-    },
-    {
-      "headline": "On Netflix",
-      "detail": "The One About Matthew Perry leads the series chart, and Keira Knightley's Black Doves is back for season 2."
+      "detail": "Spider-Man: Brand New Day is the year's top film, with about US$2.5 billion worldwide."
     }
   ],
   "local": [
@@ -400,58 +400,58 @@
       "explain": "A record-breaking action film."
     },
     {
-      "q": "Which film was No. 1 at the US box office on 13-15 November 2026?",
+      "q": "Roughly how much did The Hunger Games: Sunrise on the Reaping open to in the US?",
       "options": [
-        "Godzilla Minus Zero",
-        "The Cat in the Hat",
-        "Ebenezer",
-        "Wicked: For Good"
+        "US$40 million",
+        "US$70 million",
+        "US$120 million",
+        "US$250 million"
       ],
       "answer": 2,
-      "explain": "It opened with about US$19 million.",
+      "explain": "About US$120 million domestic and US$225 million worldwide.",
+      "current": true
+    },
+    {
+      "q": "Which film jumped to No. 2 at the US box office on 20-22 November?",
+      "options": [
+        "Ebenezer",
+        "I Play Rocky",
+        "The Cat in the Hat",
+        "Godzilla Minus Zero"
+      ],
+      "answer": 1,
+      "explain": "It went from 29 to 2,477 cinemas and took US$9.3 million.",
       "current": true
     },
     {
       "q": "Who plays Scrooge in Ebenezer?",
       "options": [
         "Johnny Depp",
-        "Jim Carrey",
-        "Michael Caine",
-        "Bill Murray"
+        "Robert Downey Jr.",
+        "Bill Nighy",
+        "Jim Carrey"
       ],
       "answer": 0,
-      "explain": "It's Depp's first US wide release since 2018.",
-      "current": true
-    },
-    {
-      "q": "How far did Godzilla Minus Zero fall in its second weekend?",
-      "options": [
-        "About 25%",
-        "About 50%",
-        "About 90%",
-        "About 75%"
-      ],
-      "answer": 3,
-      "explain": "A record drop for a Godzilla film.",
+      "explain": "Depp's first wide US release since 2018 fell 60% in its second weekend.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "US No. 1 (13-15 Nov)",
-      "value": "Ebenezer, ~$19m"
+      "label": "US No. 1 (20-22 Nov)",
+      "value": "Hunger Games, ~$120m"
+    },
+    {
+      "label": "Hunger Games global opening",
+      "value": "~$225m"
     },
     {
       "label": "No. 2",
-      "value": "The Cat in the Hat, $11.4m"
+      "value": "I Play Rocky, $9.3m"
     },
     {
-      "label": "2026 top film (US)",
-      "value": "Spider-Man: Brand New Day, ~$958m"
-    },
-    {
-      "label": "Hunger Games opens",
-      "value": "20 Nov"
+      "label": "No. 3",
+      "value": "Ebenezer, $7.7m"
     },
     {
       "label": "Doomsday & Dune 3",
