@@ -1,10 +1,10 @@
 {
   "slug": "nba-basketball",
   "refresh": "weekly",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "topic": "NBA basketball",
   "category": "Sports",
-  "asOf": "23 Nov 2026",
+  "asOf": "30 Nov 2026",
   "tagline": "Thirty teams, 82 games, and the most talked-about athletes on social media.",
   "why": "The NBA is the world's top basketball league and probably the most global American sport, hugely popular across Asia. Its stars are celebrities on and off the court, and fans argue endlessly about who's the greatest, which trades make sense, and whether the league is better than it used to be. You can follow it casually through highlights, which come out during Hong Kong mornings.",
   "essentials": [
@@ -205,24 +205,24 @@
   ],
   "now": [
     {
-      "headline": "Wemby drops 50",
-      "detail": "Victor Wembanyama scored 50 points, 32 in the first half, with 19 rebounds, five blocks and four steals as the Spurs beat New Orleans 114-91 on 21 November."
+      "headline": "Spurs edge the Lakers",
+      "detail": "San Antonio came back from 16 down at half-time to beat the Lakers 99-96 on 27 November. Stephon Castle scored 26 and Victor Wembanyama 25 with 16 rebounds; Luka Dončić had 31 for LA."
     },
     {
-      "headline": "A dig at Luka",
-      "detail": "Afterwards Wembanyama joked he's 'not very good at stat padding', which was read as a shot at Luka Dončić."
+      "headline": "NBA Cup knockouts set",
+      "detail": "The win sent the Spurs into the NBA Cup knockout round and knocked the Lakers out. San Antonio lost last season's Cup final to the Knicks."
     },
     {
-      "headline": "Three teams at 14-3",
-      "detail": "San Antonio and the Lakers share the West lead at 14-3 and meet on 27 November. Philadelphia are 14-3 too, top of the East on a five-game win streak."
+      "headline": "Redick's verdict",
+      "detail": "Lakers coach JJ Redick called the Spurs 'the barometer in the West right now'."
     },
     {
-      "headline": "The chasing pack",
-      "detail": "Boston (11-4) and Detroit (10-5) follow in the East; Minnesota and Houston are 12-5 in the West."
+      "headline": "Top of the West",
+      "detail": "The Spurs are 16-4, the Lakers 15-4, and Houston and Memphis 15-5."
     },
     {
-      "headline": "Rock bottom",
-      "detail": "Milwaukee are 1-16 and Sacramento 1-14 on an eight-game losing run."
+      "headline": "Wemby's 50",
+      "detail": "Wembanyama scored 50 points with 19 rebounds against New Orleans on 21 November, then joked he's 'not very good at stat padding'."
     },
     {
       "headline": "Knicks are champs",
@@ -408,58 +408,58 @@
       "explain": "First to four wins."
     },
     {
-      "q": "How many points did Victor Wembanyama score against the Pelicans on 21 November?",
+      "q": "What was the score when the Spurs beat the Lakers on 27 November 2026?",
       "options": [
-        "38",
-        "44",
-        "50",
-        "61"
-      ],
-      "answer": 2,
-      "explain": "He had 50 points and 19 rebounds in a 114-91 win.",
-      "current": true
-    },
-    {
-      "q": "Which team leads the Eastern Conference at 14-3?",
-      "options": [
-        "Boston Celtics",
-        "Philadelphia 76ers",
-        "New York Knicks",
-        "Detroit Pistons"
+        "120-110",
+        "99-96",
+        "88-85",
+        "105-101"
       ],
       "answer": 1,
-      "explain": "The 76ers are on a five-game win streak; Boston are 11-4.",
+      "explain": "San Antonio won 99-96 after trailing 54-38 at half-time.",
       "current": true
     },
     {
-      "q": "Which team has the NBA's worst record at 1-16?",
+      "q": "Who led the Spurs in scoring against the Lakers, with 26 points?",
       "options": [
-        "Sacramento Kings",
-        "Washington Wizards",
-        "Milwaukee Bucks",
-        "Utah Jazz"
+        "Victor Wembanyama",
+        "De'Aaron Fox",
+        "Stephon Castle",
+        "Keldon Johnson"
       ],
       "answer": 2,
-      "explain": "Sacramento are 1-14, so Milwaukee are the only team with 16 losses.",
+      "explain": "Castle scored 26 on 10-of-15 shooting; Wembanyama had 25 and 16 rebounds.",
+      "current": true
+    },
+    {
+      "q": "What did the Spurs' win over the Lakers decide?",
+      "options": [
+        "The West's No. 1 seed",
+        "Nothing, it was preseason",
+        "An NBA Cup knockout place",
+        "A playoff series"
+      ],
+      "answer": 2,
+      "explain": "It was NBA Cup group play: the Spurs went through and the Lakers were knocked out.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "West leaders",
-      "value": "Spurs & Lakers 14-3"
+      "label": "Spurs",
+      "value": "16-4"
     },
     {
-      "label": "East leader",
-      "value": "76ers 14-3"
+      "label": "Lakers",
+      "value": "15-4"
     },
     {
-      "label": "Wembanyama vs Pelicans",
-      "value": "50 pts, 19 reb"
+      "label": "Rockets & Grizzlies",
+      "value": "15-5"
     },
     {
-      "label": "Worst record",
-      "value": "Bucks 1-16"
+      "label": "Spurs v Lakers (27 Nov)",
+      "value": "99-96"
     },
     {
       "label": "Reigning champs",

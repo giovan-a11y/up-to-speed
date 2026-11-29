@@ -1,10 +1,10 @@
 {
   "slug": "tennis",
   "refresh": "weekly",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "topic": "Tennis",
   "category": "Sports",
-  "asOf": "23 Nov 2026",
+  "asOf": "30 Nov 2026",
   "tagline": "Four Grand Slams, one long season, and a new rivalry after the golden era.",
   "why": "Tennis is a global individual sport with a year-round tour, and its biggest events (the four Grand Slams) are cultural moments. After two decades of Federer, Nadal and Djokovic, a new generation led by Jannik Sinner and Carlos Alcaraz has taken over. It's an easy sport to talk about because the storylines are personal: rivalries, comebacks, ageing champions and rising stars.",
   "essentials": [
@@ -197,20 +197,20 @@
   ],
   "now": [
     {
-      "headline": "Alcaraz wins the ATP Finals",
-      "detail": "Carlos Alcaraz beat world No. 1 Alexander Zverev 6-2, 7-6(7) in Turin on 22 November, saving three set points in the tie-break. It's his first ATP Finals title, something Nadal never won."
+      "headline": "Italy win a fourth straight Davis Cup",
+      "detail": "Italy beat Spain 2-1 in the final in Bologna on 29 November. Lorenzo Musetti won the first singles, Carlos Alcaraz beat Flavio Cobolli to level, and Musetti and Andrea Vavassori won the deciding doubles."
     },
     {
-      "headline": "Joining an elite club",
-      "detail": "Alcaraz, 23, is only the fourth man with a career Grand Slam plus the ATP Finals, after Agassi, Federer and Djokovic. He went unbeaten all week, picked up about US$5.17 million, and has won 14 straight matches."
+      "headline": "Musetti the hero",
+      "detail": "Musetti also won singles and doubles in the 2-1 semi-final win over Czechia, Italy's 16th straight Davis Cup tie win."
+    },
+    {
+      "headline": "Alcaraz wins the ATP Finals",
+      "detail": "Alcaraz beat world No. 1 Alexander Zverev 6-2, 7-6(7) in Turin on 22 November for his first ATP Finals title, something Nadal never won."
     },
     {
       "headline": "Zverev ends the year No. 1",
-      "detail": "Despite losing the final, Zverev finishes 2026 as world No. 1 for the first time, on 10,350 points. Sinner is No. 2 and Alcaraz No. 3."
-    },
-    {
-      "headline": "How they got there",
-      "detail": "Zverev beat Daniil Medvedev 7-6, 6-4 and Alcaraz edged Ben Shelton 3-6, 6-3, 7-6 in Saturday's semi-finals."
+      "detail": "Despite losing that final, Zverev finishes 2026 as world No. 1 for the first time. Sinner is No. 2 and Alcaraz No. 3."
     },
     {
       "headline": "Andreeva won the WTA Finals",
@@ -400,50 +400,54 @@
       "explain": "The only grass Slam."
     },
     {
-      "q": "Who won the 2026 ATP Finals in Turin?",
+      "q": "Who won the 2026 Davis Cup?",
       "options": [
-        "Alexander Zverev",
-        "Carlos Alcaraz",
-        "Ben Shelton",
-        "Daniil Medvedev"
-      ],
-      "answer": 1,
-      "explain": "Alcaraz beat Zverev 6-2, 7-6(7) for his first title at the season finale.",
-      "current": true
-    },
-    {
-      "q": "Who finishes 2026 as ATP world No. 1?",
-      "options": [
-        "Jannik Sinner",
-        "Carlos Alcaraz",
-        "Alexander Zverev",
-        "Taylor Fritz"
+        "Spain",
+        "Great Britain",
+        "Italy",
+        "Czechia"
       ],
       "answer": 2,
-      "explain": "It is Zverev's first year-end No. 1, despite losing the Turin final.",
+      "explain": "Italy beat Spain 2-1 in Bologna for a fourth straight title.",
       "current": true
     },
     {
-      "q": "Which player did Alcaraz beat in the Turin semi-finals?",
+      "q": "Who won the deciding doubles in the 2026 Davis Cup final?",
       "options": [
-        "Ben Shelton",
-        "Frances Tiafoe",
-        "Flavio Cobolli",
-        "Arthur Fils"
+        "Musetti and Vavassori",
+        "Bolelli and Vavassori",
+        "Sinner and Berrettini",
+        "Alcaraz and Granollers"
       ],
       "answer": 0,
-      "explain": "He came from a set down to beat Shelton 3-6, 6-3, 7-6.",
+      "explain": "Lorenzo Musetti and Andrea Vavassori clinched it after Alcaraz levelled the tie at 1-1.",
+      "current": true
+    },
+    {
+      "q": "Which Italian did Carlos Alcaraz beat in the Davis Cup final?",
+      "options": [
+        "Lorenzo Musetti",
+        "Jannik Sinner",
+        "Matteo Berrettini",
+        "Flavio Cobolli"
+      ],
+      "answer": 3,
+      "explain": "Alcaraz beat Cobolli to force a deciding doubles, which Spain lost.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "ATP Finals champion",
-      "value": "Carlos Alcaraz"
+      "label": "Davis Cup",
+      "value": "Italy (4th in a row)"
     },
     {
-      "label": "Final score",
-      "value": "6-2, 7-6(7)"
+      "label": "Final",
+      "value": "Italy 2-1 Spain"
+    },
+    {
+      "label": "ATP Finals champion",
+      "value": "Carlos Alcaraz"
     },
     {
       "label": "Year-end ATP No. 1",
@@ -452,10 +456,6 @@
     {
       "label": "WTA No. 1",
       "value": "Elena Rybakina"
-    },
-    {
-      "label": "WTA Finals champion",
-      "value": "Mirra Andreeva"
     }
   ]
 }

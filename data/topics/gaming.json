@@ -1,10 +1,10 @@
 {
   "slug": "gaming",
   "refresh": "weekly",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "topic": "Gaming",
   "category": "Tech",
-  "asOf": "23 Nov 2026",
+  "asOf": "30 Nov 2026",
   "tagline": "Consoles, mobile hits, esports and the biggest entertainment industry on earth.",
   "why": "Gaming is bigger than film and music combined, and it's no longer just teenagers: most adults play something, from mobile games on the MTR to big console releases. Gamers talk about new launches, favourite franchises, platforms and the industry's drama. Knowing the key consoles, games and terms lets you connect with the many people who play.",
   "essentials": [
@@ -201,28 +201,28 @@
   ],
   "now": [
     {
+      "headline": "GTA VI passes 53 million copies",
+      "detail": "Analysts at Alinea estimate Grand Theft Auto VI sold more than 53 million copies and about US$4.7 billion in its first week or so; Take-Two hasn't confirmed the figures."
+    },
+    {
+      "headline": "Already a top-12 seller",
+      "detail": "If the estimates hold, GTA VI is already the 12th best-selling game ever, past The Sims and Cyberpunk 2077, with Super Mario Bros. (about 58 million) next."
+    },
+    {
+      "headline": "PlayStation dominates",
+      "detail": "About three-quarters of sales are on PS5, with Xbox Series X|S at around 13 million copies. Some 7 million players have already logged 50 hours."
+    },
+    {
       "headline": "GTA VI breaks every record",
-      "detail": "Take-Two says Grand Theft Auto VI made about US$3.79 billion in retail sales on its first day, 19 November, calling it the biggest entertainment launch in history."
-    },
-    {
-      "headline": "Bigger than Endgame",
-      "detail": "One day of GTA VI beat Avengers: Endgame's entire lifetime box office of about US$2.94 billion; GTA V made about US$1 billion in its first three days."
-    },
-    {
-      "headline": "32.5 million before launch",
-      "detail": "The game sold 32.5 million copies before release, a record, on PlayStation 5 and Xbox Series X|S."
+      "detail": "Take-Two said the game made about US$3.79 billion on day one, 19 November, more than Avengers: Endgame's whole box office."
     },
     {
       "headline": "Reviews are glowing",
-      "detail": "GTA VI reportedly sits at 99 on Metacritic."
-    },
-    {
-      "headline": "A shaky eve",
-      "detail": "A PlayStation Network outage on 18 November hit sign-ins and downloads before launch; the install is up to 212GB. A PC version is reportedly coming in early 2027."
+      "detail": "GTA VI sits at 99 on Metacritic and has no microtransactions at launch. A PC version is reportedly planned for early 2027."
     },
     {
       "headline": "Game Awards on 10 December",
-      "detail": "GTA VI and the Switch 2 Ocarina of Time remake are among the titles in the running."
+      "detail": "GTA VI is nominated for Game of the Year at The Game Awards."
     }
   ],
   "local": [
@@ -404,58 +404,58 @@
       "explain": "Also Dark Souls."
     },
     {
-      "q": "About how much did GTA VI make on its first day?",
+      "q": "Roughly how many copies has GTA VI sold in its first nine days or so, by analysts' estimates?",
       "options": [
-        "US$815 million",
-        "US$1.5 billion",
-        "US$3.79 billion",
-        "US$10 billion"
+        "10 million",
+        "53 million",
+        "25 million",
+        "150 million"
       ],
-      "answer": 2,
-      "explain": "Take-Two's estimate of first-day retail sales, a record for any entertainment launch.",
+      "answer": 1,
+      "explain": "Alinea Analytics estimates more than 53 million copies and about US$4.7 billion.",
       "current": true
     },
     {
-      "q": "Which film's lifetime box office did GTA VI's first day beat?",
+      "q": "On which console have most GTA VI copies been sold?",
       "options": [
-        "Avengers: Endgame",
-        "Titanic",
-        "Barbie",
-        "Frozen II"
+        "PlayStation 5",
+        "Xbox Series X|S",
+        "Nintendo Switch 2",
+        "PC"
       ],
       "answer": 0,
-      "explain": "Endgame made about US$2.94 billion in total.",
+      "explain": "About three-quarters of sales are on PS5; there's no PC version yet.",
       "current": true
     },
     {
-      "q": "When is GTA VI reportedly coming to PC?",
+      "q": "Which best-seller is GTA VI's next target to reach the all-time top 10?",
       "options": [
-        "Launch day",
-        "Christmas 2026",
-        "Early 2027",
-        "Never"
+        "Tetris",
+        "Minecraft",
+        "Red Dead Redemption 2",
+        "Super Mario Bros."
       ],
-      "answer": 2,
-      "explain": "Only PS5 and Xbox versions are out; reports point to early 2027 for PC.",
+      "answer": 3,
+      "explain": "Super Mario Bros. has sold about 58 million copies.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "GTA VI day-one sales",
-      "value": "~US$3.79bn"
+      "label": "GTA VI copies (est.)",
+      "value": "53m+ in ~9 days"
     },
     {
-      "label": "Pre-launch copies",
-      "value": "32.5m"
+      "label": "GTA VI first-week revenue (est.)",
+      "value": "~US$4.7bn"
+    },
+    {
+      "label": "Day-one sales",
+      "value": "~US$3.79bn"
     },
     {
       "label": "Metacritic",
       "value": "99"
-    },
-    {
-      "label": "Install size",
-      "value": "up to 212GB"
     },
     {
       "label": "Game Awards",

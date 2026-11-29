@@ -1,10 +1,10 @@
 {
   "slug": "smartphones-and-gadgets",
   "refresh": "weekly",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "topic": "Smartphones and gadgets",
   "category": "Tech",
-  "asOf": "23 Nov 2026",
+  "asOf": "30 Nov 2026",
   "tagline": "iPhone vs Android, folding phones, and the gadgets everyone's carrying.",
   "why": "Your phone is the device you use most, so phones and gadgets are an easy topic with almost anyone. People compare iPhones and Androids, cameras and batteries, and talk about new launches like foldables and AI features. In Hong Kong you'll see the latest iPhones alongside Chinese brands like Huawei and Xiaomi, so knowing the landscape helps.",
   "essentials": [
@@ -185,20 +185,20 @@
   ],
   "now": [
     {
-      "headline": "Xiaomi 18 Pro goes global",
-      "detail": "Xiaomi launched the 18 Pro and 18 Pro Max in Europe on 17 November from €1,399 and €1,599. Both have a small rear screen, a 200MP main camera and a 200MP 5x periscope."
+      "headline": "Vivo X500 series lands in India",
+      "detail": "Vivo launched the X500, X500 Pro and X500 Pro Max on 26 November from ₹1,19,999, with sales from 3 December. The Pro Max has a 200MP Zeiss telephoto and an 8,000 mAh battery."
     },
     {
-      "headline": "Smaller batteries abroad",
-      "detail": "The global 18 Pro gets a 6,000 mAh battery and the Pro Max 7,050 mAh, less than the 7,000 and 8,500 mAh Chinese versions. No US launch is planned."
+      "headline": "Motorola's US$1,600 flagship",
+      "detail": "The Motorola Signature 27 went on sale unlocked in the US on 26 November at US$1,599.99, with a 200MP periscope, a 7,000 mAh battery and seven years of updates. It reaches India on 9 December."
+    },
+    {
+      "headline": "Xiaomi 18 Pro goes global",
+      "detail": "Xiaomi's 18 Pro and 18 Pro Max, with a small rear screen and two 200MP cameras, launched in Europe from €1,399 and €1,599; an India launch is expected in December."
     },
     {
       "headline": "First touchscreen Mac",
       "detail": "Apple's OLED MacBook Pro, its first touchscreen Mac, is shipping, alongside the HomeView smart-home hub and a new Apple TV 4K."
-    },
-    {
-      "headline": "Apple's AI agent",
-      "detail": "Bloomberg reports Apple is in early work on its own AI agent that can control your computer."
     },
     {
       "headline": "Gemini glasses in December",
@@ -387,50 +387,54 @@
       "explain": "Based in Shenzhen."
     },
     {
-      "q": "What is unusual on the back of the Xiaomi 18 Pro?",
+      "q": "What is the US price of the Motorola Signature 27?",
       "options": [
-        "A second screen",
-        "A physical keyboard",
-        "A solar panel",
-        "A headphone jack"
-      ],
-      "answer": 0,
-      "explain": "A 2.7-inch rear display (2.9-inch on the Pro Max) works as a selfie viewfinder and shows notifications.",
-      "current": true
-    },
-    {
-      "q": "What is the Xiaomi 18 Pro's European starting price?",
-      "options": [
-        "€799",
-        "€1,099",
-        "€1,399",
-        "€1,999"
+        "US$799",
+        "US$1,099",
+        "US$1,599.99",
+        "US$2,199"
       ],
       "answer": 2,
-      "explain": "The Pro Max starts at €1,599.",
+      "explain": "It went on sale unlocked on 26 November at US$1,599.99, in one 12GB/512GB version.",
       "current": true
     },
     {
-      "q": "How do the global Xiaomi 18 Pro phones differ from the Chinese ones?",
+      "q": "Which camera maker brands the Vivo X500 series' lenses?",
       "options": [
-        "No 5G",
-        "Smaller batteries",
-        "No Leica cameras",
-        "Lower screen brightness"
+        "Zeiss",
+        "Leica",
+        "Hasselblad",
+        "Sony"
+      ],
+      "answer": 0,
+      "explain": "Vivo works with Zeiss; the Pro Max has a 200MP Zeiss APO telephoto.",
+      "current": true
+    },
+    {
+      "q": "How many years of updates does Motorola promise for the Signature 27?",
+      "options": [
+        "Two",
+        "Seven",
+        "Four",
+        "Ten"
       ],
       "answer": 1,
-      "explain": "6,000 mAh on the global Pro against 7,000 mAh in China.",
+      "explain": "Seven OS updates and up to seven years of security patches.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "Xiaomi 18 Pro (EU)",
-      "value": "from €1,399"
+      "label": "Vivo X500 (India)",
+      "value": "from ₹1,19,999"
     },
     {
-      "label": "Xiaomi 18 Pro Max (EU)",
-      "value": "from €1,599"
+      "label": "Motorola Signature 27",
+      "value": "US$1,599.99"
+    },
+    {
+      "label": "Xiaomi 18 Pro (EU)",
+      "value": "from €1,399"
     },
     {
       "label": "iPhone Duo",

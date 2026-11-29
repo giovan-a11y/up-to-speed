@@ -1,10 +1,10 @@
 {
   "slug": "k-pop-and-canto-pop",
   "refresh": "weekly",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "topic": "K-pop and Canto-pop",
   "category": "Culture",
-  "asOf": "23 Nov 2026",
+  "asOf": "30 Nov 2026",
   "tagline": "Idols, fandoms, comeback stages and Hong Kong's own pop legends.",
   "why": "K-pop is a global cultural force, and Canto-pop is the soundtrack of Hong Kong. Fans follow groups closely, buy albums, attend concerts and debate who's best. In Hong Kong, Canto-pop has had a revival led by boy band MIRROR, while legends like Leslie Cheung and Anita Mui still define the city's culture. Knowing the key names and fan language makes music small talk easy.",
   "essentials": [
@@ -201,28 +201,28 @@
   ],
   "now": [
     {
+      "headline": "BTS sweep MAMA",
+      "detail": "BTS won Artist of the Year and Album of the Year for Arirang at the 2026 MAMA Awards at Kyocera Dome Osaka on 20-21 November."
+    },
+    {
+      "headline": "CORTIS take Song of the Year",
+      "detail": "Rookie group CORTIS won the Song of the Year grand prize for RedRed, and ENHYPEN won Fans' Choice for a second year in a row."
+    },
+    {
+      "headline": "BIGBANG honoured",
+      "detail": "BIGBANG were named Music Visionary of the Year and won Best Music Video for BiiiG, capping a year that included a record four-show stand at Kai Tak."
+    },
+    {
       "headline": "BTS bring ARIRANG to Asia",
-      "detail": "BTS opened the Asia-Pacific leg of their ARIRANG tour in Kaohsiung on 19 November, with the Saturday show screened live in cinemas in more than 80 countries."
+      "detail": "BTS's Asia-Pacific tour leg has 21 shows in seven cities, including Hong Kong (dates not yet announced). Singapore's National Stadium hosts four shows from 17 December."
     },
     {
-      "headline": "Hong Kong is on the list",
-      "detail": "The leg has 21 concerts in seven Asian cities, including Bangkok, Kuala Lumpur, Singapore, Jakarta, Hong Kong and Bulacan; Hong Kong dates haven't been announced yet."
+      "headline": "Other MAMA winners",
+      "detail": "IVE won Best Female Group, Hwasa Best Female Vocal for Good Goodbye, and LE SSERAFIM with j-hope Best Collaboration for Spaghetti."
     },
     {
-      "headline": "Singapore and Jakarta in December",
-      "detail": "BTS play four shows at Singapore's National Stadium on 17, 19, 20 and 22 December and Jakarta on 29 December, then Melbourne and Sydney in February 2027."
-    },
-    {
-      "headline": "BIGBANG's record Kai Tak run",
-      "detail": "G-Dragon, Taeyang and Daesung played four XX: Cosmos shows at Kai Tak, including an added show on 17 November, their first four-show stand in one city."
-    },
-    {
-      "headline": "More November releases",
-      "detail": "NAYEON and ENHYPEN dropped new music on 20 November, and TAEYEON's album Unspecial is out on 30 November."
-    },
-    {
-      "headline": "Jennie's Netflix song",
-      "detail": "BLACKPINK's Jennie released Someone to Hold for the Netflix film Steps on 6 November."
+      "headline": "TAEYEON's new album",
+      "detail": "Girls' Generation's TAEYEON releases her album Unspecial on 30 November."
     }
   ],
   "local": [
@@ -404,39 +404,39 @@
       "explain": "YG Entertainment."
     },
     {
-      "q": "Where did BTS start the Asia-Pacific leg of their ARIRANG tour?",
+      "q": "Which act won Artist of the Year at the 2026 MAMA Awards?",
       "options": [
-        "Seoul",
-        "Kaohsiung",
-        "Tokyo",
-        "Bangkok"
+        "BLACKPINK",
+        "BTS",
+        "Stray Kids",
+        "SEVENTEEN"
       ],
       "answer": 1,
-      "explain": "Three shows at Kaohsiung National Stadium from 19 November.",
+      "explain": "BTS also took Album of the Year for Arirang.",
       "current": true
     },
     {
-      "q": "How many shows will BTS play at Singapore's National Stadium in December?",
+      "q": "Where were the 2026 MAMA Awards held?",
       "options": [
-        "One",
-        "Two",
-        "Four",
-        "Six"
+        "Kai Tak Stadium, Hong Kong",
+        "Gocheok Sky Dome, Seoul",
+        "Kyocera Dome, Osaka",
+        "Las Vegas"
       ],
       "answer": 2,
-      "explain": "On 17, 19, 20 and 22 December.",
+      "explain": "The two-night show was at Kyocera Dome Osaka on 20-21 November.",
       "current": true
     },
     {
-      "q": "Where do BTS head after Asia, in February 2027?",
+      "q": "Which group won Song of the Year at MAMA 2026 with RedRed?",
       "options": [
-        "London and Paris",
-        "Melbourne and Sydney",
-        "Los Angeles",
-        "São Paulo"
+        "CORTIS",
+        "ENHYPEN",
+        "ILLIT",
+        "ATEEZ"
       ],
-      "answer": 1,
-      "explain": "Five shows across Melbourne and Sydney wrap the Asia-Pacific leg.",
+      "answer": 0,
+      "explain": "Rookie group CORTIS took the Song of the Year grand prize.",
       "current": true
     }
   ],

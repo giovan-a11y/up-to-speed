@@ -1,10 +1,10 @@
 {
   "slug": "films-and-tv-series",
   "refresh": "weekly",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "topic": "Films and TV series",
   "category": "Culture",
-  "asOf": "23 Nov 2026",
+  "asOf": "30 Nov 2026",
   "tagline": "What everyone's streaming, the films worth seeing, and Hong Kong cinema's comeback.",
   "why": "'Watched anything good lately?' is the safest question in small talk. Streaming has turned TV into a global water-cooler, with Korean, Japanese and Hong Kong shows competing with Hollywood. Knowing the big franchises, the prestige series, the directors people admire and what's trending lets you recommend, react and swap opinions easily.",
   "essentials": [
@@ -197,28 +197,28 @@
   ],
   "now": [
     {
-      "headline": "Hunger Games roars back",
-      "detail": "The Hunger Games: Sunrise on the Reaping opened to about US$120 million in the US and US$225 million worldwide on 20-22 November, despite GTA VI launching the same week."
+      "headline": "Hunger Games wins Thanksgiving",
+      "detail": "The Hunger Games: Sunrise on the Reaping took about US$83.5 million over the five-day US holiday, for roughly US$231 million so far, already past the US$166 million of the 2023 prequel."
     },
     {
-      "headline": "Rocky biopic expands",
-      "detail": "I Play Rocky, about Sylvester Stallone making Rocky, jumped to No. 2 with US$9.3 million after going from 29 to 2,477 cinemas."
+      "headline": "Disney's Hexed stumbles",
+      "detail": "Disney's original animated film Hexed, with Hailee Steinfeld, opened to about US$34 million over five days despite costing at least US$200 million, similar to Wish's slow 2023 start."
     },
     {
-      "headline": "Ebenezer slips",
-      "detail": "Johnny Depp's Scrooge film Ebenezer fell 60% to US$7.7 million in its second weekend, for US$32.5 million so far."
+      "headline": "Focker-In-Law opens",
+      "detail": "The new Meet the Parents sequel made about US$10.5 million on its opening Friday and was on course for around US$40 million over five days."
     },
     {
-      "headline": "Godzilla fades",
-      "detail": "Godzilla Minus Zero is at about US$54.6 million in the US after another 68% drop."
+      "headline": "A quiet holiday overall",
+      "detail": "The Thanksgiving weekend took about US$224 million, well down on last year's US$290 million from Zootopia 2 and Wicked: For Good."
+    },
+    {
+      "headline": "Depp's Ebenezer holds on",
+      "detail": "Johnny Depp's Scrooge film is at about US$48 million in the US and should keep earning through December; I Play Rocky is at US$23 million."
     },
     {
       "headline": "Big December showdown",
       "detail": "Avengers: Doomsday and Dune: Part Three both open on 18 December."
-    },
-    {
-      "headline": "Spider-Man rules 2026",
-      "detail": "Spider-Man: Brand New Day is the year's top film, with about US$2.5 billion worldwide."
     }
   ],
   "local": [
@@ -400,58 +400,58 @@
       "explain": "A record-breaking action film."
     },
     {
-      "q": "Roughly how much did The Hunger Games: Sunrise on the Reaping open to in the US?",
+      "q": "Which film topped the US box office over Thanksgiving 2026?",
       "options": [
-        "US$40 million",
-        "US$70 million",
-        "US$120 million",
-        "US$250 million"
+        "Hexed",
+        "Focker-In-Law",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Ebenezer"
       ],
       "answer": 2,
-      "explain": "About US$120 million domestic and US$225 million worldwide.",
+      "explain": "It took about US$83.5 million over five days in its second weekend.",
       "current": true
     },
     {
-      "q": "Which film jumped to No. 2 at the US box office on 20-22 November?",
+      "q": "What is Hexed?",
       "options": [
-        "Ebenezer",
-        "I Play Rocky",
-        "The Cat in the Hat",
-        "Godzilla Minus Zero"
-      ],
-      "answer": 1,
-      "explain": "It went from 29 to 2,477 cinemas and took US$9.3 million.",
-      "current": true
-    },
-    {
-      "q": "Who plays Scrooge in Ebenezer?",
-      "options": [
-        "Johnny Depp",
-        "Robert Downey Jr.",
-        "Bill Nighy",
-        "Jim Carrey"
+        "An original Disney animated fantasy",
+        "A Marvel spin-off",
+        "A horror remake",
+        "A Netflix series"
       ],
       "answer": 0,
-      "explain": "Depp's first wide US release since 2018 fell 60% in its second weekend.",
+      "explain": "Disney's original animated film, voiced by Hailee Steinfeld and Rashida Jones, had a soft US$34 million start.",
+      "current": true
+    },
+    {
+      "q": "Which comedy franchise returned with Focker-In-Law?",
+      "options": [
+        "The Hangover",
+        "Meet the Parents",
+        "Home Alone",
+        "American Pie"
+      ],
+      "answer": 1,
+      "explain": "It's the latest in the Meet the Parents / Fockers series.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "US No. 1 (20-22 Nov)",
-      "value": "Hunger Games, ~$120m"
+      "label": "US No. 1 (Thanksgiving)",
+      "value": "Hunger Games, ~$83.5m 5-day"
     },
     {
-      "label": "Hunger Games global opening",
-      "value": "~$225m"
+      "label": "Hunger Games US total",
+      "value": "~$231m"
     },
     {
-      "label": "No. 2",
-      "value": "I Play Rocky, $9.3m"
+      "label": "Hexed 5-day opening",
+      "value": "~$34m"
     },
     {
-      "label": "No. 3",
-      "value": "Ebenezer, $7.7m"
+      "label": "Thanksgiving total",
+      "value": "~$224m (vs $290m in 2025)"
     },
     {
       "label": "Doomsday & Dune 3",

@@ -1,10 +1,10 @@
 {
   "slug": "ai",
   "refresh": "weekly",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "topic": "AI",
   "category": "Tech",
-  "asOf": "23 Nov 2026",
+  "asOf": "30 Nov 2026",
   "tagline": "Chatbots, chips and the trillion-dollar race everyone has an opinion on.",
   "why": "Artificial intelligence went from a research topic to everyday life when ChatGPT launched in late 2022. Now it's in workplaces, phones and the stock market, and everyone talks about which tools they use, whether AI will take jobs, and how fast it's improving. You don't need to be technical; knowing the key players, terms and debates is enough to hold your own.",
   "essentials": [
@@ -189,28 +189,28 @@
   ],
   "now": [
     {
-      "headline": "Anthropic goes public",
-      "detail": "The Claude maker priced its IPO at US$83 a share on 18 November, raising about US$81 billion, the biggest IPO ever. Shares (ticker ANT) closed day one up 17% at US$97.17, then fell 8.5% on Friday in a tech sell-off."
+      "headline": "Jensen Huang returns to Nvidia",
+      "detail": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November after US officials found no national security risk; interim CEO Colette Kress goes back to being CFO. The shares jumped 31% that day."
     },
     {
-      "headline": "Nvidia's record quarter",
-      "detail": "Under interim CEO Colette Kress, Nvidia's revenue doubled to US$115.8 billion, but its shares fell more than 20% on the week. The board says it won't bring Jensen Huang back."
+      "headline": "GPT-6.2 gets rough reviews",
+      "detail": "Early testers panned OpenAI's GPT-6.2 Astra, with Ethan Mollick calling it 'very uneven & weird' and Dan Shipper saying it disappointed next to Claude Fable 5.2. Astra costs US$8 in and US$40 out per million tokens."
     },
     {
-      "headline": "GPT-6.2 arrives",
-      "detail": "OpenAI released GPT-6.2 Astra for hard projects and GPT-6.2 Sol for everyday agent work on 17 November, for paid ChatGPT and Codex users."
+      "headline": "Claude Fable 5.2 tops the leaderboard",
+      "detail": "Anthropic's Fable 5.2 ranks No. 1 on the Artificial Analysis Intelligence Index with 65, ahead of GPT-6.2 Astra (62) and Google's new Gemini 4 Neon (61)."
     },
     {
-      "headline": "Google's Gemini 4 Hydrogen",
-      "detail": "Google launched the cheaper Gemini 4 Hydrogen with a 1-million-token context, and an 'Orchestrator' that has Gemini 4 Carbon plan while Hydrogen does the work."
+      "headline": "Gemini 4 Neon lands",
+      "detail": "Google's Gemini 4 Neon costs US$3 in and US$15 out per million tokens with a 1-million-token context, and Google says it's 32% cheaper per task than Gemini 4 Carbon. Carbon's price doubles on 1 December."
     },
     {
-      "headline": "Alibaba closes up Qwen",
-      "detail": "Alibaba's new Qwen4-Max is API-only, with no open weights, a change from its earlier open releases."
+      "headline": "Anthropic after the IPO",
+      "detail": "Anthropic's record US$81 billion IPO valued it near US$1.5 trillion. The shares dipped below the US$83 offer price on 24 November, then rallied to about US$91.88 on Friday."
     },
     {
-      "headline": "Meta's Muse privacy row",
-      "detail": "Meta's Muse agent drew complaints after reports that staff could see users' private messages and bank balances; Meta says testers use internal versions."
+      "headline": "Grok deepfake lawsuits",
+      "detail": "Oregon and Virginia sued over the guardrails on X's Grok chatbot after a wave of AI deepfakes."
     }
   ],
   "local": [
@@ -391,58 +391,62 @@
       "explain": "Nobel laureate 2024."
     },
     {
-      "q": "At what price did Anthropic's IPO shares price?",
+      "q": "Who did Nvidia's board reinstate as CEO on 23 November 2026?",
       "options": [
-        "US$70",
-        "US$78",
-        "US$83",
-        "US$111"
+        "Colette Kress",
+        "Sam Altman",
+        "Jensen Huang",
+        "Satya Nadella"
       ],
       "answer": 2,
-      "explain": "Above the US$70-78 range; the first trade came at US$111.50.",
+      "explain": "Co-founder Jensen Huang returned; Kress went back to being CFO.",
       "current": true
     },
     {
-      "q": "What are OpenAI's two new GPT-6.2 models called?",
+      "q": "Which model leads the Artificial Analysis Intelligence Index in late November 2026?",
       "options": [
-        "Astra and Sol",
-        "Hydrogen and Carbon",
-        "Orion and Nova",
-        "Fable and Mythos"
+        "Claude Fable 5.2",
+        "GPT-6.2 Astra",
+        "Gemini 4 Neon",
+        "Qwen4-Max"
       ],
       "answer": 0,
-      "explain": "Astra is for hard projects, Sol for everyday and agent tasks.",
+      "explain": "Fable 5.2 scores 65, ahead of GPT-6.2 Astra on 62 and Gemini 4 Neon on 61.",
       "current": true
     },
     {
-      "q": "How much revenue did Nvidia report for its latest quarter?",
+      "q": "What is Google's newest Gemini 4 model, launched at US$3/US$15 per million tokens?",
       "options": [
-        "US$57bn",
-        "US$85bn",
-        "US$115.8bn",
-        "US$200bn"
+        "Gemini 4 Argon",
+        "Gemini 4 Neon",
+        "Gemini 4 Ultra",
+        "Gemini 4 Helium"
       ],
-      "answer": 2,
-      "explain": "Up 103% on a year ago, with about US$130 billion guided for next quarter.",
+      "answer": 1,
+      "explain": "Gemini 4 Neon has a 1-million-token context and no free tier.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "Anthropic IPO price",
-      "value": "US$83/share"
+      "label": "Top model (AA Index)",
+      "value": "Claude Fable 5.2, 65"
     },
     {
-      "label": "Anthropic first-day close",
-      "value": "US$97.17 (+17%)"
+      "label": "GPT-6.2 Astra price",
+      "value": "US$8 / US$40 per M tokens"
     },
     {
-      "label": "Anthropic raise",
-      "value": "~US$81bn, a record"
+      "label": "Gemini 4 Neon price",
+      "value": "US$3 / US$15 per M tokens"
     },
     {
-      "label": "Nvidia Q3 revenue",
-      "value": "US$115.8bn (+103%)"
+      "label": "Anthropic share price",
+      "value": "US$91.88 (27 Nov)"
+    },
+    {
+      "label": "Nvidia on Huang's return",
+      "value": "+31% in a day"
     }
   ]
 }

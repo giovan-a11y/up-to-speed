@@ -1,10 +1,10 @@
 {
   "slug": "formula-1",
   "refresh": "weekly",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "topic": "Formula 1",
   "category": "Sports",
-  "asOf": "23 Nov 2026",
+  "asOf": "30 Nov 2026",
   "tagline": "Twenty-two drivers, 11 teams, 24 races, and more politics than a royal court.",
   "why": "Formula 1 is the top level of single-seater motor racing: the fastest circuit cars on earth, racing on a calendar that spans five continents from March to December. Netflix's Drive to Survive (2019 onward) and the 2025 Brad Pitt film F1 turned it into a mainstream obsession. Fans love the driver rivalries, the engineering arms race and the team drama as much as the racing itself.",
   "essentials": [
@@ -229,28 +229,28 @@
   ],
   "now": [
     {
-      "headline": "Verstappen wins in Vegas",
-      "detail": "Max Verstappen won the Las Vegas GP on 21 November from pole, ahead of McLaren's Lando Norris and Oscar Piastri. It was his third win on the Strip."
+      "headline": "Antonelli wins in Qatar",
+      "detail": "Champion Kimi Antonelli won the Qatar GP on 29 November, his 10th win of the season, 31 seconds ahead of Mercedes team-mate George Russell, with Oscar Piastri third."
     },
     {
-      "headline": "Antonelli's grid penalty",
-      "detail": "Champion Kimi Antonelli was quickest in qualifying but took a five-place penalty for engine changes, then faded to fourth late in the race."
+      "headline": "Russell's debris drama",
+      "detail": "Pole-sitter Russell picked up debris under his car on lap 2 after an incident involving Arvid Lindblad, and a 10-second pit stop as the crew tried to clear it cost him the lead. Toto Wolff then told the pair to stop racing."
     },
     {
-      "headline": "Ferrari pair penalised",
-      "detail": "Lewis Hamilton got 10 seconds for gaining an advantage off track and Charles Leclerc got 10 seconds for contact with him. A Safety Car came out after Sergio Pérez and Rafael Câmara collided."
+      "headline": "Verstappen locks up second",
+      "detail": "Max Verstappen finished fourth, enough to confirm him as runner-up to Antonelli in the championship. Lando Norris was fifth."
     },
     {
-      "headline": "Fight for P2",
-      "detail": "Verstappen (304) now looks safe in second, with Hamilton (267), Russell (264) and Norris (264) scrapping for third with two races left."
+      "headline": "Ferrari settle for P2",
+      "detail": "Mercedes are teams' champions and Ferrari have secured second in the constructors'; McLaren and Red Bull are tied on points for third. Hamilton and Leclerc were told to hold sixth and seventh."
     },
     {
       "headline": "Antonelli is world champion",
       "detail": "Mercedes' Kimi Antonelli clinched the 2026 title in Mexico City on 1 November at 20 years and 68 days, the youngest champion ever."
     },
     {
-      "headline": "Two to go",
-      "detail": "Qatar (29 November) and Abu Dhabi (6 December) close the season."
+      "headline": "One to go",
+      "detail": "The season ends at Abu Dhabi on 6 December, where the F2 title is also decided between Alexander Dunne and Nikola Tsolov."
     }
   ],
   "local": [
@@ -441,62 +441,62 @@
       "explain": "Macau's Guia circuit hosts F3, GT and motorbike races."
     },
     {
-      "q": "Who won the 2026 Las Vegas Grand Prix?",
+      "q": "Who won the 2026 Qatar Grand Prix?",
       "options": [
-        "Lando Norris",
-        "Kimi Antonelli",
+        "George Russell",
         "Max Verstappen",
-        "Oscar Piastri"
+        "Oscar Piastri",
+        "Kimi Antonelli"
       ],
-      "answer": 2,
-      "explain": "Verstappen won from pole, with Norris and Piastri completing the podium.",
+      "answer": 3,
+      "explain": "Antonelli won from Russell and Piastri, his 10th win of 2026.",
       "current": true
     },
     {
-      "q": "Why did Kimi Antonelli not start from pole in Las Vegas?",
+      "q": "What ruined pole-sitter George Russell's race in Qatar?",
       "options": [
-        "He crashed in qualifying",
-        "A five-place penalty for engine changes",
-        "His lap time was deleted",
-        "He started from the pit lane by choice"
-      ],
-      "answer": 1,
-      "explain": "He set the fastest qualifying time but power unit changes cost him five grid places.",
-      "current": true
-    },
-    {
-      "q": "Which two Ferrari drivers got 10-second penalties in Las Vegas?",
-      "options": [
-        "Hamilton and Leclerc",
-        "Leclerc and Sainz",
-        "Hamilton and Bearman",
-        "Leclerc and Ocon"
+        "Debris stuck under his car",
+        "An engine failure",
+        "A collision with Antonelli",
+        "A drive-through penalty"
       ],
       "answer": 0,
-      "explain": "Hamilton for leaving the track and gaining an advantage, Leclerc for contact with Hamilton.",
+      "explain": "Debris from a lap-2 incident lodged under his Mercedes and made his second stop take about 10 seconds.",
+      "current": true
+    },
+    {
+      "q": "Which team secured second in the 2026 constructors' championship in Qatar?",
+      "options": [
+        "McLaren",
+        "Ferrari",
+        "Red Bull",
+        "Aston Martin"
+      ],
+      "answer": 1,
+      "explain": "Ferrari locked up P2 behind Mercedes; McLaren and Red Bull are tied for third.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "Champion",
-      "value": "Kimi Antonelli, 402 pts"
+      "value": "Kimi Antonelli (10 wins)"
     },
     {
-      "label": "2nd",
-      "value": "Verstappen 304"
-    },
-    {
-      "label": "3rd",
-      "value": "Hamilton 267"
-    },
-    {
-      "label": "Las Vegas winner",
+      "label": "Runner-up",
       "value": "Max Verstappen"
     },
     {
-      "label": "Next race",
-      "value": "Qatar, 29 Nov"
+      "label": "Qatar podium",
+      "value": "Antonelli, Russell, Piastri"
+    },
+    {
+      "label": "Teams' champions",
+      "value": "Mercedes"
+    },
+    {
+      "label": "Final race",
+      "value": "Abu Dhabi, 6 Dec"
     }
   ],
   "deep": [

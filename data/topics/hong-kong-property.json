@@ -1,10 +1,10 @@
 {
   "slug": "hong-kong-property",
   "refresh": "weekly",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "topic": "Hong Kong property",
   "category": "Money",
-  "asOf": "23 Nov 2026",
+  "asOf": "30 Nov 2026",
   "tagline": "The world's most expensive homes, nano flats, and everyone's favourite topic.",
   "why": "Property is Hong Kong's national obsession. Homes are among the most expensive on earth relative to income, so buying, renting, mortgages and prices come up at every family dinner. After years of falling prices since 2021, the market has been trying to find a bottom. Knowing the vocabulary, the big developers and the policy changes makes you fluent in the city's favourite small talk.",
   "essentials": [
@@ -185,28 +185,28 @@
   ],
   "now": [
     {
-      "headline": "Six weeks of falls",
-      "detail": "Centaline's CCL fell 0.66% to 157.56 in the week to 20 November, its sixth straight drop and a 25-week low. It is now 2.84% below August's peak of 162.16."
+      "headline": "Seven weeks of falls",
+      "detail": "Centaline's CCL slipped 0.15% to 157.32 in the week to 27 November, its seventh straight drop and the longest losing run in nearly three years. It's at a near seven-month low, 2.98% below August's peak of 162.16."
     },
     {
-      "headline": "Every district down",
-      "detail": "All eight CCL sub-indices fell in the same week for the first time since February 2025; New Territories East dropped 2.58%."
+      "headline": "Island and Kowloon bounce, New Territories slide",
+      "detail": "Hong Kong Island rose 0.63% and Kowloon 0.9%, but New Territories West fell 1.39% to a six-month low and New Territories East dropped 1.23%."
     },
     {
-      "headline": "Heading for 155?",
-      "detail": "Centaline expects the index to test 155 by year-end, though it is still up about 9% on the year."
+      "headline": "Heading for 155",
+      "detail": "Centaline still expects the index to test 155 by year-end, blaming discounted new launches and a likely Fed hike in December. The CCL is still up about 9% this year."
     },
     {
-      "headline": "New-home price war",
-      "detail": "Developers keep pricing new launches aggressively, which pulls buyers away from resale flats."
+      "headline": "Official prices dip",
+      "detail": "The government's private home price index fell 0.59% in October, ending two months of gains; prices are about 6.5% up on the year but nearly 20% below the 2021 peak."
     },
     {
-      "headline": "Market jitters",
-      "detail": "The Hang Seng lost 5% last week and the Fed is almost certain to hike in December, which worries buyers watching HIBOR. Most banks cap effective mortgage rates at 3.25%."
+      "headline": "Rents keep hitting records",
+      "detail": "Rents set a 12th straight record and are up about 6.3% in the first ten months of 2026, led by Ho Man Tin (+15%) and Tseung Kwan O (+10%). Savills expects luxury rents to rise up to 5% more this quarter."
     },
     {
-      "headline": "Rents at a record",
-      "detail": "The official rent index hit a new high in September, up 6.2% year on year."
+      "headline": "Vanke's debt squeeze",
+      "detail": "Mainland developer China Vanke is asking bondholders to accept just 5% upfront and push the rest of a bond to 2029, with a vote due 8-10 December."
     }
   ],
   "local": [
@@ -387,62 +387,62 @@
       "explain": "Or the prime rate."
     },
     {
-      "q": "How many weeks in a row has Centaline's CCL index fallen?",
+      "q": "How many weeks in a row had Centaline's CCL fallen by 27 November 2026?",
       "options": [
-        "Two",
-        "Four",
-        "Six",
-        "Ten"
+        "Three",
+        "Five",
+        "Seven",
+        "Twelve"
       ],
       "answer": 2,
-      "explain": "Six straight weekly falls took it to 157.56, a 25-week low.",
+      "explain": "Seven straight falls, the longest run in nearly three years.",
       "current": true
     },
     {
-      "q": "What level does Centaline expect the CCL to test by year-end?",
+      "q": "Which two regional sub-indices rose in the week to 27 November?",
       "options": [
-        "140",
-        "155",
-        "165",
-        "180"
-      ],
-      "answer": 1,
-      "explain": "About 155, roughly 1.6% below where it is now.",
-      "current": true
-    },
-    {
-      "q": "Which area's sub-index fell the most in the week to 20 November?",
-      "options": [
-        "New Territories East",
-        "Hong Kong Island",
-        "Kowloon",
-        "New Territories West"
+        "Hong Kong Island and Kowloon",
+        "NT East and NT West",
+        "Kowloon and NT West",
+        "None of them"
       ],
       "answer": 0,
-      "explain": "NT East dropped 2.58%; all eight sub-indices fell.",
+      "explain": "The Island rose 0.63% and Kowloon 0.9%, while both New Territories indices fell.",
+      "current": true
+    },
+    {
+      "q": "Which district has seen asking rents rise more than 15% this year?",
+      "options": [
+        "Tuen Mun",
+        "Sha Tin",
+        "Ho Man Tin",
+        "Aberdeen"
+      ],
+      "answer": 2,
+      "explain": "Ho Man Tin led the rent rises, with Tseung Kwan O up about 10%.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "CCL",
-      "value": "157.56 (25-week low)"
+      "value": "157.32 (7th weekly fall)"
     },
     {
       "label": "Below Aug peak",
-      "value": "-2.84%"
+      "value": "-2.98%"
     },
     {
       "label": "Centaline year-end call",
       "value": "~155"
     },
     {
-      "label": "Rents y/y",
-      "value": "+6.2%, record high"
+      "label": "Official prices (Oct)",
+      "value": "-0.59% m/m"
     },
     {
-      "label": "Mortgage rate cap",
-      "value": "3.25%"
+      "label": "Rents (Jan-Oct)",
+      "value": "+6.3%, record high"
     }
   ]
 }

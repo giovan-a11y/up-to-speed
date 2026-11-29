@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "refreshed": [
     "formula-1",
     "premier-league-football",
@@ -21,42 +21,42 @@
     {
       "slug": "investing-and-stocks",
       "topic": "Investing and stocks",
-      "headline": "The Nasdaq had its worst week since 2020 and the S&P 500 fell into a correction as chip stocks crashed."
-    },
-    {
-      "slug": "gaming",
-      "topic": "Gaming",
-      "headline": "GTA VI made about US$3.79 billion on day one, the biggest entertainment launch ever."
-    },
-    {
-      "slug": "ai",
-      "topic": "AI",
-      "headline": "Anthropic's US$81 billion IPO is the biggest ever; shares rose 17% on day one."
+      "headline": "The S&P 500 jumped 5.6% in its best week since April 2025 as Jensen Huang returned to Nvidia."
     },
     {
       "slug": "tennis",
       "topic": "Tennis",
-      "headline": "Carlos Alcaraz beat Alexander Zverev to win his first ATP Finals; Zverev still ends the year No. 1."
+      "headline": "Italy beat Spain 2-1 in Bologna to win a fourth straight Davis Cup."
     },
     {
-      "slug": "crypto",
-      "topic": "Crypto",
-      "headline": "Bitcoin crashed to a two-year low near US$55,600 before bouncing to about US$60,700."
+      "slug": "formula-1",
+      "topic": "Formula 1",
+      "headline": "Antonelli won in Qatar and Verstappen sealed second in the championship, with Abu Dhabi to go."
     },
     {
       "slug": "premier-league-football",
       "topic": "Premier League football",
-      "headline": "Pochettino's Man United debut ended 4-0 at Liverpool; Arsenal stay six points clear."
+      "headline": "Arsenal drew 2-2 with Man City and stay six points clear."
     },
     {
-      "slug": "films-and-tv-series",
-      "topic": "Films and TV series",
-      "headline": "The new Hunger Games opened to about US$120 million in the US."
+      "slug": "gaming",
+      "topic": "Gaming",
+      "headline": "GTA VI has sold an estimated 53 million copies in about nine days."
     },
     {
-      "slug": "horse-racing",
-      "topic": "Horse racing",
-      "headline": "Ka Ying Rising won a third straight Jockey Club Sprint, on a seven-winner day for Zac Purton."
+      "slug": "crypto",
+      "topic": "Crypto",
+      "headline": "Bitcoin is stuck under US$60,000 after record ETF outflows of US$5.78 billion in November."
+    },
+    {
+      "slug": "golf",
+      "topic": "Golf",
+      "headline": "World No. 333 Nicolai von Dellingshausen won the Australian PGA at 350-1."
+    },
+    {
+      "slug": "k-pop-and-canto-pop",
+      "topic": "K-pop and Canto-pop",
+      "headline": "BTS won Artist and Album of the Year at the MAMA Awards in Osaka."
     }
   ]
 }

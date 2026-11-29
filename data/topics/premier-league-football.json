@@ -1,10 +1,10 @@
 {
   "slug": "premier-league-football",
   "refresh": "weekly",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "topic": "Premier League football",
   "category": "Sports",
-  "asOf": "23 Nov 2026",
+  "asOf": "30 Nov 2026",
   "tagline": "Twenty clubs, 38 games each, and the most-watched league on the planet.",
   "why": "The Premier League is England's top football division and the most popular sports league in the world, watched in almost every country. In Hong Kong it's the default sports small talk: people stay up for 10pm, midnight and 3am kick-offs and support a club for life, often one they picked as a kid in the 1990s or 2000s. You don't need to know tactics. Knowing which club someone supports, how that club is doing, and a few big names gets you a long way.",
   "essentials": [
@@ -213,24 +213,24 @@
   ],
   "now": [
     {
-      "headline": "Pochettino's nightmare debut",
-      "detail": "Mauricio Pochettino's first game as Manchester United boss ended in a 4-0 defeat at Liverpool on 22 November after Leny Yoro was sent off in the 8th minute. Szoboszlai, Wirtz, Rio Ngumoha and Víctor Muñoz scored."
+      "headline": "Arsenal and City share the points",
+      "detail": "Arsenal drew 2-2 with Manchester City at the Emirates on 29 November. Haaland and Enzo Fernández scored for City, Havertz and a late Jurriën Timber goal, after a long VAR check, for Arsenal."
     },
     {
-      "headline": "Carrick out, Pochettino in",
-      "detail": "United replaced Michael Carrick with Pochettino, who left his job as USA coach for his first club role since Chelsea in 2024. United are still in the bottom three on 8 points."
-    },
-    {
-      "headline": "Arsenal held at Newcastle",
-      "detail": "Noni Madueke's late goal rescued a 2-2 draw at St James' Park after Harvey Barnes and Malick Thiaw turned around Eberechi Eze's opener."
+      "headline": "VAR in the spotlight",
+      "detail": "Timber escaped a red card for pulling Jérémy Doku's hair, and City were refused a stoppage-time penalty for a possible Gyökeres handball."
     },
     {
       "headline": "Still six clear",
-      "detail": "Arsenal lead on 28 points, with Brighton and Manchester City both on 22 after City dropped points again."
+      "detail": "Arsenal lead on 29 points after 12 games, with City on 23 and Brighton and Liverpool on 22."
     },
     {
-      "headline": "Hull stun Brighton",
-      "detail": "Brighton missed the chance to close the gap, losing 2-0 at Hull to a late Jordan McBurnie goal."
+      "headline": "United's slump goes on",
+      "detail": "Manchester United are 19th on 8 points with one win from 12 games, as Mauricio Pochettino's rebuild starts slowly after his 4-0 debut defeat at Liverpool."
+    },
+    {
+      "headline": "Chelsea mid-table",
+      "detail": "Chelsea are tenth on 16 points, with five wins and six defeats."
     },
     {
       "headline": "City's 115 charges verdict",
@@ -430,58 +430,62 @@
       "explain": "One of the fiercest rivalries in England."
     },
     {
-      "q": "Who took charge of Manchester United in November 2026?",
+      "q": "What was the score when Arsenal hosted Manchester City on 29 November 2026?",
       "options": [
-        "Mauricio Pochettino",
-        "Thomas Frank",
-        "Gareth Southgate",
-        "Erik ten Hag"
+        "1-0",
+        "2-2",
+        "3-1",
+        "0-0"
       ],
-      "answer": 0,
-      "explain": "Pochettino replaced Michael Carrick; his first game was a 4-0 loss at Anfield.",
+      "answer": 1,
+      "explain": "A 2-2 draw: Haaland and Enzo Fernández for City, Havertz and Timber for Arsenal.",
       "current": true
     },
     {
-      "q": "What was the score when Liverpool hosted Manchester United on 22 November?",
-      "options": [
-        "1-1",
-        "2-1",
-        "3-2",
-        "4-0"
-      ],
-      "answer": 3,
-      "explain": "United played almost the whole game with ten men after Leny Yoro's 8th-minute red card.",
-      "current": true
-    },
-    {
-      "q": "Who scored Arsenal's late equaliser in the 2-2 at Newcastle?",
+      "q": "Who scored Arsenal's late equaliser against Man City?",
       "options": [
         "Bukayo Saka",
-        "Kai Havertz",
-        "Noni Madueke",
-        "Martin Ødegaard"
+        "Viktor Gyökeres",
+        "Declan Rice",
+        "Jurriën Timber"
       ],
-      "answer": 2,
-      "explain": "Eze had put Arsenal ahead before Barnes and Thiaw scored for Newcastle.",
+      "answer": 3,
+      "explain": "Timber's 83rd-minute goal stood after a long VAR check.",
+      "current": true
+    },
+    {
+      "q": "Where are Manchester United in the table after 12 games?",
+      "options": [
+        "19th",
+        "4th",
+        "10th",
+        "14th"
+      ],
+      "answer": 0,
+      "explain": "They're 19th on 8 points, with just one win.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "Leaders",
-      "value": "Arsenal 28 pts (11 games)"
+      "value": "Arsenal 29 pts (12 games)"
     },
     {
-      "label": "2nd/3rd",
-      "value": "Brighton & Man City 22"
+      "label": "2nd",
+      "value": "Man City 23"
+    },
+    {
+      "label": "3rd/4th",
+      "value": "Brighton & Liverpool 22"
     },
     {
       "label": "Man Utd",
-      "value": "8 pts, in the bottom three"
+      "value": "19th, 8 pts"
     },
     {
-      "label": "Liverpool v Man Utd",
-      "value": "4-0"
+      "label": "Arsenal v Man City",
+      "value": "2-2"
     }
   ],
   "deep": [

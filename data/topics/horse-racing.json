@@ -1,10 +1,10 @@
 {
   "slug": "horse-racing",
   "refresh": "weekly",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "topic": "Horse racing",
   "category": "Sports",
-  "asOf": "23 Nov 2026",
+  "asOf": "30 Nov 2026",
   "tagline": "Wednesday nights at Happy Valley, Sundays at Sha Tin, and the world's richest betting pools.",
   "why": "Horse racing is Hong Kong's great shared pastime. The Hong Kong Jockey Club runs some of the best-attended, highest-quality and richest racing in the world, and its betting turnover is enormous. Even people who never bet know the big horses, and an evening at Happy Valley is a classic social night out. Knowing the basics lets you join in at work, at dim sum, and at the track.",
   "essentials": [
@@ -201,28 +201,28 @@
   ],
   "now": [
     {
-      "headline": "Ka Ying Rising is back",
-      "detail": "Hong Kong's superstar sprinter won the Jockey Club Sprint at Sha Tin on 22 November by 3¾ lengths from Raging Blizzard, a record third win in the race."
+      "headline": "Packing Fighter lands the Chevalier Cup",
+      "detail": "Danny Shum's Packing Fighter, ridden by Zac Purton, won the Class 2 Chevalier Cup at Sha Tin on 29 November for a fourth straight win, and Dylan Browne McMonagle rode a treble on the day."
     },
     {
-      "headline": "Purton's magnificent seven",
-      "detail": "Zac Purton rode seven winners on the day, equalling his career best, and has now won the Jockey Club Sprint five years running."
+      "headline": "Winning Wing heads for the Vase",
+      "detail": "Francis Lui's Winning Wing won the Group 2 Jockey Club Cup by 2½ lengths on 22 November and goes to the HK$26 million Hong Kong Vase with Joao Moreira riding."
     },
     {
-      "headline": "Straight to the big one",
-      "detail": "Trainer David Hayes says Ka Ying Rising will go to the HK$28 million Hong Kong Sprint on 13 December with gallops rather than a trial. He's chasing a first-ever third win in that race."
+      "headline": "Ka Ying Rising goes straight to the Sprint",
+      "detail": "After a record third Jockey Club Sprint on 22 November, David Hayes's superstar heads to the HK$28 million Hong Kong Sprint on 13 December, chasing a first-ever third win in that race."
     },
     {
-      "headline": "A record-breaking career",
-      "detail": "That's 23 wins and three seconds from 26 starts, and about US$22.9 million in prize money. His 21-race streak ended when he was second to Tempted in The Everest on 17 October."
+      "headline": "International Races in two weeks",
+      "detail": "The four Group 1s at Sha Tin on 13 December include the HK$40 million Hong Kong Cup, which Voyage Bubble is targeting, and the HK$36 million Hong Kong Mile."
     },
     {
-      "headline": "Poon's 300th winner",
-      "detail": "Jockey Matthew Poon brought up his 300th Hong Kong win at Sha Tin on 14 November."
+      "headline": "Jockey shake-up",
+      "detail": "Rossa Ryan arrives for a three-month stint, while Jerry Chau and Vincent Ho took the last two places in the International Jockeys' Championship."
     },
     {
-      "headline": "Romantic Warrior retired",
-      "detail": "The HKJC retired him in September with 24 wins, 15 Group 1s and a world-record HK$288.7 million in prize money."
+      "headline": "Pierre Ng leads the trainers",
+      "detail": "Pierre Ng tops the trainers' table with 18 wins, ahead of Caspar Fownes on 17 and David Eustace on 15."
     }
   ],
   "local": [
@@ -400,58 +400,62 @@
       "explain": "The 2000s sprinter."
     },
     {
-      "q": "Who finished second to Ka Ying Rising in the 2026 Jockey Club Sprint?",
+      "q": "Which horse won the Chevalier Cup at Sha Tin on 29 November 2026?",
       "options": [
-        "Raging Blizzard",
-        "Crimson Flash",
-        "Lucky Sweynesse",
-        "Tempted"
+        "Baby Sakura",
+        "Packing Fighter",
+        "Chill Easy",
+        "Voyage Bubble"
+      ],
+      "answer": 1,
+      "explain": "Danny Shum's Packing Fighter, ridden by Zac Purton, made it four wins in a row.",
+      "current": true
+    },
+    {
+      "q": "Who will ride Winning Wing in the Hong Kong Vase?",
+      "options": [
+        "Zac Purton",
+        "Jerry Chau",
+        "Hugh Bowman",
+        "Joao Moreira"
+      ],
+      "answer": 3,
+      "explain": "Moreira takes over from Jerry Chau for the HK$26 million Group 1 on 13 December.",
+      "current": true
+    },
+    {
+      "q": "What is the prize money for the 2026 Hong Kong Cup?",
+      "options": [
+        "HK$40 million",
+        "HK$10 million",
+        "HK$28 million",
+        "HK$100 million"
       ],
       "answer": 0,
-      "explain": "He won by 3¾ lengths, with Crimson Flash a further length back in third.",
-      "current": true
-    },
-    {
-      "q": "How many winners did Zac Purton ride at Sha Tin on 22 November?",
-      "options": [
-        "Three",
-        "Five",
-        "Seven",
-        "Nine"
-      ],
-      "answer": 2,
-      "explain": "Seven winners equalled his career best for a single meeting.",
-      "current": true
-    },
-    {
-      "q": "How will Ka Ying Rising prepare for the Hong Kong Sprint on 13 December?",
-      "options": [
-        "Another race",
-        "A barrier trial",
-        "Gallops only",
-        "A trip to Japan"
-      ],
-      "answer": 2,
-      "explain": "David Hayes plans to go straight there with gallops, no trial.",
+      "explain": "The Hong Kong Cup over 2000m is the richest of the four International Races on 13 December.",
       "current": true
     }
   ],
   "numbers": [
     {
+      "label": "Chevalier Cup winner",
+      "value": "Packing Fighter (4 in a row)"
+    },
+    {
+      "label": "HK International Races",
+      "value": "13 Dec, Sha Tin"
+    },
+    {
+      "label": "Hong Kong Cup purse",
+      "value": "HK$40m"
+    },
+    {
       "label": "Ka Ying Rising record",
       "value": "23 wins from 26 starts"
     },
     {
-      "label": "Jockey Club Sprint margin",
-      "value": "3¾ lengths"
-    },
-    {
-      "label": "Purton on 22 Nov",
-      "value": "7 winners"
-    },
-    {
-      "label": "HK International Races",
-      "value": "13 Dec"
+      "label": "Leading trainer",
+      "value": "Pierre Ng, 18 wins"
     }
   ]
 }

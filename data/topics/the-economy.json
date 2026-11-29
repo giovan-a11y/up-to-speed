@@ -1,10 +1,10 @@
 {
   "slug": "the-economy",
   "refresh": "weekly",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "topic": "The economy",
   "category": "Money",
-  "asOf": "23 Nov 2026",
+  "asOf": "30 Nov 2026",
   "tagline": "Interest rates, tariffs, China's slowdown, and why your coffee costs more.",
   "why": "The economy is the backdrop to everyone's job, rent and investments, and in Hong Kong it's shaped by both the US (through the dollar peg) and mainland China. Economic small talk is about whether things are getting better or worse, interest rates, trade wars, and local issues like retail, tourism and people spending weekends in Shenzhen. You don't need to be an economist, just able to follow the main forces.",
   "essentials": [
@@ -181,24 +181,24 @@
   ],
   "now": [
     {
-      "headline": "Fed set to hike in December",
-      "detail": "Minutes released on 18 November showed nearly all Fed officials expect a quarter-point hike at the 8-9 December meeting; markets put the odds near 95%."
+      "headline": "Inflation heats up again",
+      "detail": "US PCE inflation rose to 3.8% a year in October from 3.7%, and core PCE came in at 3.3%, above the 3.2% forecast. It was the last big inflation report before the Fed meets."
     },
     {
-      "headline": "Some want more",
-      "detail": "Governor Christopher Waller backed a half-point hike and said several more may be needed; core inflation has run at about a 3.5% annual pace over three months."
+      "headline": "A December hike looks locked in",
+      "detail": "Futures put the odds of a quarter-point Fed hike at the 8-9 December meeting at about 97-98%, and around two-in-three for another in January."
     },
     {
-      "headline": "Shoppers still spending",
-      "detail": "US retail sales rose 0.2% in October and 0.6% excluding volatile items, both beating forecasts."
+      "headline": "Growth revised way up",
+      "detail": "US third-quarter GDP was revised to 4.3% annualised from 3.4%, the biggest upward revision since 2020."
     },
     {
-      "headline": "Factories wobble",
-      "detail": "The Philly Fed index sank to 6.3 against forecasts of 20.6, and industrial production fell 0.4%."
+      "headline": "Shoppers feel better",
+      "detail": "The Conference Board's consumer confidence index jumped to 103.3 in November from 91.9, and weekly jobless claims were a low 189,000."
     },
     {
-      "headline": "Yields fall back below 5%",
-      "detail": "The US 10-year yield dropped to about 4.93% from above 5% as investors fled a stock market sell-off."
+      "headline": "Oil and gold climb",
+      "detail": "Brent crude is around US$90 a barrel and gold futures about US$3,670 an ounce after a 4.5% weekly gain."
     },
     {
       "headline": "Hong Kong grows 5.2%",
@@ -387,39 +387,39 @@
       "explain": "Paul Chan."
     },
     {
-      "q": "What did the Fed's November minutes signal for December?",
+      "q": "What was US headline PCE inflation in October 2026?",
       "options": [
-        "A rate cut",
-        "No change",
-        "A quarter-point hike",
-        "Ending QE"
+        "2.1%",
+        "2.9%",
+        "3.8%",
+        "5.0%"
       ],
       "answer": 2,
-      "explain": "Nearly all officials expect a 25bp rise on 8-9 December; a couple floated more.",
+      "explain": "It rose to 3.8% a year from 3.7% in September; core PCE was 3.3%.",
       "current": true
     },
     {
-      "q": "Which Fed governor backed a half-point December hike?",
+      "q": "What was US third-quarter 2026 GDP growth revised to?",
       "options": [
-        "Christopher Waller",
-        "John Williams",
-        "Kevin Warsh",
-        "Lisa Cook"
-      ],
-      "answer": 0,
-      "explain": "Waller said several more increases may be needed.",
-      "current": true
-    },
-    {
-      "q": "How much did US retail sales rise in October 2026?",
-      "options": [
-        "-0.5%",
-        "0.2%",
-        "1.5%",
-        "3.0%"
+        "1.8%",
+        "4.3%",
+        "3.4%",
+        "6.0%"
       ],
       "answer": 1,
-      "explain": "Up 0.2%, beating the 0.1% forecast; the core measure rose 0.6%.",
+      "explain": "The second estimate raised it to 4.3% annualised from 3.4%.",
+      "current": true
+    },
+    {
+      "q": "When does the Fed meet in December 2026, with a hike almost fully priced in?",
+      "options": [
+        "1-2 December",
+        "15-16 December",
+        "22-23 December",
+        "8-9 December"
+      ],
+      "answer": 3,
+      "explain": "The FOMC meets on 8-9 December; markets put the odds of a quarter-point hike near 97%.",
       "current": true
     }
   ],
@@ -430,23 +430,23 @@
     },
     {
       "label": "December hike odds",
-      "value": "~95%"
+      "value": "~97%"
     },
     {
-      "label": "US 10-year yield",
-      "value": "~4.93%"
+      "label": "US PCE inflation (Oct)",
+      "value": "3.8% y/y (core 3.3%)"
     },
     {
-      "label": "US retail sales (Oct)",
-      "value": "+0.2%"
+      "label": "US Q3 GDP (revised)",
+      "value": "4.3% annualised"
+    },
+    {
+      "label": "Consumer confidence (Nov)",
+      "value": "103.3"
     },
     {
       "label": "HK Q3 GDP",
       "value": "+5.2% y/y"
-    },
-    {
-      "label": "HK 2026 GDP forecast",
-      "value": "4.8%"
     }
   ]
 }
