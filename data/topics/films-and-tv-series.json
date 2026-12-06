@@ -1,10 +1,10 @@
 {
   "slug": "films-and-tv-series",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "Films and TV series",
   "category": "Culture",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "What everyone's streaming, the films worth seeing, and Hong Kong cinema's comeback.",
   "why": "'Watched anything good lately?' is the safest question in small talk. Streaming has turned TV into a global water-cooler, with Korean, Japanese and Hong Kong shows competing with Hollywood. Knowing the big franchises, the prestige series, the directors people admire and what's trending lets you recommend, react and swap opinions easily.",
   "essentials": [
@@ -197,28 +197,24 @@
   ],
   "now": [
     {
-      "headline": "Hunger Games wins Thanksgiving",
-      "detail": "The Hunger Games: Sunrise on the Reaping took about US$83.5 million over the five-day US holiday, for roughly US$231 million so far, already past the US$166 million of the 2023 prequel."
+      "headline": "Hunger Games passes half a billion",
+      "detail": "The Hunger Games: Sunrise on the Reaping topped the US box office again on 4-6 December with US$21.75 million, for US$267.8 million in the US and about US$502 million worldwide."
     },
     {
-      "headline": "Disney's Hexed stumbles",
-      "detail": "Disney's original animated film Hexed, with Hailee Steinfeld, opened to about US$34 million over five days despite costing at least US$200 million, similar to Wish's slow 2023 start."
+      "headline": "Violent Night 2 opens soft",
+      "detail": "David Harbour's Santa sequel opened third with about US$7.5 million, behind Focker In-Law on US$9.1 million (US$54.2 million so far)."
     },
     {
-      "headline": "Focker-In-Law opens",
-      "detail": "The new Meet the Parents sequel made about US$10.5 million on its opening Friday and was on course for around US$40 million over five days."
+      "headline": "Hexed keeps struggling",
+      "detail": "Disney's US$200 million-plus animated Hexed made US$7.2 million, down 64%, for US$41.9 million in the US."
     },
     {
-      "headline": "A quiet holiday overall",
-      "detail": "The Thanksgiving weekend took about US$224 million, well down on last year's US$290 million from Zootopia 2 and Wicked: For Good."
+      "headline": "Spider-Man swings back",
+      "detail": "Spider-Man: Brand New Day jumped from 14 to 2,239 cinemas with an extended cut and made US$5 million, taking it to about US$964 million in the US."
     },
     {
-      "headline": "Depp's Ebenezer holds on",
-      "detail": "Johnny Depp's Scrooge film is at about US$48 million in the US and should keep earning through December; I Play Rocky is at US$23 million."
-    },
-    {
-      "headline": "Big December showdown",
-      "detail": "Avengers: Doomsday and Dune: Part Three both open on 18 December."
+      "headline": "A sleepy weekend before the storm",
+      "detail": "It was one of the quietest weekends of the season, with studios clearing space for Avengers: Doomsday and Dune: Part Three, both opening on 18 December."
     }
   ],
   "local": [
@@ -400,58 +396,58 @@
       "explain": "A record-breaking action film."
     },
     {
-      "q": "Which film topped the US box office over Thanksgiving 2026?",
+      "q": "Which film topped the US box office on 4-6 December 2026?",
       "options": [
+        "Violent Night 2",
         "Hexed",
-        "Focker-In-Law",
         "The Hunger Games: Sunrise on the Reaping",
-        "Ebenezer"
+        "Focker In-Law"
       ],
       "answer": 2,
-      "explain": "It took about US$83.5 million over five days in its second weekend.",
+      "explain": "It made US$21.75 million and has passed US$500 million worldwide.",
       "current": true
     },
     {
-      "q": "What is Hexed?",
+      "q": "Which Christmas action sequel opened third that weekend?",
       "options": [
-        "An original Disney animated fantasy",
-        "A Marvel spin-off",
-        "A horror remake",
-        "A Netflix series"
+        "Violent Night 2",
+        "Home Alone 4",
+        "Elf 2",
+        "Die Hard 6"
       ],
       "answer": 0,
-      "explain": "Disney's original animated film, voiced by Hailee Steinfeld and Rashida Jones, had a soft US$34 million start.",
+      "explain": "It made about US$7.5 million in its first weekend.",
       "current": true
     },
     {
-      "q": "Which comedy franchise returned with Focker-In-Law?",
+      "q": "Which two blockbusters both open on 18 December 2026?",
       "options": [
-        "The Hangover",
-        "Meet the Parents",
-        "Home Alone",
-        "American Pie"
+        "Avatar 4 and Wicked 3",
+        "Avengers: Doomsday and Dune: Part Three",
+        "Shrek 5 and Toy Story 5",
+        "The Batman II and Frozen III"
       ],
       "answer": 1,
-      "explain": "It's the latest in the Meet the Parents / Fockers series.",
+      "explain": "A Marvel-versus-Dune showdown a week before Christmas.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "US No. 1 (Thanksgiving)",
-      "value": "Hunger Games, ~$83.5m 5-day"
+      "label": "US No. 1",
+      "value": "Hunger Games, $21.75m"
     },
     {
-      "label": "Hunger Games US total",
-      "value": "~$231m"
+      "label": "Hunger Games worldwide",
+      "value": "~$502m"
     },
     {
-      "label": "Hexed 5-day opening",
-      "value": "~$34m"
+      "label": "Violent Night 2 opening",
+      "value": "~$7.5m"
     },
     {
-      "label": "Thanksgiving total",
-      "value": "~$224m (vs $290m in 2025)"
+      "label": "Spider-Man: BND US total",
+      "value": "~$964m"
     },
     {
       "label": "Doomsday & Dune 3",

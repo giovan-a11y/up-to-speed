@@ -1,10 +1,10 @@
 {
   "slug": "ai",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "AI",
   "category": "Tech",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "Chatbots, chips and the trillion-dollar race everyone has an opinion on.",
   "why": "Artificial intelligence went from a research topic to everyday life when ChatGPT launched in late 2022. Now it's in workplaces, phones and the stock market, and everyone talks about which tools they use, whether AI will take jobs, and how fast it's improving. You don't need to be technical; knowing the key players, terms and debates is enough to hold your own.",
   "essentials": [
@@ -189,28 +189,28 @@
   ],
   "now": [
     {
-      "headline": "Jensen Huang returns to Nvidia",
-      "detail": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November after US officials found no national security risk; interim CEO Colette Kress goes back to being CFO. The shares jumped 31% that day."
+      "headline": "The quantum encryption scare",
+      "detail": "Rumours that AI labs had made quantum code-breaking breakthroughs rattled markets. Anthropic published four papers saying current standards are safe; Apple, Google and OpenAI urged a move to post-quantum encryption 'as soon as possible', and Cloudflare pulled its deadline forward to 2027."
     },
     {
-      "headline": "GPT-6.2 gets rough reviews",
-      "detail": "Early testers panned OpenAI's GPT-6.2 Astra, with Ethan Mollick calling it 'very uneven & weird' and Dan Shipper saying it disappointed next to Claude Fable 5.2. Astra costs US$8 in and US$40 out per million tokens."
+      "headline": "Anthropic hits the brakes",
+      "detail": "Dario Amodei said Anthropic will delay pretraining its next frontier model by at least six weeks and proposed laws including a 60-to-90-day wait before models help build their successors. OpenAI's Sam Altman and Greg Brockman replied with a call for capability limits."
     },
     {
-      "headline": "Claude Fable 5.2 tops the leaderboard",
-      "detail": "Anthropic's Fable 5.2 ranks No. 1 on the Artificial Analysis Intelligence Index with 65, ahead of GPT-6.2 Astra (62) and Google's new Gemini 4 Neon (61)."
+      "headline": "Huang in the hot seat",
+      "detail": "Nvidia's Jensen Huang told Congress its chips are probably being smuggled into China, then Nvidia said it would miss its quarterly filing deadline and found control weaknesses. The shares fell 7.8% on Friday."
     },
     {
-      "headline": "Gemini 4 Neon lands",
-      "detail": "Google's Gemini 4 Neon costs US$3 in and US$15 out per million tokens with a 1-million-token context, and Google says it's 32% cheaper per task than Gemini 4 Carbon. Carbon's price doubles on 1 December."
+      "headline": "OpenAI ships, but growth stalls",
+      "detail": "OpenAI launched GPT-6.2 Cyber with AWS and rolled its Dots background agent out to Plus users, but a report that its revenue growth has stalled hit AI stocks."
     },
     {
-      "headline": "Anthropic after the IPO",
-      "detail": "Anthropic's record US$81 billion IPO valued it near US$1.5 trillion. The shares dipped below the US$83 offer price on 24 November, then rallied to about US$91.88 on Friday."
+      "headline": "Claude on your wrist",
+      "detail": "Anthropic released a voice-first Claude app for Apple Watch, free on every plan. Amazon released Ergo, an open-weight model it says is the top US open release."
     },
     {
-      "headline": "Grok deepfake lawsuits",
-      "detail": "Oregon and Virginia sued over the guardrails on X's Grok chatbot after a wave of AI deepfakes."
+      "headline": "Fable 5.2 still on top",
+      "detail": "Anthropic's Claude Fable 5.2 leads the Artificial Analysis Intelligence Index at 65, ahead of GPT-6.2 Astra (62) and Gemini 4 Neon (61)."
     }
   ],
   "local": [
@@ -391,39 +391,39 @@
       "explain": "Nobel laureate 2024."
     },
     {
-      "q": "Who did Nvidia's board reinstate as CEO on 23 November 2026?",
+      "q": "How long did Anthropic say it would delay pretraining its next frontier model?",
       "options": [
-        "Colette Kress",
-        "Sam Altman",
-        "Jensen Huang",
-        "Satya Nadella"
-      ],
-      "answer": 2,
-      "explain": "Co-founder Jensen Huang returned; Kress went back to being CFO.",
-      "current": true
-    },
-    {
-      "q": "Which model leads the Artificial Analysis Intelligence Index in late November 2026?",
-      "options": [
-        "Claude Fable 5.2",
-        "GPT-6.2 Astra",
-        "Gemini 4 Neon",
-        "Qwen4-Max"
-      ],
-      "answer": 0,
-      "explain": "Fable 5.2 scores 65, ahead of GPT-6.2 Astra on 62 and Gemini 4 Neon on 61.",
-      "current": true
-    },
-    {
-      "q": "What is Google's newest Gemini 4 model, launched at US$3/US$15 per million tokens?",
-      "options": [
-        "Gemini 4 Argon",
-        "Gemini 4 Neon",
-        "Gemini 4 Ultra",
-        "Gemini 4 Helium"
+        "One week",
+        "At least six weeks",
+        "Six months",
+        "Indefinitely"
       ],
       "answer": 1,
-      "explain": "Gemini 4 Neon has a 1-million-token context and no free tier.",
+      "explain": "Dario Amodei announced the pause until at least January.",
+      "current": true
+    },
+    {
+      "q": "What did Jensen Huang concede in his December 2026 congressional testimony?",
+      "options": [
+        "Nvidia would leave China",
+        "Nvidia chips are likely being smuggled into China",
+        "He would step down",
+        "Nvidia would cut prices"
+      ],
+      "answer": 1,
+      "explain": "He said Nvidia can't track chips once they leave wholesalers.",
+      "current": true
+    },
+    {
+      "q": "Which device got its own Claude app in December 2026?",
+      "options": [
+        "Apple Watch",
+        "Meta glasses",
+        "Galaxy Ring",
+        "Apple TV"
+      ],
+      "answer": 0,
+      "explain": "It's voice-first and works on every Claude plan.",
       "current": true
     }
   ],
@@ -433,20 +433,20 @@
       "value": "Claude Fable 5.2, 65"
     },
     {
-      "label": "GPT-6.2 Astra price",
-      "value": "US$8 / US$40 per M tokens"
+      "label": "Anthropic pretraining pause",
+      "value": "6+ weeks"
     },
     {
-      "label": "Gemini 4 Neon price",
-      "value": "US$3 / US$15 per M tokens"
+      "label": "Nvidia, 4 Dec",
+      "value": "-7.8%"
     },
     {
-      "label": "Anthropic share price",
-      "value": "US$91.88 (27 Nov)"
+      "label": "Cloudflare post-quantum deadline",
+      "value": "2027 (was 2029)"
     },
     {
-      "label": "Nvidia on Huang's return",
-      "value": "+31% in a day"
+      "label": "Anthropic IPO size",
+      "value": "US$81bn"
     }
   ]
 }

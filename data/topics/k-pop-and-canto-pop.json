@@ -1,10 +1,10 @@
 {
   "slug": "k-pop-and-canto-pop",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "K-pop and Canto-pop",
   "category": "Culture",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "Idols, fandoms, comeback stages and Hong Kong's own pop legends.",
   "why": "K-pop is a global cultural force, and Canto-pop is the soundtrack of Hong Kong. Fans follow groups closely, buy albums, attend concerts and debate who's best. In Hong Kong, Canto-pop has had a revival led by boy band MIRROR, while legends like Leslie Cheung and Anita Mui still define the city's culture. Knowing the key names and fan language makes music small talk easy.",
   "essentials": [
@@ -201,28 +201,28 @@
   ],
   "now": [
     {
-      "headline": "BTS sweep MAMA",
-      "detail": "BTS won Artist of the Year and Album of the Year for Arirang at the 2026 MAMA Awards at Kyocera Dome Osaka on 20-21 November."
+      "headline": "BTS top Billboard's year-end",
+      "detail": "BTS are the first group to top Billboard's year-end Top Artists - Duo/Group chart three times, ranking 18th overall. Netflix's fictional HUNTR/X were second and KATSEYE third."
     },
     {
-      "headline": "CORTIS take Song of the Year",
-      "detail": "Rookie group CORTIS won the Song of the Year grand prize for RedRed, and ENHYPEN won Fans' Choice for a second year in a row."
+      "headline": "Stray Kids make history",
+      "detail": "Stray Kids became the first K-pop act to top Billboard's year-end Top Album Sales Artists chart, and ILLIT were the top K-pop girl group, on five year-end charts."
     },
     {
-      "headline": "BIGBANG honoured",
-      "detail": "BIGBANG were named Music Visionary of the Year and won Best Music Video for BiiiG, capping a year that included a record four-show stand at Kai Tak."
+      "headline": "ARIRANG tour rolls through Asia",
+      "detail": "BTS played three nights at Bangkok's Rajamangala Stadium (3, 5 and 6 December), then Kuala Lumpur on 12-13 December and Singapore's National Stadium from 17 December."
     },
     {
-      "headline": "BTS bring ARIRANG to Asia",
-      "detail": "BTS's Asia-Pacific tour leg has 21 shows in seven cities, including Hong Kong (dates not yet announced). Singapore's National Stadium hosts four shows from 17 December."
+      "headline": "BTS at Kai Tak in March",
+      "detail": "BTS play Kai Tak Stadium on 4, 6 and 7 March 2027, tickets HK$799 to HK$3,299."
     },
     {
-      "headline": "Other MAMA winners",
-      "detail": "IVE won Best Female Group, Hwasa Best Female Vocal for Good Goodbye, and LE SSERAFIM with j-hope Best Collaboration for Spaghetti."
+      "headline": "BIGBANG back at Tokyo Dome",
+      "detail": "BIGBANG's XX: COSMOS tour played Nagoya on 5 December and hits Tokyo Dome on 13 December, after a record four-show Kai Tak stand earlier this year."
     },
     {
-      "headline": "TAEYEON's new album",
-      "detail": "Girls' Generation's TAEYEON releases her album Unspecial on 30 November."
+      "headline": "BTS swept the award shows",
+      "detail": "BTS won Artist and Album of the Year at both MAMA and the Melon Music Awards in November; CORTIS took MAMA's Song of the Year for RedRed."
     }
   ],
   "local": [
@@ -404,41 +404,58 @@
       "explain": "YG Entertainment."
     },
     {
-      "q": "Which act won Artist of the Year at the 2026 MAMA Awards?",
+      "q": "Which act became the first K-pop act to top Billboard's year-end Top Album Sales Artists chart?",
       "options": [
-        "BLACKPINK",
         "BTS",
+        "SEVENTEEN",
         "Stray Kids",
-        "SEVENTEEN"
-      ],
-      "answer": 1,
-      "explain": "BTS also took Album of the Year for Arirang.",
-      "current": true
-    },
-    {
-      "q": "Where were the 2026 MAMA Awards held?",
-      "options": [
-        "Kai Tak Stadium, Hong Kong",
-        "Gocheok Sky Dome, Seoul",
-        "Kyocera Dome, Osaka",
-        "Las Vegas"
+        "BLACKPINK"
       ],
       "answer": 2,
-      "explain": "The two-night show was at Kyocera Dome Osaka on 20-21 November.",
+      "explain": "BTS topped the Duo/Group chart for a record third time.",
       "current": true
     },
     {
-      "q": "Which group won Song of the Year at MAMA 2026 with RedRed?",
+      "q": "Which fictional group finished second on Billboard's 2026 year-end Duo/Group chart?",
       "options": [
-        "CORTIS",
-        "ENHYPEN",
-        "ILLIT",
-        "ATEEZ"
+        "HUNTR/X",
+        "Saja Boys",
+        "Josie and the Pussycats",
+        "Gorillaz"
       ],
       "answer": 0,
-      "explain": "Rookie group CORTIS took the Song of the Year grand prize.",
+      "explain": "The KPop Demon Hunters group was behind only BTS.",
+      "current": true
+    },
+    {
+      "q": "When do BTS play Hong Kong's Kai Tak Stadium?",
+      "options": [
+        "December 2026",
+        "March 2027",
+        "June 2027",
+        "They aren't coming"
+      ],
+      "answer": 1,
+      "explain": "Three nights: 4, 6 and 7 March 2027.",
       "current": true
     }
   ],
-  "numbers": []
+  "numbers": [
+    {
+      "label": "Billboard top group (year-end)",
+      "value": "BTS (3rd time)"
+    },
+    {
+      "label": "Top album sales artist",
+      "value": "Stray Kids"
+    },
+    {
+      "label": "BTS at Kai Tak",
+      "value": "4, 6, 7 Mar 2027"
+    },
+    {
+      "label": "BTS Singapore",
+      "value": "from 17 Dec"
+    }
+  ]
 }

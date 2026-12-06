@@ -1,10 +1,10 @@
 {
   "slug": "the-economy",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "The economy",
   "category": "Money",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "Interest rates, tariffs, China's slowdown, and why your coffee costs more.",
   "why": "The economy is the backdrop to everyone's job, rent and investments, and in Hong Kong it's shaped by both the US (through the dollar peg) and mainland China. Economic small talk is about whether things are getting better or worse, interest rates, trade wars, and local issues like retail, tourism and people spending weekends in Shenzhen. You don't need to be an economist, just able to follow the main forces.",
   "essentials": [
@@ -181,28 +181,28 @@
   ],
   "now": [
     {
-      "headline": "Inflation heats up again",
-      "detail": "US PCE inflation rose to 3.8% a year in October from 3.7%, and core PCE came in at 3.3%, above the 3.2% forecast. It was the last big inflation report before the Fed meets."
+      "headline": "US jobs go into reverse",
+      "detail": "US payrolls fell by 6,000 in November against forecasts of an 86,000 gain, and September and October were revised down by 78,000. Unemployment dipped to 4.0%, but only because people left the workforce."
     },
     {
-      "headline": "A December hike looks locked in",
-      "detail": "Futures put the odds of a quarter-point Fed hike at the 8-9 December meeting at about 97-98%, and around two-in-three for another in January."
+      "headline": "Pay lags prices",
+      "detail": "Average hourly earnings are up 3% on the year, below inflation, so real pay has fallen for eight straight months."
     },
     {
-      "headline": "Growth revised way up",
-      "detail": "US third-quarter GDP was revised to 4.3% annualised from 3.4%, the biggest upward revision since 2020."
+      "headline": "The Fed hikes anyway?",
+      "detail": "Futures still put the odds of a quarter-point hike at the 8-9 December meeting at about 95%, which would take rates to 4.00-4.25%. Nomura expects hikes in December, January and March."
     },
     {
-      "headline": "Shoppers feel better",
-      "detail": "The Conference Board's consumer confidence index jumped to 103.3 in November from 91.9, and weekly jobless claims were a low 189,000."
+      "headline": "Inflation near 4%",
+      "detail": "October PCE inflation was 3.8% a year, core 3.3%, and October CPI rose 0.4% in a month, all above forecasts."
     },
     {
-      "headline": "Oil and gold climb",
-      "detail": "Brent crude is around US$90 a barrel and gold futures about US$3,670 an ounce after a 4.5% weekly gain."
+      "headline": "Oil eases on job losses",
+      "detail": "Brent fell about 4% on the week to US$91.63 a barrel and WTI to US$83.15, on oversupply worries after the jobs report. The 10-year Treasury yield is around 5%."
     },
     {
       "headline": "Hong Kong grows 5.2%",
-      "detail": "HK's Q3 GDP grew 5.2% year on year, the fastest since 2023, and the government raised its 2026 forecast to 4.8%."
+      "detail": "HK's Q3 GDP grew 5.2% year on year, the fastest since 2023. November unemployment (last 3.8%) is due on 17 December and inflation (last 2.2%) on 21 December."
     }
   ],
   "local": [
@@ -387,39 +387,39 @@
       "explain": "Paul Chan."
     },
     {
-      "q": "What was US headline PCE inflation in October 2026?",
+      "q": "How many jobs did the US economy add in November 2026?",
       "options": [
-        "2.1%",
-        "2.9%",
-        "3.8%",
-        "5.0%"
+        "165,000",
+        "86,000",
+        "It lost 6,000",
+        "It lost 120,000"
       ],
       "answer": 2,
-      "explain": "It rose to 3.8% a year from 3.7% in September; core PCE was 3.3%.",
+      "explain": "Economists expected about 86,000; earlier months were revised down by 78,000 too.",
       "current": true
     },
     {
-      "q": "What was US third-quarter 2026 GDP growth revised to?",
+      "q": "What are markets expecting from the Fed on 9 December 2026?",
       "options": [
-        "1.8%",
-        "4.3%",
-        "3.4%",
-        "6.0%"
+        "A half-point cut",
+        "No change",
+        "A quarter-point hike",
+        "A quarter-point cut"
       ],
-      "answer": 1,
-      "explain": "The second estimate raised it to 4.3% annualised from 3.4%.",
+      "answer": 2,
+      "explain": "With inflation near 4%, futures price a hike of about 95% despite weak hiring.",
       "current": true
     },
     {
-      "q": "When does the Fed meet in December 2026, with a hike almost fully priced in?",
+      "q": "Why did US unemployment tick down to 4.0% despite job losses?",
       "options": [
-        "1-2 December",
-        "15-16 December",
-        "22-23 December",
-        "8-9 December"
+        "The labour force shrank",
+        "Wages rose",
+        "Government hiring",
+        "A data error"
       ],
-      "answer": 3,
-      "explain": "The FOMC meets on 8-9 December; markets put the odds of a quarter-point hike near 97%.",
+      "answer": 0,
+      "explain": "Fewer people looking for work pushed the rate down.",
       "current": true
     }
   ],
@@ -429,20 +429,20 @@
       "value": "3.75-4.00%"
     },
     {
-      "label": "December hike odds",
-      "value": "~97%"
+      "label": "Dec 9 hike odds",
+      "value": "~95%"
     },
     {
-      "label": "US PCE inflation (Oct)",
-      "value": "3.8% y/y (core 3.3%)"
+      "label": "US payrolls (Nov)",
+      "value": "-6,000"
     },
     {
-      "label": "US Q3 GDP (revised)",
-      "value": "4.3% annualised"
+      "label": "US unemployment",
+      "value": "4.0%"
     },
     {
-      "label": "Consumer confidence (Nov)",
-      "value": "103.3"
+      "label": "Brent crude",
+      "value": "US$91.63"
     },
     {
       "label": "HK Q3 GDP",

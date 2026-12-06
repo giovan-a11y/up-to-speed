@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "refreshed": [
     "formula-1",
     "premier-league-football",
@@ -21,42 +21,42 @@
     {
       "slug": "investing-and-stocks",
       "topic": "Investing and stocks",
-      "headline": "The S&P 500 jumped 5.6% in its best week since April 2025 as Jensen Huang returned to Nvidia."
-    },
-    {
-      "slug": "tennis",
-      "topic": "Tennis",
-      "headline": "Italy beat Spain 2-1 in Bologna to win a fourth straight Davis Cup."
-    },
-    {
-      "slug": "formula-1",
-      "topic": "Formula 1",
-      "headline": "Antonelli won in Qatar and Verstappen sealed second in the championship, with Abu Dhabi to go."
-    },
-    {
-      "slug": "premier-league-football",
-      "topic": "Premier League football",
-      "headline": "Arsenal drew 2-2 with Man City and stay six points clear."
-    },
-    {
-      "slug": "gaming",
-      "topic": "Gaming",
-      "headline": "GTA VI has sold an estimated 53 million copies in about nine days."
+      "headline": "Warren Buffett died at 96, and Nvidia fell 8% after saying it would miss its quarterly filing deadline."
     },
     {
       "slug": "crypto",
       "topic": "Crypto",
-      "headline": "Bitcoin is stuck under US$60,000 after record ETF outflows of US$5.78 billion in November."
+      "headline": "A quantum code-breaking scare sent Bitcoin as low as US$40,800 before a Sunday bounce."
+    },
+    {
+      "slug": "formula-1",
+      "topic": "Formula 1",
+      "headline": "Verstappen won the Abu Dhabi finale with a last-lap pass, and a Norris penalty handed Red Bull third in the teams' title."
+    },
+    {
+      "slug": "ai",
+      "topic": "AI",
+      "headline": "Anthropic paused its next frontier model for six weeks as quantum encryption fears swept tech."
+    },
+    {
+      "slug": "the-economy",
+      "topic": "The economy",
+      "headline": "US payrolls fell by 6,000 in November, but a Fed hike on 9 December is still about 95% priced."
     },
     {
       "slug": "golf",
       "topic": "Golf",
-      "headline": "World No. 333 Nicolai von Dellingshausen won the Australian PGA at 350-1."
+      "headline": "Scheffler became the first three-time Hero World Challenge winner as Tiger Woods finished last on his return."
     },
     {
-      "slug": "k-pop-and-canto-pop",
-      "topic": "K-pop and Canto-pop",
-      "headline": "BTS won Artist and Album of the Year at the MAMA Awards in Osaka."
+      "slug": "horse-racing",
+      "topic": "Horse racing",
+      "headline": "Ka Ying Rising survived a colic scare and is still on course for a Hong Kong Sprint three-peat on 13 December."
+    },
+    {
+      "slug": "premier-league-football",
+      "topic": "Premier League football",
+      "headline": "Arsenal drew at Spurs, a fourth straight draw, but still lead by four as City also dropped points."
     }
   ]
 }

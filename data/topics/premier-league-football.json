@@ -1,10 +1,10 @@
 {
   "slug": "premier-league-football",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "Premier League football",
   "category": "Sports",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "Twenty clubs, 38 games each, and the most-watched league on the planet.",
   "why": "The Premier League is England's top football division and the most popular sports league in the world, watched in almost every country. In Hong Kong it's the default sports small talk: people stay up for 10pm, midnight and 3am kick-offs and support a club for life, often one they picked as a kid in the 1990s or 2000s. You don't need to know tactics. Knowing which club someone supports, how that club is doing, and a few big names gets you a long way.",
   "essentials": [
@@ -213,24 +213,24 @@
   ],
   "now": [
     {
-      "headline": "Arsenal and City share the points",
-      "detail": "Arsenal drew 2-2 with Manchester City at the Emirates on 29 November. Haaland and Enzo Fernández scored for City, Havertz and a late Jurriën Timber goal, after a long VAR check, for Arsenal."
+      "headline": "Arsenal held in the north London derby",
+      "detail": "Arsenal drew 1-1 at Tottenham on 6 December: Mohammed Kudus volleyed Spurs ahead before Gabriel headed in a Declan Rice delivery on 74 minutes. It's Arsenal's fourth draw in a row."
     },
     {
-      "headline": "VAR in the spotlight",
-      "detail": "Timber escaped a red card for pulling Jérémy Doku's hair, and City were refused a stoppage-time penalty for a possible Gyökeres handball."
+      "headline": "Still four clear",
+      "detail": "City also drew, 1-1 at Brentford with a Haaland penalty, so Arsenal lead on 31 points after 14 games, with City on 27, Liverpool 25 and Brighton 24."
     },
     {
-      "headline": "Still six clear",
-      "detail": "Arsenal lead on 29 points after 12 games, with City on 23 and Brighton and Liverpool on 22."
+      "headline": "Chelsea thrash Liverpool",
+      "detail": "Chelsea beat Liverpool 3-0 with goals from Moisés Caicedo, Emmanuel Emegha and Estêvão, lifting them to seventh on 22 points."
     },
     {
-      "headline": "United's slump goes on",
-      "detail": "Manchester United are 19th on 8 points with one win from 12 games, as Mauricio Pochettino's rebuild starts slowly after his 4-0 debut defeat at Liverpool."
+      "headline": "Leeds keep climbing",
+      "detail": "Dominic Calvert-Lewin scored twice, including a stoppage-time winner, as Leeds beat Ipswich 2-1 to sit fifth on 23 points."
     },
     {
-      "headline": "Chelsea mid-table",
-      "detail": "Chelsea are tenth on 16 points, with five wins and six defeats."
+      "headline": "Sunderland win the Tyne-Wear derby",
+      "detail": "Trai Hume's penalty beat ten-man Newcastle 1-0 at St James' Park after Amar Dedic was sent off. Manchester United beat Coventry 3-1 with two from Matheus Cunha but stay 19th on 11 points."
     },
     {
       "headline": "City's 115 charges verdict",
@@ -430,62 +430,66 @@
       "explain": "One of the fiercest rivalries in England."
     },
     {
-      "q": "What was the score when Arsenal hosted Manchester City on 29 November 2026?",
+      "q": "What was the score when Tottenham played Arsenal on 6 December 2026?",
       "options": [
-        "1-0",
-        "2-2",
-        "3-1",
+        "2-1 to Arsenal",
+        "1-1",
+        "2-0 to Spurs",
         "0-0"
       ],
       "answer": 1,
-      "explain": "A 2-2 draw: Haaland and Enzo Fernández for City, Havertz and Timber for Arsenal.",
+      "explain": "Kudus scored for Spurs and Gabriel headed Arsenal's equaliser, their fourth straight draw.",
       "current": true
     },
     {
-      "q": "Who scored Arsenal's late equaliser against Man City?",
+      "q": "Who beat Liverpool 3-0 on the same weekend?",
       "options": [
-        "Bukayo Saka",
-        "Viktor Gyökeres",
-        "Declan Rice",
-        "Jurriën Timber"
-      ],
-      "answer": 3,
-      "explain": "Timber's 83rd-minute goal stood after a long VAR check.",
-      "current": true
-    },
-    {
-      "q": "Where are Manchester United in the table after 12 games?",
-      "options": [
-        "19th",
-        "4th",
-        "10th",
-        "14th"
+        "Chelsea",
+        "Manchester City",
+        "Leeds United",
+        "Brighton"
       ],
       "answer": 0,
-      "explain": "They're 19th on 8 points, with just one win.",
+      "explain": "Caicedo, Emegha and Estêvão scored for Chelsea.",
+      "current": true
+    },
+    {
+      "q": "How many points clear are Arsenal after 14 games?",
+      "options": [
+        "Two",
+        "Six",
+        "Four",
+        "Eight"
+      ],
+      "answer": 2,
+      "explain": "Arsenal have 31 points to Manchester City's 27.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "Leaders",
-      "value": "Arsenal 29 pts (12 games)"
+      "value": "Arsenal 31 pts (14 games)"
     },
     {
       "label": "2nd",
-      "value": "Man City 23"
+      "value": "Man City 27"
     },
     {
-      "label": "3rd/4th",
-      "value": "Brighton & Liverpool 22"
+      "label": "3rd",
+      "value": "Liverpool 25"
+    },
+    {
+      "label": "4th",
+      "value": "Brighton 24"
     },
     {
       "label": "Man Utd",
-      "value": "19th, 8 pts"
+      "value": "19th, 11 pts"
     },
     {
-      "label": "Arsenal v Man City",
-      "value": "2-2"
+      "label": "Spurs v Arsenal",
+      "value": "1-1"
     }
   ],
   "deep": [

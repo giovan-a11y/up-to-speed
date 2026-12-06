@@ -1,10 +1,10 @@
 {
   "slug": "golf",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "Golf",
   "category": "Sports",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "Four majors, one tiny ball, and a sport that's half networking.",
   "why": "Golf is both a pro sport with global superstars and a social and business ritual, especially in Hong Kong where club memberships are status symbols. Pro golf has been through a civil war since Saudi-backed LIV Golf launched in 2022. Even if you don't play, knowing the majors, the big names and a bit of vocabulary makes you fluent at the 19th hole.",
   "essentials": [
@@ -201,28 +201,28 @@
   ],
   "now": [
     {
+      "headline": "Scheffler makes Hero history",
+      "detail": "Scottie Scheffler won Tiger Woods' Hero World Challenge in the Bahamas on 6 December at 22 under, two ahead of Cameron Young, becoming the first three-time winner of the event. He birdied all four par 5s on Sunday."
+    },
+    {
+      "headline": "Three caddies in one week",
+      "detail": "Scheffler's regular caddie Ted Scott fell ill, stand-in Justin Thomas had to leave on Friday, and Michael Cromie carried the bag at the weekend."
+    },
+    {
+      "headline": "Tiger's rusty return",
+      "detail": "Woods played his first event since missing the cut at the 2024 Open and finished last of the field at 12 over, closing with a 75."
+    },
+    {
+      "headline": "Niemann wins the Australian Open",
+      "detail": "Joaquin Niemann beat Japan's Ryo Hisatsune with a birdie at the first play-off hole at Kingston Heath, both on 14 under. Hisatsune had shot a course-record 63; Min Woo Lee was third."
+    },
+    {
+      "headline": "Rory fades in Melbourne",
+      "detail": "Rory McIlroy shot a closing 73 with three straight bogeys and a double to finish 2 under, well off the pace. He still ends the year with the Masters and a record-equalling eighth Race to Dubai."
+    },
+    {
       "headline": "A 350-1 shock in Sydney",
-      "detail": "Germany's Nicolai von Dellingshausen, ranked 333rd, won the Australian PGA at The Lakes on 29 November at 16 under, two shots clear. Haydn Barron, Kiradech Aphibarnrat and Nicolai Højgaard tied second."
-    },
-    {
-      "headline": "A surprise major invite",
-      "detail": "The win earns him a first major, a spot in the 2027 PGA Championship, which he only learned about the day before. It's his second DP World Tour title."
-    },
-    {
-      "headline": "Albatross and lightning",
-      "detail": "He grabbed the lead on Friday with an albatross at the par-5 14th, and lightning delayed the final round by over an hour. Adam Scott tied fifth; Cameron Smith was 18th."
-    },
-    {
-      "headline": "Jeeno and Hatton won the finales",
-      "detail": "Jeeno Thitikul defended her LPGA CME Group Tour Championship title at 24 under, and Tyrrell Hatton won the DP World Tour Championship in Dubai by five shots."
-    },
-    {
-      "headline": "Rory makes history",
-      "detail": "Rory McIlroy won his fifth straight and eighth overall Race to Dubai, equalling Colin Montgomerie's record."
-    },
-    {
-      "headline": "What's next",
-      "detail": "McIlroy plays the Australian Open (3-6 Dec) and Tiger Woods' Hero World Challenge runs to 6 December."
+      "detail": "World No. 333 Nicolai von Dellingshausen won the Australian PGA on 29 November, earning a spot in the 2027 PGA Championship."
     }
   ],
   "local": [
@@ -404,61 +404,61 @@
       "explain": "The 2021 Masters."
     },
     {
-      "q": "Who won the 2026 Australian PGA Championship?",
+      "q": "Who became the first three-time winner of the Hero World Challenge in December 2026?",
       "options": [
-        "Adam Scott",
-        "Cameron Smith",
-        "Nicolai von Dellingshausen",
-        "Nicolai Højgaard"
-      ],
-      "answer": 2,
-      "explain": "The German, ranked 333rd and a 350-1 outsider, won by two at 16 under.",
-      "current": true
-    },
-    {
-      "q": "What surprise prize came with the Australian PGA win?",
-      "options": [
-        "A place in the 2027 PGA Championship",
-        "A Masters invitation",
-        "A Ryder Cup pick",
-        "A new car"
+        "Scottie Scheffler",
+        "Tiger Woods",
+        "Cameron Young",
+        "Xander Schauffele"
       ],
       "answer": 0,
-      "explain": "It earned von Dellingshausen his first major start, at the 2027 PGA Championship.",
+      "explain": "Scheffler won by two at 22 under in the Bahamas.",
       "current": true
     },
     {
-      "q": "What rare shot did von Dellingshausen make on Friday to take the lead?",
+      "q": "Who won the 2026 Australian Open in a play-off at Kingston Heath?",
       "options": [
-        "A hole-in-one",
-        "A double eagle on the 18th",
-        "An eagle from a bunker",
-        "An albatross on the par-5 14th"
+        "Min Woo Lee",
+        "Rory McIlroy",
+        "Ryo Hisatsune",
+        "Joaquin Niemann"
       ],
       "answer": 3,
-      "explain": "His albatross at the 14th put him in front for good.",
+      "explain": "Niemann birdied the first extra hole after Hisatsune's course-record 63.",
+      "current": true
+    },
+    {
+      "q": "Where did Tiger Woods finish at the 2026 Hero World Challenge?",
+      "options": [
+        "Top 10",
+        "Last",
+        "He withdrew",
+        "Tied 12th"
+      ],
+      "answer": 1,
+      "explain": "In his first event since 2024 he finished last at 12 over.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "Australian PGA",
-      "value": "N. von Dellingshausen, -16"
+      "label": "Hero World Challenge",
+      "value": "Scottie Scheffler, -22"
+    },
+    {
+      "label": "Australian Open",
+      "value": "Joaquin Niemann (play-off)"
+    },
+    {
+      "label": "Tiger Woods",
+      "value": "last, +12"
     },
     {
       "label": "Race to Dubai",
       "value": "Rory McIlroy (8th title)"
     },
     {
-      "label": "CME Group Tour Championship",
-      "value": "Jeeno Thitikul, -24"
-    },
-    {
-      "label": "DP World Tour Championship",
-      "value": "Tyrrell Hatton, -15"
-    },
-    {
-      "label": "Masters",
+      "label": "Masters champion",
       "value": "Rory McIlroy"
     }
   ]

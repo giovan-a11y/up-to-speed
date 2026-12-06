@@ -1,10 +1,10 @@
 {
   "slug": "nba-basketball",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "NBA basketball",
   "category": "Sports",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "Thirty teams, 82 games, and the most talked-about athletes on social media.",
   "why": "The NBA is the world's top basketball league and probably the most global American sport, hugely popular across Asia. Its stars are celebrities on and off the court, and fans argue endlessly about who's the greatest, which trades make sense, and whether the league is better than it used to be. You can follow it casually through highlights, which come out during Hong Kong mornings.",
   "essentials": [
@@ -205,24 +205,24 @@
   ],
   "now": [
     {
-      "headline": "Spurs edge the Lakers",
-      "detail": "San Antonio came back from 16 down at half-time to beat the Lakers 99-96 on 27 November. Stephon Castle scored 26 and Victor Wembanyama 25 with 16 rebounds; Luka Dončić had 31 for LA."
+      "headline": "Wemby drops 40 in the Cup",
+      "detail": "Victor Wembanyama scored 40 as the Spurs beat Dallas 129-122 in the NBA Cup quarter-finals on 4 December. Dylan Harper added 31 and De'Aaron Fox had 13 assists; Cooper Flagg scored 38 for the Mavericks."
     },
     {
-      "headline": "NBA Cup knockouts set",
-      "detail": "The win sent the Spurs into the NBA Cup knockout round and knocked the Lakers out. San Antonio lost last season's Cup final to the Knicks."
+      "headline": "Final four set",
+      "detail": "Atlanta beat Philadelphia 107-98 despite 28 from LeBron James, Boston beat short-handed Detroit 117-103, and Memphis beat Portland 102-88."
     },
     {
-      "headline": "Redick's verdict",
-      "detail": "Lakers coach JJ Redick called the Spurs 'the barometer in the West right now'."
+      "headline": "Semi-finals on Tuesday",
+      "detail": "Boston visit Atlanta and the Spurs go to Memphis, with the final on Friday at Hinkle Fieldhouse in Indianapolis. San Antonio lost last year's Cup final to the Knicks."
     },
     {
-      "headline": "Top of the West",
-      "detail": "The Spurs are 16-4, the Lakers 15-4, and Houston and Memphis 15-5."
+      "headline": "Spurs top the league",
+      "detail": "San Antonio lead the West at 19-5, ahead of Houston and the Lakers at 17-5. Philadelphia lead the East at 18-6."
     },
     {
-      "headline": "Wemby's 50",
-      "detail": "Wembanyama scored 50 points with 19 rebounds against New Orleans on 21 November, then joked he's 'not very good at stat padding'."
+      "headline": "LeBron finds his range",
+      "detail": "LeBron James hit all five of his threes in a season-high 28 points for the 76ers in their Cup loss to Atlanta."
     },
     {
       "headline": "Knicks are champs",
@@ -408,58 +408,58 @@
       "explain": "First to four wins."
     },
     {
-      "q": "What was the score when the Spurs beat the Lakers on 27 November 2026?",
+      "q": "How many points did Wembanyama score in the Spurs' NBA Cup quarter-final win over Dallas?",
       "options": [
-        "120-110",
-        "99-96",
-        "88-85",
-        "105-101"
+        "31",
+        "40",
+        "50",
+        "38"
       ],
       "answer": 1,
-      "explain": "San Antonio won 99-96 after trailing 54-38 at half-time.",
+      "explain": "He had 40; Dylan Harper added 31 and Cooper Flagg scored 38 for Dallas.",
       "current": true
     },
     {
-      "q": "Who led the Spurs in scoring against the Lakers, with 26 points?",
+      "q": "Which team knocked LeBron James's 76ers out of the 2026 NBA Cup?",
       "options": [
-        "Victor Wembanyama",
-        "De'Aaron Fox",
-        "Stephon Castle",
-        "Keldon Johnson"
+        "Boston Celtics",
+        "Detroit Pistons",
+        "Memphis Grizzlies",
+        "Atlanta Hawks"
       ],
-      "answer": 2,
-      "explain": "Castle scored 26 on 10-of-15 shooting; Wembanyama had 25 and 16 rebounds.",
+      "answer": 3,
+      "explain": "Atlanta won 107-98 and host Boston in the semi-finals.",
       "current": true
     },
     {
-      "q": "What did the Spurs' win over the Lakers decide?",
+      "q": "Where is the 2026 NBA Cup final being played?",
       "options": [
-        "The West's No. 1 seed",
-        "Nothing, it was preseason",
-        "An NBA Cup knockout place",
-        "A playoff series"
+        "Las Vegas",
+        "Indianapolis",
+        "San Antonio",
+        "New York"
       ],
-      "answer": 2,
-      "explain": "It was NBA Cup group play: the Spurs went through and the Lakers were knocked out.",
+      "answer": 1,
+      "explain": "The final is at Hinkle Fieldhouse in Indianapolis.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "Spurs",
-      "value": "16-4"
+      "value": "19-5 (best record)"
     },
     {
-      "label": "Lakers",
-      "value": "15-4"
+      "label": "76ers",
+      "value": "18-6 (top of East)"
     },
     {
-      "label": "Rockets & Grizzlies",
-      "value": "15-5"
+      "label": "Rockets & Lakers",
+      "value": "17-5"
     },
     {
-      "label": "Spurs v Lakers (27 Nov)",
-      "value": "99-96"
+      "label": "Cup semis",
+      "value": "Celtics@Hawks, Spurs@Grizzlies"
     },
     {
       "label": "Reigning champs",

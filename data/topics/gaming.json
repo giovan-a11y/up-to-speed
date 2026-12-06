@@ -1,10 +1,10 @@
 {
   "slug": "gaming",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "Gaming",
   "category": "Tech",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "Consoles, mobile hits, esports and the biggest entertainment industry on earth.",
   "why": "Gaming is bigger than film and music combined, and it's no longer just teenagers: most adults play something, from mobile games on the MTR to big console releases. Gamers talk about new launches, favourite franchises, platforms and the industry's drama. Knowing the key consoles, games and terms lets you connect with the many people who play.",
   "essentials": [
@@ -201,28 +201,24 @@
   ],
   "now": [
     {
-      "headline": "GTA VI passes 53 million copies",
-      "detail": "Analysts at Alinea estimate Grand Theft Auto VI sold more than 53 million copies and about US$4.7 billion in its first week or so; Take-Two hasn't confirmed the figures."
+      "headline": "Game Awards this week",
+      "detail": "The Game Awards are on Thursday 10 December in Los Angeles (Friday morning in Hong Kong). GTA VI leads with eight nominations, ahead of Resident Evil Requiem and CONTROL Resonant on six."
     },
     {
-      "headline": "Already a top-12 seller",
-      "detail": "If the estimates hold, GTA VI is already the 12th best-selling game ever, past The Sims and Cyberpunk 2077, with Super Mario Bros. (about 58 million) next."
+      "headline": "Game of the Year field",
+      "detail": "GTA VI is up against Resident Evil Requiem, CONTROL Resonant, 007 First Light, The Legend of Zelda: Ocarina of Time and Phantom Blade Zero."
     },
     {
-      "headline": "PlayStation dominates",
-      "detail": "About three-quarters of sales are on PS5, with Xbox Series X|S at around 13 million copies. Some 7 million players have already logged 50 hours."
+      "headline": "GTA VI passes 53 million",
+      "detail": "Analysts estimate GTA VI sold more than 53 million copies and about US$4.7 billion in its first nine days, though Take-Two hasn't confirmed it. About three-quarters were on PS5."
     },
     {
-      "headline": "GTA VI breaks every record",
-      "detail": "Take-Two said the game made about US$3.79 billion on day one, 19 November, more than Avengers: Endgame's whole box office."
+      "headline": "GTA VI trading cards",
+      "detail": "The first GTA VI spin-off is physical: Panini is releasing a GTA VI sports trading card set this month, based on the in-game collectibles."
     },
     {
-      "headline": "Reviews are glowing",
-      "detail": "GTA VI sits at 99 on Metacritic and has no microtransactions at launch. A PC version is reportedly planned for early 2027."
-    },
-    {
-      "headline": "Game Awards on 10 December",
-      "detail": "GTA VI is nominated for Game of the Year at The Game Awards."
+      "headline": "Record launch",
+      "detail": "Take-Two said GTA VI made about US$3.79 billion on day one, 19 November. It sits at 99 on Metacritic, with a PC version reportedly planned for 2027."
     }
   ],
   "local": [
@@ -404,39 +400,39 @@
       "explain": "Also Dark Souls."
     },
     {
-      "q": "Roughly how many copies has GTA VI sold in its first nine days or so, by analysts' estimates?",
+      "q": "How many Game Awards nominations did GTA VI get?",
       "options": [
-        "10 million",
-        "53 million",
-        "25 million",
-        "150 million"
+        "Four",
+        "Six",
+        "Eight",
+        "Twelve"
       ],
-      "answer": 1,
-      "explain": "Alinea Analytics estimates more than 53 million copies and about US$4.7 billion.",
+      "answer": 2,
+      "explain": "The most of any game; Resident Evil Requiem and CONTROL Resonant have six.",
       "current": true
     },
     {
-      "q": "On which console have most GTA VI copies been sold?",
+      "q": "Which of these is NOT a 2026 Game of the Year nominee?",
       "options": [
-        "PlayStation 5",
-        "Xbox Series X|S",
-        "Nintendo Switch 2",
-        "PC"
-      ],
-      "answer": 0,
-      "explain": "About three-quarters of sales are on PS5; there's no PC version yet.",
-      "current": true
-    },
-    {
-      "q": "Which best-seller is GTA VI's next target to reach the all-time top 10?",
-      "options": [
-        "Tetris",
-        "Minecraft",
-        "Red Dead Redemption 2",
-        "Super Mario Bros."
+        "007 First Light",
+        "Phantom Blade Zero",
+        "Resident Evil Requiem",
+        "Mario Kart World"
       ],
       "answer": 3,
-      "explain": "Super Mario Bros. has sold about 58 million copies.",
+      "explain": "The six are GTA VI, RE Requiem, CONTROL Resonant, 007 First Light, Zelda: Ocarina of Time and Phantom Blade Zero.",
+      "current": true
+    },
+    {
+      "q": "What is the first official GTA VI spin-off product?",
+      "options": [
+        "A film",
+        "A trading card set",
+        "A mobile game",
+        "A soundtrack album"
+      ],
+      "answer": 1,
+      "explain": "Panini's GTA VI cards are out in December.",
       "current": true
     }
   ],
@@ -446,8 +442,12 @@
       "value": "53m+ in ~9 days"
     },
     {
-      "label": "GTA VI first-week revenue (est.)",
-      "value": "~US$4.7bn"
+      "label": "GTA VI Game Awards noms",
+      "value": "8"
+    },
+    {
+      "label": "Game Awards",
+      "value": "10 Dec (11 Dec HKT)"
     },
     {
       "label": "Day-one sales",
@@ -456,10 +456,6 @@
     {
       "label": "Metacritic",
       "value": "99"
-    },
-    {
-      "label": "Game Awards",
-      "value": "10 Dec"
     }
   ]
 }

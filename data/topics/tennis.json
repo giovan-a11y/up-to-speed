@@ -1,10 +1,10 @@
 {
   "slug": "tennis",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "Tennis",
   "category": "Sports",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "Four Grand Slams, one long season, and a new rivalry after the golden era.",
   "why": "Tennis is a global individual sport with a year-round tour, and its biggest events (the four Grand Slams) are cultural moments. After two decades of Federer, Nadal and Djokovic, a new generation led by Jannik Sinner and Carlos Alcaraz has taken over. It's an easy sport to talk about because the storylines are personal: rivalries, comebacks, ageing champions and rising stars.",
   "essentials": [
@@ -197,28 +197,28 @@
   ],
   "now": [
     {
+      "headline": "Is Serena coming back?",
+      "detail": "Tennis Australia boss Andrew Abdo wouldn't rule out Serena Williams playing the 2027 Australian Open, after her name showed up in the anti-doping testing pool. Only five main-draw wildcards remain."
+    },
+    {
+      "headline": "Kyrgios eyes Melbourne too",
+      "detail": "Nick Kyrgios is reportedly interested in an Australian Open wildcard, though fans are split on whether he should get one."
+    },
+    {
       "headline": "Italy win a fourth straight Davis Cup",
-      "detail": "Italy beat Spain 2-1 in the final in Bologna on 29 November. Lorenzo Musetti won the first singles, Carlos Alcaraz beat Flavio Cobolli to level, and Musetti and Andrea Vavassori won the deciding doubles."
-    },
-    {
-      "headline": "Musetti the hero",
-      "detail": "Musetti also won singles and doubles in the 2-1 semi-final win over Czechia, Italy's 16th straight Davis Cup tie win."
-    },
-    {
-      "headline": "Alcaraz wins the ATP Finals",
-      "detail": "Alcaraz beat world No. 1 Alexander Zverev 6-2, 7-6(7) in Turin on 22 November for his first ATP Finals title, something Nadal never won."
+      "detail": "Italy beat Spain 2-1 in Bologna on 29 November, with Lorenzo Musetti winning his singles and the deciding doubles with Andrea Vavassori. Alcaraz has since been accused of a 'short memory' over his comments about the format."
     },
     {
       "headline": "Zverev ends the year No. 1",
-      "detail": "Despite losing that final, Zverev finishes 2026 as world No. 1 for the first time. Sinner is No. 2 and Alcaraz No. 3."
+      "detail": "Alexander Zverev finishes 2026 as world No. 1 for the first time despite only two titles, Roland Garros and the US Open. Five players, including Alcaraz and Sinner, won more."
     },
     {
-      "headline": "Andreeva won the WTA Finals",
-      "detail": "Mirra Andreeva, 19, beat Elina Svitolina 7-5, 6-3 without dropping a set all week and finishes 2026 as world No. 2."
+      "headline": "Alcaraz wins the ATP Finals",
+      "detail": "Alcaraz beat Zverev 6-2, 7-6(7) in Turin on 22 November for his first ATP Finals title, something Nadal never won."
     },
     {
-      "headline": "Rybakina is No. 1",
-      "detail": "Elena Rybakina won the Australian and US Opens in 2026 and ends the year as WTA No. 1."
+      "headline": "Rybakina and Andreeva lead the women",
+      "detail": "Elena Rybakina won the Australian and US Opens and ends 2026 as WTA No. 1; 19-year-old Mirra Andreeva won the WTA Finals and is No. 2."
     }
   ],
   "local": [
@@ -400,62 +400,62 @@
       "explain": "The only grass Slam."
     },
     {
-      "q": "Who won the 2026 Davis Cup?",
+      "q": "Which two titles did Alexander Zverev win in 2026 on his way to year-end No. 1?",
       "options": [
-        "Spain",
-        "Great Britain",
-        "Italy",
-        "Czechia"
+        "Australian Open and Wimbledon",
+        "Roland Garros and US Open",
+        "ATP Finals and Madrid",
+        "Wimbledon and US Open"
+      ],
+      "answer": 1,
+      "explain": "Five players, including Alcaraz and Sinner, won more titles than Zverev this year.",
+      "current": true
+    },
+    {
+      "q": "Which retired star's name on the anti-doping testing list sparked talk of an Australian Open return?",
+      "options": [
+        "Maria Sharapova",
+        "Venus Williams",
+        "Serena Williams",
+        "Ash Barty"
       ],
       "answer": 2,
-      "explain": "Italy beat Spain 2-1 in Bologna for a fourth straight title.",
+      "explain": "Tennis Australia's CEO wouldn't rule her out for 2027.",
       "current": true
     },
     {
-      "q": "Who won the deciding doubles in the 2026 Davis Cup final?",
+      "q": "Who won the decisive doubles in Italy's 2026 Davis Cup final win over Spain?",
       "options": [
-        "Musetti and Vavassori",
-        "Bolelli and Vavassori",
         "Sinner and Berrettini",
-        "Alcaraz and Granollers"
+        "Musetti and Vavassori",
+        "Cobolli and Bolelli",
+        "Musetti and Sinner"
       ],
-      "answer": 0,
-      "explain": "Lorenzo Musetti and Andrea Vavassori clinched it after Alcaraz levelled the tie at 1-1.",
-      "current": true
-    },
-    {
-      "q": "Which Italian did Carlos Alcaraz beat in the Davis Cup final?",
-      "options": [
-        "Lorenzo Musetti",
-        "Jannik Sinner",
-        "Matteo Berrettini",
-        "Flavio Cobolli"
-      ],
-      "answer": 3,
-      "explain": "Alcaraz beat Cobolli to force a deciding doubles, which Spain lost.",
+      "answer": 1,
+      "explain": "Musetti also won the opening singles in Bologna.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "Davis Cup",
-      "value": "Italy (4th in a row)"
+      "label": "Year-end ATP No. 1",
+      "value": "Alexander Zverev"
     },
     {
-      "label": "Final",
-      "value": "Italy 2-1 Spain"
+      "label": "Davis Cup",
+      "value": "Italy (4th in a row)"
     },
     {
       "label": "ATP Finals champion",
       "value": "Carlos Alcaraz"
     },
     {
-      "label": "Year-end ATP No. 1",
-      "value": "Alexander Zverev"
-    },
-    {
       "label": "WTA No. 1",
       "value": "Elena Rybakina"
+    },
+    {
+      "label": "Australian Open 2027",
+      "value": "starts in January"
     }
   ]
 }

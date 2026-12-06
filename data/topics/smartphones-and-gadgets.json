@@ -1,10 +1,10 @@
 {
   "slug": "smartphones-and-gadgets",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "Smartphones and gadgets",
   "category": "Tech",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "iPhone vs Android, folding phones, and the gadgets everyone's carrying.",
   "why": "Your phone is the device you use most, so phones and gadgets are an easy topic with almost anyone. People compare iPhones and Androids, cameras and batteries, and talk about new launches like foldables and AI features. In Hong Kong you'll see the latest iPhones alongside Chinese brands like Huawei and Xiaomi, so knowing the landscape helps.",
   "essentials": [
@@ -185,24 +185,24 @@
   ],
   "now": [
     {
-      "headline": "Vivo X500 series lands in India",
-      "detail": "Vivo launched the X500, X500 Pro and X500 Pro Max on 26 November from ₹1,19,999, with sales from 3 December. The Pro Max has a 200MP Zeiss telephoto and an 8,000 mAh battery."
+      "headline": "iQOO 16 goes global",
+      "detail": "The iQOO 16 launches in Malaysia on 8 December, its first launch outside China, with a Snapdragon 8 Elite Extreme Gen 6, a 6.85-inch 165Hz screen and an 8,400 mAh battery. It cost 5,999 yuan in China; India gets it mid-December."
     },
     {
-      "headline": "Motorola's US$1,600 flagship",
-      "detail": "The Motorola Signature 27 went on sale unlocked in the US on 26 November at US$1,599.99, with a 200MP periscope, a 7,000 mAh battery and seven years of updates. It reaches India on 9 December."
+      "headline": "Motorola Signature 27 in India",
+      "detail": "Motorola's US$1,599.99 flagship, with a 200MP periscope and seven years of updates, launches in India on 9 December, probably above ₹95,000."
     },
     {
-      "headline": "Xiaomi 18 Pro goes global",
-      "detail": "Xiaomi's 18 Pro and 18 Pro Max, with a small rear screen and two 200MP cameras, launched in Europe from €1,399 and €1,599; an India launch is expected in December."
+      "headline": "Gemini glasses arrive",
+      "detail": "Google's display-free camera glasses go on sale in the US and Korea on 10 December from US$395."
     },
     {
-      "headline": "First touchscreen Mac",
-      "detail": "Apple's OLED MacBook Pro, its first touchscreen Mac, is shipping, alongside the HomeView smart-home hub and a new Apple TV 4K."
+      "headline": "Claude on the Apple Watch",
+      "detail": "Anthropic launched a voice-first Claude app for Apple Watch, needing watchOS 26 and a paired iPhone."
     },
     {
-      "headline": "Gemini glasses in December",
-      "detail": "Google's camera glasses with no display start at US$395 and reach US and Korean stores on 10 December."
+      "headline": "Big batteries are the trend",
+      "detail": "Vivo's X500 Pro Max (8,000 mAh) went on sale in India on 3 December, and the Vivo S70 series lands in China on 14 December."
     },
     {
       "headline": "iPhone Duo folds in",
@@ -387,62 +387,62 @@
       "explain": "Based in Shenzhen."
     },
     {
-      "q": "What is the US price of the Motorola Signature 27?",
+      "q": "Where does the iQOO 16 make its first launch outside China?",
       "options": [
-        "US$799",
-        "US$1,099",
-        "US$1,599.99",
-        "US$2,199"
-      ],
-      "answer": 2,
-      "explain": "It went on sale unlocked on 26 November at US$1,599.99, in one 12GB/512GB version.",
-      "current": true
-    },
-    {
-      "q": "Which camera maker brands the Vivo X500 series' lenses?",
-      "options": [
-        "Zeiss",
-        "Leica",
-        "Hasselblad",
-        "Sony"
-      ],
-      "answer": 0,
-      "explain": "Vivo works with Zeiss; the Pro Max has a 200MP Zeiss APO telephoto.",
-      "current": true
-    },
-    {
-      "q": "How many years of updates does Motorola promise for the Signature 27?",
-      "options": [
-        "Two",
-        "Seven",
-        "Four",
-        "Ten"
+        "India",
+        "Malaysia",
+        "Indonesia",
+        "Thailand"
       ],
       "answer": 1,
-      "explain": "Seven OS updates and up to seven years of security patches.",
+      "explain": "It launches in Malaysia on 8 December, with India to follow.",
+      "current": true
+    },
+    {
+      "q": "When do Google's Gemini camera glasses go on sale in the US?",
+      "options": [
+        "10 December",
+        "1 January",
+        "25 December",
+        "They're delayed to 2027"
+      ],
+      "answer": 0,
+      "explain": "They start at US$395 in the US and Korea.",
+      "current": true
+    },
+    {
+      "q": "How big is the iQOO 16's battery?",
+      "options": [
+        "5,000 mAh",
+        "6,500 mAh",
+        "8,400 mAh",
+        "10,000 mAh"
+      ],
+      "answer": 2,
+      "explain": "Huge silicon-carbon batteries are this year's big phone trend.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "Vivo X500 (India)",
-      "value": "from ₹1,19,999"
+      "label": "iQOO 16 (China)",
+      "value": "5,999 yuan"
     },
     {
       "label": "Motorola Signature 27",
       "value": "US$1,599.99"
     },
     {
-      "label": "Xiaomi 18 Pro (EU)",
-      "value": "from €1,399"
+      "label": "Gemini glasses",
+      "value": "from US$395, 10 Dec"
     },
     {
       "label": "iPhone Duo",
       "value": "US$1,999"
     },
     {
-      "label": "Gemini glasses",
-      "value": "from US$395"
+      "label": "iQOO 16 battery",
+      "value": "8,400 mAh"
     }
   ]
 }

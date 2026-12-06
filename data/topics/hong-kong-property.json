@@ -1,10 +1,10 @@
 {
   "slug": "hong-kong-property",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "Hong Kong property",
   "category": "Money",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "The world's most expensive homes, nano flats, and everyone's favourite topic.",
   "why": "Property is Hong Kong's national obsession. Homes are among the most expensive on earth relative to income, so buying, renting, mortgages and prices come up at every family dinner. After years of falling prices since 2021, the market has been trying to find a bottom. Knowing the vocabulary, the big developers and the policy changes makes you fluent in the city's favourite small talk.",
   "essentials": [
@@ -185,28 +185,28 @@
   ],
   "now": [
     {
+      "headline": "Morgan Stanley cuts its forecast",
+      "detail": "Morgan Stanley trimmed its 2026 Hong Kong home price growth forecast to 9% from 12% on 4 December and expects a cautious market at least through the first half of 2027. Prices are up 9.2% so far this year."
+    },
+    {
+      "headline": "Mainland buyers hesitate",
+      "detail": "The bank blames new mainland outbound investment rules (NDRC Order No. 49) that took effect on 1 December, a rising one-month HIBOR and developers slowing launches. Goldman Sachs has cut its 2026 call to 10% from 15%."
+    },
+    {
+      "headline": "A slow November",
+      "detail": "About 4,700 homes changed hands in November, down 16% on the year and the fifth month in a row below 5,500; total deal value fell 25% to HK$38.6 billion."
+    },
+    {
       "headline": "Seven weeks of falls",
-      "detail": "Centaline's CCL slipped 0.15% to 157.32 in the week to 27 November, its seventh straight drop and the longest losing run in nearly three years. It's at a near seven-month low, 2.98% below August's peak of 162.16."
-    },
-    {
-      "headline": "Island and Kowloon bounce, New Territories slide",
-      "detail": "Hong Kong Island rose 0.63% and Kowloon 0.9%, but New Territories West fell 1.39% to a six-month low and New Territories East dropped 1.23%."
-    },
-    {
-      "headline": "Heading for 155",
-      "detail": "Centaline still expects the index to test 155 by year-end, blaming discounted new launches and a likely Fed hike in December. The CCL is still up about 9% this year."
-    },
-    {
-      "headline": "Official prices dip",
-      "detail": "The government's private home price index fell 0.59% in October, ending two months of gains; prices are about 6.5% up on the year but nearly 20% below the 2021 peak."
+      "detail": "Centaline's CCL fell for a seventh straight week to 157.32, a near seven-month low, and Centaline expects it to slip to about 155 by year-end. Only four second-hand deals were done at the ten blue-chip estates one weekend."
     },
     {
       "headline": "Rents keep hitting records",
-      "detail": "Rents set a 12th straight record and are up about 6.3% in the first ten months of 2026, led by Ho Man Tin (+15%) and Tseung Kwan O (+10%). Savills expects luxury rents to rise up to 5% more this quarter."
+      "detail": "Rents are up about 6.3% in the first ten months of 2026 and keep setting records, led by Ho Man Tin and Tseung Kwan O."
     },
     {
-      "headline": "Vanke's debt squeeze",
-      "detail": "Mainland developer China Vanke is asking bondholders to accept just 5% upfront and push the rest of a bond to 2029, with a vote due 8-10 December."
+      "headline": "Vanke vote this week",
+      "detail": "Mainland developer China Vanke's bondholders vote on 8-10 December on a plan to take just 5% upfront and push the rest of a bond to 2029. A likely Fed hike on 9 December adds to the pressure."
     }
   ],
   "local": [
@@ -387,58 +387,58 @@
       "explain": "Or the prime rate."
     },
     {
-      "q": "How many weeks in a row had Centaline's CCL fallen by 27 November 2026?",
+      "q": "What did Morgan Stanley cut its 2026 Hong Kong home price growth forecast to in December 2026?",
       "options": [
-        "Three",
-        "Five",
-        "Seven",
-        "Twelve"
+        "5%",
+        "9%",
+        "12%",
+        "15%"
       ],
-      "answer": 2,
-      "explain": "Seven straight falls, the longest run in nearly three years.",
+      "answer": 1,
+      "explain": "It was 12%; the bank expects a cautious market into mid-2027.",
       "current": true
     },
     {
-      "q": "Which two regional sub-indices rose in the week to 27 November?",
+      "q": "Roughly how many Hong Kong homes changed hands in November 2026?",
       "options": [
-        "Hong Kong Island and Kowloon",
-        "NT East and NT West",
-        "Kowloon and NT West",
-        "None of them"
+        "2,000",
+        "4,700",
+        "8,500",
+        "12,000"
       ],
-      "answer": 0,
-      "explain": "The Island rose 0.63% and Kowloon 0.9%, while both New Territories indices fell.",
+      "answer": 1,
+      "explain": "About 4,700, down 16% on the year.",
       "current": true
     },
     {
-      "q": "Which district has seen asking rents rise more than 15% this year?",
+      "q": "Which mainland rule that took effect on 1 December is weighing on buyers?",
       "options": [
-        "Tuen Mun",
-        "Sha Tin",
-        "Ho Man Tin",
-        "Aberdeen"
+        "A new stamp duty",
+        "NDRC Order No. 49 on outbound investment",
+        "A ban on mortgages",
+        "A capital gains tax"
       ],
-      "answer": 2,
-      "explain": "Ho Man Tin led the rent rises, with Tseung Kwan O up about 10%.",
+      "answer": 1,
+      "explain": "Analysts say some mainland buyers may wait for clarity.",
       "current": true
     }
   ],
   "numbers": [
     {
+      "label": "Morgan Stanley 2026 call",
+      "value": "+9% (was 12%)"
+    },
+    {
+      "label": "Prices year to date",
+      "value": "+9.2%"
+    },
+    {
+      "label": "Nov transactions",
+      "value": "~4,700 (-16% y/y)"
+    },
+    {
       "label": "CCL",
       "value": "157.32 (7th weekly fall)"
-    },
-    {
-      "label": "Below Aug peak",
-      "value": "-2.98%"
-    },
-    {
-      "label": "Centaline year-end call",
-      "value": "~155"
-    },
-    {
-      "label": "Official prices (Oct)",
-      "value": "-0.59% m/m"
     },
     {
       "label": "Rents (Jan-Oct)",

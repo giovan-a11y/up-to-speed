@@ -1,10 +1,10 @@
 {
   "slug": "horse-racing",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "Horse racing",
   "category": "Sports",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "Wednesday nights at Happy Valley, Sundays at Sha Tin, and the world's richest betting pools.",
   "why": "Horse racing is Hong Kong's great shared pastime. The Hong Kong Jockey Club runs some of the best-attended, highest-quality and richest racing in the world, and its betting turnover is enormous. Even people who never bet know the big horses, and an evening at Happy Valley is a classic social night out. Knowing the basics lets you join in at work, at dim sum, and at the track.",
   "essentials": [
@@ -201,28 +201,28 @@
   ],
   "now": [
     {
-      "headline": "Packing Fighter lands the Chevalier Cup",
-      "detail": "Danny Shum's Packing Fighter, ridden by Zac Purton, won the Class 2 Chevalier Cup at Sha Tin on 29 November for a fourth straight win, and Dylan Browne McMonagle rode a treble on the day."
+      "headline": "Ka Ying Rising's colic scare",
+      "detail": "The world's top-rated horse showed signs of 'swim colic' after a swim on Friday 4 December. Jockey Club vets treated him, David Hayes said he was back to normal that evening, and he cantered at Sha Tin on Saturday."
+    },
+    {
+      "headline": "Still on for the three-peat",
+      "detail": "Ka Ying Rising goes for an unprecedented third Hong Kong Sprint on Sunday 13 December under Zac Purton. Hayes won't swim him again before the race."
+    },
+    {
+      "headline": "The raiders have landed",
+      "detail": "All 28 overseas horses for the four Group 1s have arrived. Ka Ying Rising faces five visiting sprinters, including Japan's Red Mon Reve, Pair Pollux and Sound Moryana and Britain's Tuco Salamanca."
+    },
+    {
+      "headline": "Brothers clash in the Cup",
+      "detail": "British trainer Harry Eustace is taking on his brother, Sha Tin trainer David Eustace, in the HK$40 million Hong Kong Cup."
     },
     {
       "headline": "Winning Wing heads for the Vase",
-      "detail": "Francis Lui's Winning Wing won the Group 2 Jockey Club Cup by 2½ lengths on 22 November and goes to the HK$26 million Hong Kong Vase with Joao Moreira riding."
-    },
-    {
-      "headline": "Ka Ying Rising goes straight to the Sprint",
-      "detail": "After a record third Jockey Club Sprint on 22 November, David Hayes's superstar heads to the HK$28 million Hong Kong Sprint on 13 December, chasing a first-ever third win in that race."
-    },
-    {
-      "headline": "International Races in two weeks",
-      "detail": "The four Group 1s at Sha Tin on 13 December include the HK$40 million Hong Kong Cup, which Voyage Bubble is targeting, and the HK$36 million Hong Kong Mile."
-    },
-    {
-      "headline": "Jockey shake-up",
-      "detail": "Rossa Ryan arrives for a three-month stint, while Jerry Chau and Vincent Ho took the last two places in the International Jockeys' Championship."
+      "detail": "Francis Lui's Winning Wing won the Jockey Club Cup by 2½ lengths and goes to the HK$26 million Hong Kong Vase with Joao Moreira riding."
     },
     {
       "headline": "Pierre Ng leads the trainers",
-      "detail": "Pierre Ng tops the trainers' table with 18 wins, ahead of Caspar Fownes on 17 and David Eustace on 15."
+      "detail": "Pierre Ng topped the trainers' table with 18 wins going into December, ahead of Caspar Fownes and David Eustace."
     }
   ],
   "local": [
@@ -400,62 +400,62 @@
       "explain": "The 2000s sprinter."
     },
     {
-      "q": "Which horse won the Chevalier Cup at Sha Tin on 29 November 2026?",
+      "q": "What health scare did Ka Ying Rising have a week before the Hong Kong Sprint?",
       "options": [
-        "Baby Sakura",
-        "Packing Fighter",
-        "Chill Easy",
-        "Voyage Bubble"
+        "A leg injury",
+        "Colic after a swim",
+        "A virus",
+        "A cut hoof"
       ],
       "answer": 1,
-      "explain": "Danny Shum's Packing Fighter, ridden by Zac Purton, made it four wins in a row.",
+      "explain": "He was treated by Jockey Club vets and was back to normal the same evening.",
       "current": true
     },
     {
-      "q": "Who will ride Winning Wing in the Hong Kong Vase?",
+      "q": "How many overseas horses travelled for the 2026 Hong Kong International Races?",
       "options": [
-        "Zac Purton",
-        "Jerry Chau",
-        "Hugh Bowman",
-        "Joao Moreira"
+        "12",
+        "20",
+        "28",
+        "36"
       ],
-      "answer": 3,
-      "explain": "Moreira takes over from Jerry Chau for the HK$26 million Group 1 on 13 December.",
+      "answer": 2,
+      "explain": "All 28 arrived for the four Group 1s on 13 December.",
       "current": true
     },
     {
-      "q": "What is the prize money for the 2026 Hong Kong Cup?",
+      "q": "Which trainer is taking on his own brother in the 2026 Hong Kong Cup?",
       "options": [
-        "HK$40 million",
-        "HK$10 million",
-        "HK$28 million",
-        "HK$100 million"
+        "Harry Eustace",
+        "Aidan O'Brien",
+        "Francis Lui",
+        "David Hayes"
       ],
       "answer": 0,
-      "explain": "The Hong Kong Cup over 2000m is the richest of the four International Races on 13 December.",
+      "explain": "Harry Eustace from Britain faces his brother David, who trains at Sha Tin.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "Chevalier Cup winner",
-      "value": "Packing Fighter (4 in a row)"
-    },
-    {
       "label": "HK International Races",
-      "value": "13 Dec, Sha Tin"
+      "value": "Sun 13 Dec, Sha Tin"
     },
     {
       "label": "Hong Kong Cup purse",
       "value": "HK$40m"
     },
     {
-      "label": "Ka Ying Rising record",
-      "value": "23 wins from 26 starts"
+      "label": "Hong Kong Sprint purse",
+      "value": "HK$28m"
     },
     {
-      "label": "Leading trainer",
-      "value": "Pierre Ng, 18 wins"
+      "label": "Overseas runners",
+      "value": "28"
+    },
+    {
+      "label": "Ka Ying Rising record",
+      "value": "23 wins from 26 starts"
     }
   ]
 }

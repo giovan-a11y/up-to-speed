@@ -1,10 +1,10 @@
 {
   "slug": "crypto",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "Crypto",
   "category": "Money",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "Bitcoin, wild price swings, and Hong Kong's push to be a crypto hub.",
   "why": "Crypto went from a niche internet experiment to something Wall Street, governments and your colleagues talk about. Bitcoin is now held by ETFs and companies, stablecoins are being regulated, and Hong Kong has positioned itself as a licensed crypto hub. It's polarising: some see the future of money, others a casino. Knowing the basics lets you join in without being lost or preachy.",
   "essentials": [
@@ -193,28 +193,28 @@
   ],
   "now": [
     {
-      "headline": "Bitcoin stuck under US$60,000",
-      "detail": "Bitcoin was trading around US$58,900 on Sunday 29 November, down about 2% on the week, even as stocks bounced sharply."
+      "headline": "A quantum scare crashes Bitcoin",
+      "detail": "Bitcoin fell from around US$59,000 to a low near US$40,800 this week, its weakest in more than two years, as rumours spread that AI labs had made code-breaking quantum advances that could threaten crypto's encryption."
     },
     {
-      "headline": "A 26% monthly slide",
-      "detail": "From 28 October to 27 November Bitcoin fell about 26%, from roughly US$81,255 to US$59,857."
+      "headline": "The warnings got official",
+      "detail": "The NSA urged national security systems to speed up moves to post-quantum encryption, though a joint statement with the White House said there was no 'immediate and widespread threat'. Anthropic said current standards remain safe."
+    },
+    {
+      "headline": "Sunday bounce",
+      "detail": "Bitcoin rebounded nearly 10% on 6 December to about US$46,400-46,800 after Bitcoin developers pledged to prioritise quantum-safe signatures. The whole crypto market still lost about 20% over the week."
+    },
+    {
+      "headline": "US$2 billion liquidated",
+      "detail": "More than US$2 billion of leveraged bets were wiped out in 24 hours, Strategy shares fell 17% and Coinbase 12%, and old coins dormant for over a decade started moving."
+    },
+    {
+      "headline": "Ether at multi-year lows",
+      "detail": "Ether briefly fell below US$1,300 before recovering to around US$1,440; it's down 13% on the week and about 51% this year. Quantum-resistant coins like Algorand and Zcash rallied."
     },
     {
       "headline": "Record ETF outflows",
-      "detail": "US spot Bitcoin ETFs saw about US$5.78 billion of net outflows in November up to the 27th, beating June's record of US$4.51 billion. BlackRock's IBIT made up most of Friday's US$389 million exit."
-    },
-    {
-      "headline": "Trump-linked token crashes",
-      "detail": "WLFI, the World Liberty Financial token tied to the Trump family, fell more than 50% to a record low on 28 November."
-    },
-    {
-      "headline": "Altcoins drift",
-      "detail": "Ether was about US$1,634 and XRP about US$0.93 on 29 November; Solana is near US$70."
-    },
-    {
-      "headline": "Levels traders watch",
-      "detail": "Analysts point to big liquidation clusters near US$57,000 below and US$64,500 above. Bitcoin touched about US$55,600 on 21 November, its lowest in two years."
+      "detail": "US spot Bitcoin ETFs lost about US$5.78 billion in November, a monthly record."
     }
   ],
   "local": [
@@ -395,66 +395,66 @@
       "explain": "Launched in 2015."
     },
     {
-      "q": "Roughly how much money left US spot Bitcoin ETFs in November 2026, a monthly record?",
+      "q": "What triggered Bitcoin's crash to around US$40,800 in early December 2026?",
       "options": [
-        "US$500 million",
-        "US$1.2 billion",
-        "US$5.78 billion",
-        "US$20 billion"
-      ],
-      "answer": 2,
-      "explain": "About US$5.78 billion of net outflows up to 27 November, beating June's US$4.51 billion record.",
-      "current": true
-    },
-    {
-      "q": "Which token linked to the Trump family fell more than 50% on 28 November?",
-      "options": [
-        "DOGE",
-        "WLFI",
-        "SOL",
-        "LINK"
+        "A Fed rate cut",
+        "Quantum code-breaking fears",
+        "An exchange hack",
+        "A US ban on ETFs"
       ],
       "answer": 1,
-      "explain": "World Liberty Financial's WLFI token hit a record low; the major coins didn't follow it down.",
+      "explain": "Rumours of AI-driven quantum advances and an NSA warning hit confidence in crypto's encryption.",
       "current": true
     },
     {
-      "q": "About where was Bitcoin trading on 29 November 2026?",
+      "q": "Roughly how much did the total crypto market lose in the week to 6 December 2026?",
       "options": [
-        "US$58,900",
-        "US$75,000",
-        "US$90,000",
-        "US$42,000"
+        "5%",
+        "10%",
+        "20%",
+        "40%"
+      ],
+      "answer": 2,
+      "explain": "The market shed about a fifth of its value despite a Sunday rebound.",
+      "current": true
+    },
+    {
+      "q": "About where was Ether trading after the quantum sell-off?",
+      "options": [
+        "US$1,440",
+        "US$3,000",
+        "US$900",
+        "US$2,400"
       ],
       "answer": 0,
-      "explain": "Around US$58,900, down about 26% over the previous month.",
+      "explain": "It dipped below US$1,300 before bouncing; it's down about 51% this year.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "Bitcoin",
-      "value": "~US$58,900 (29 Nov)"
+      "value": "~US$46,500 (6 Dec)"
     },
     {
-      "label": "BTC 30-day change",
-      "value": "-26%"
+      "label": "Week's low",
+      "value": "~US$40,800"
     },
     {
-      "label": "Nov ETF outflows",
-      "value": "US$5.78bn, a record"
+      "label": "Crypto market, 7 days",
+      "value": "about -20%"
     },
     {
       "label": "Ethereum",
-      "value": "~US$1,634"
-    },
-    {
-      "label": "XRP",
-      "value": "~US$0.93"
+      "value": "~US$1,440"
     },
     {
       "label": "Solana",
-      "value": "~US$70.6"
+      "value": "~US$59"
+    },
+    {
+      "label": "XRP",
+      "value": "~US$0.74"
     }
   ]
 }

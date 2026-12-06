@@ -1,10 +1,10 @@
 {
   "slug": "formula-1",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "Formula 1",
   "category": "Sports",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "Twenty-two drivers, 11 teams, 24 races, and more politics than a royal court.",
   "why": "Formula 1 is the top level of single-seater motor racing: the fastest circuit cars on earth, racing on a calendar that spans five continents from March to December. Netflix's Drive to Survive (2019 onward) and the 2025 Brad Pitt film F1 turned it into a mainstream obsession. Fans love the driver rivalries, the engineering arms race and the team drama as much as the racing itself.",
   "essentials": [
@@ -229,28 +229,28 @@
   ],
   "now": [
     {
-      "headline": "Antonelli wins in Qatar",
-      "detail": "Champion Kimi Antonelli won the Qatar GP on 29 November, his 10th win of the season, 31 seconds ahead of Mercedes team-mate George Russell, with Oscar Piastri third."
+      "headline": "Verstappen steals the finale",
+      "detail": "Max Verstappen won the Abu Dhabi GP on 6 December from fourth with 10 laps left, passing Lando Norris and then Oscar Piastri at Turn 9 on the final lap. Piastri was second, 1.7s back, and champion Kimi Antonelli third."
     },
     {
-      "headline": "Russell's debris drama",
-      "detail": "Pole-sitter Russell picked up debris under his car on lap 2 after an incident involving Arvid Lindblad, and a 10-second pit stop as the crew tried to clear it cost him the lead. Toto Wolff then told the pair to stop racing."
+      "headline": "Hadjar's first pole",
+      "detail": "Isack Hadjar took his first F1 pole for Red Bull but led for only a few hundred metres, picked up early damage and finished eighth."
     },
     {
-      "headline": "Verstappen locks up second",
-      "detail": "Max Verstappen finished fourth, enough to confirm him as runner-up to Antonelli in the championship. Lando Norris was fifth."
+      "headline": "A penalty decides third",
+      "detail": "Norris got a five-second penalty three hours after the race for gaining an advantage while fighting George Russell, dropping him to fifth. That handed Red Bull third in the constructors' by one point, 485 to McLaren's 484."
     },
     {
-      "headline": "Ferrari settle for P2",
-      "detail": "Mercedes are teams' champions and Ferrari have secured second in the constructors'; McLaren and Red Bull are tied on points for third. Hamilton and Leclerc were told to hold sixth and seventh."
+      "headline": "Final table",
+      "detail": "Antonelli finished on 442 points with 10 wins from 23 races, 101 clear of runner-up Verstappen. Russell's third place, on the back of his Abu Dhabi fourth, is his best-ever championship finish."
     },
     {
-      "headline": "Antonelli is world champion",
-      "detail": "Mercedes' Kimi Antonelli clinched the 2026 title in Mexico City on 1 November at 20 years and 68 days, the youngest champion ever."
+      "headline": "Lambiase's farewell",
+      "detail": "It was Verstappen's last race with long-time race engineer Gianpiero Lambiase, who joins McLaren for 2027. Verstappen also revealed his uncle had died earlier in the week."
     },
     {
-      "headline": "One to go",
-      "detail": "The season ends at Abu Dhabi on 6 December, where the F2 title is also decided between Alexander Dunne and Nikola Tsolov."
+      "headline": "Antonelli the youngest champ",
+      "detail": "Mercedes' Antonelli clinched the title in Mexico City on 1 November at 20, the youngest champion ever, and Mercedes took the teams' title by almost 200 points from Ferrari."
     }
   ],
   "local": [
@@ -441,62 +441,62 @@
       "explain": "Macau's Guia circuit hosts F3, GT and motorbike races."
     },
     {
-      "q": "Who won the 2026 Qatar Grand Prix?",
+      "q": "Who won the 2026 season-ending Abu Dhabi Grand Prix?",
       "options": [
-        "George Russell",
-        "Max Verstappen",
+        "Kimi Antonelli",
         "Oscar Piastri",
-        "Kimi Antonelli"
+        "Max Verstappen",
+        "Isack Hadjar"
       ],
-      "answer": 3,
-      "explain": "Antonelli won from Russell and Piastri, his 10th win of 2026.",
+      "answer": 2,
+      "explain": "Verstappen came from fourth in the last 10 laps, passing Piastri on the final lap.",
       "current": true
     },
     {
-      "q": "What ruined pole-sitter George Russell's race in Qatar?",
+      "q": "Who started the 2026 Abu Dhabi GP from pole?",
       "options": [
-        "Debris stuck under his car",
-        "An engine failure",
-        "A collision with Antonelli",
-        "A drive-through penalty"
+        "Isack Hadjar",
+        "George Russell",
+        "Lando Norris",
+        "Charles Leclerc"
       ],
       "answer": 0,
-      "explain": "Debris from a lap-2 incident lodged under his Mercedes and made his second stop take about 10 seconds.",
+      "explain": "It was Hadjar's first F1 pole, but he dropped to eighth after early damage.",
       "current": true
     },
     {
-      "q": "Which team secured second in the 2026 constructors' championship in Qatar?",
+      "q": "Which team finished third in the 2026 constructors' championship after Norris's late penalty?",
       "options": [
         "McLaren",
         "Ferrari",
-        "Red Bull",
-        "Aston Martin"
+        "Racing Bulls",
+        "Red Bull"
       ],
-      "answer": 1,
-      "explain": "Ferrari locked up P2 behind Mercedes; McLaren and Red Bull are tied for third.",
+      "answer": 3,
+      "explain": "Norris's five-second penalty swung it: Red Bull 485, McLaren 484.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "Champion",
-      "value": "Kimi Antonelli (10 wins)"
+      "value": "Kimi Antonelli, 442 pts (10 wins)"
     },
     {
       "label": "Runner-up",
-      "value": "Max Verstappen"
+      "value": "Max Verstappen, 341"
     },
     {
-      "label": "Qatar podium",
-      "value": "Antonelli, Russell, Piastri"
+      "label": "Abu Dhabi podium",
+      "value": "Verstappen, Piastri, Antonelli"
     },
     {
       "label": "Teams' champions",
-      "value": "Mercedes"
+      "value": "Mercedes, 734"
     },
     {
-      "label": "Final race",
-      "value": "Abu Dhabi, 6 Dec"
+      "label": "3rd in teams'",
+      "value": "Red Bull 485, McLaren 484"
     }
   ],
   "deep": [

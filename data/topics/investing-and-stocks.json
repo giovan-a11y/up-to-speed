@@ -1,10 +1,10 @@
 {
   "slug": "investing-and-stocks",
   "refresh": "weekly",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topic": "Investing and stocks",
   "category": "Money",
-  "asOf": "30 Nov 2026",
+  "asOf": "7 Dec 2026",
   "tagline": "Indexes, AI stocks, interest rates, and the eternal question: what are you buying?",
   "why": "Everyone in Hong Kong has an opinion on the market, from the Hang Seng to US tech stocks. Investing talk is about what's going up, what the central banks will do, and whether something is a bubble. You don't need to give advice; you just need to understand the vocabulary, the big names and the main schools of thought so you can follow along and ask good questions.",
   "essentials": [
@@ -205,28 +205,28 @@
   ],
   "now": [
     {
-      "headline": "A sharp Thanksgiving rebound",
-      "detail": "After its worst week since 2020, the S&P 500 jumped about 5.6% to 7,297 in the holiday-shortened week to 27 November, its best week since April 2025. The Nasdaq rose about 6.7% to 24,129.50."
+      "headline": "Warren Buffett dies at 96",
+      "detail": "The Oracle of Omaha died peacefully on 1 December. He built Berkshire Hathaway from a struggling textile mill he took over in 1965; Greg Abel became CEO at the start of 2026 and his son Howard became chairman in September."
     },
     {
-      "headline": "Jensen Huang is back",
-      "detail": "Nvidia's board reinstated Jensen Huang as CEO on 23 November and the shares soared 31% that day. They closed the week at about US$150.49, up nearly 20%."
+      "headline": "Nvidia misses its filing deadline",
+      "detail": "Nvidia said on 4 December it couldn't file its quarterly report on time and flagged two 'material weaknesses' in internal controls, linked to an investigation into Jensen Huang's relationship with a former executive at another company. The shares fell 7.8% to US$138.81."
     },
     {
-      "headline": "Dow's best week since 2022",
-      "detail": "The Dow gained about 5.5% to 50,775, and all 11 S&P sectors finished the week higher, led by materials and tech."
+      "headline": "Huang grilled in Congress",
+      "detail": "Huang conceded Nvidia chips are probably being smuggled into China; Senator Pete Ricketts said he didn't believe 'a single word'. Nvidia has until 9 December to file."
     },
     {
-      "headline": "Anthropic dips below its IPO price, then recovers",
-      "detail": "Anthropic (ANT) fell to US$81.91 on Tuesday, its first close under the US$83 IPO price, then jumped about 11% on Friday to US$91.88."
+      "headline": "Tech slides, the market goes nowhere",
+      "detail": "A report that OpenAI's revenue growth has stalled hit AI stocks on Friday: the Nasdaq fell 2.4% and the S&P 500 1.5% to 7,297, flat for the week. Microsoft had its worst week since 2020 and AMD and Broadcom dropped about 8%."
     },
     {
-      "headline": "Fear fades",
-      "detail": "The VIX fear gauge fell from almost 36 to about 23.8 as buyers came back. The S&P is still about 7% below its 6 October record of 7,818.93."
+      "headline": "Jobs shrink, but a Fed hike is still coming",
+      "detail": "US payrolls fell by 6,000 in November, yet markets still price a quarter-point Fed hike on 9 December. The 10-year Treasury yield is around 5%."
     },
     {
-      "headline": "Hang Seng bounces too",
-      "detail": "Hong Kong's Hang Seng surged more than 2% on Friday to close around 22,690, recovering part of the previous week's 5% loss."
+      "headline": "Hang Seng's losing streak",
+      "detail": "Hong Kong's Hang Seng fell 1.2% on Friday to 22,272.52, a fourth straight loss, and about 2.75% for the week as optical and AI names sold off."
     }
   ],
   "local": [
@@ -412,66 +412,66 @@
       "explain": "The Hongkong and Shanghai Banking Corporation."
     },
     {
-      "q": "Who did Nvidia's board bring back as CEO on 23 November 2026?",
+      "q": "Which famous investor died on 1 December 2026, aged 96?",
       "options": [
-        "Colette Kress",
-        "Jensen Huang",
-        "Lisa Su",
-        "Pat Gelsinger"
+        "Charlie Munger",
+        "Warren Buffett",
+        "Carl Icahn",
+        "George Soros"
       ],
       "answer": 1,
-      "explain": "The board reinstated co-founder Jensen Huang, and Nvidia shares jumped about 31% that day.",
+      "explain": "Buffett ran Berkshire Hathaway for six decades; Greg Abel took over as CEO in 2026.",
       "current": true
     },
     {
-      "q": "Roughly how much did the S&P 500 gain in the week to 27 November 2026?",
+      "q": "Why did Nvidia shares drop about 8% on 4 December 2026?",
       "options": [
-        "1%",
-        "3%",
-        "5.6%",
-        "12%"
+        "A weak earnings forecast",
+        "Jensen Huang resigned",
+        "It said it would miss its quarterly filing deadline",
+        "A China export ban"
       ],
       "answer": 2,
-      "explain": "It rose about 5.6% to around 7,297, its best week since April 2025.",
+      "explain": "It flagged two material weaknesses in internal controls and has until 9 December to file.",
       "current": true
     },
     {
-      "q": "What was Anthropic's IPO price, which its shares briefly fell below?",
+      "q": "How did the S&P 500 finish the first week of December 2026?",
       "options": [
-        "US$83",
-        "US$65",
-        "US$100",
-        "US$120"
+        "Up 5%",
+        "Down 4%",
+        "Basically flat",
+        "Up 2%"
       ],
-      "answer": 0,
-      "explain": "ANT closed at US$81.91 on Tuesday, under the US$83 IPO price, before rallying to US$91.88 on Friday.",
+      "answer": 2,
+      "explain": "It closed at 7,297 after Friday's tech-led 1.5% drop wiped out the week's gains.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "S&P 500",
-      "value": "7,297 (+5.6% on the week)"
+      "value": "7,297 (flat on the week)"
     },
     {
       "label": "Nasdaq",
-      "value": "24,129.50 (+6.7%)"
+      "value": "24,186.78"
     },
     {
       "label": "Dow",
-      "value": "50,775 (+5.5%)"
+      "value": "50,760.79"
     },
     {
       "label": "Hang Seng",
-      "value": "~22,690 (27 Nov)"
+      "value": "22,272.52 (4 Dec)"
     },
     {
       "label": "Nvidia",
-      "value": "US$150.49 (+~20% on the week)"
+      "value": "US$138.81 (-7.8% Fri)"
     },
     {
       "label": "VIX",
-      "value": "23.81"
+      "value": "21.67"
     }
   ]
 }
