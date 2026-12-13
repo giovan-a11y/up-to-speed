@@ -1,10 +1,10 @@
 {
   "slug": "the-economy",
   "refresh": "weekly",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "topic": "The economy",
   "category": "Money",
-  "asOf": "7 Dec 2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Interest rates, tariffs, China's slowdown, and why your coffee costs more.",
   "why": "The economy is the backdrop to everyone's job, rent and investments, and in Hong Kong it's shaped by both the US (through the dollar peg) and mainland China. Economic small talk is about whether things are getting better or worse, interest rates, trade wars, and local issues like retail, tourism and people spending weekends in Shenzhen. You don't need to be an economist, just able to follow the main forces.",
   "essentials": [
@@ -181,28 +181,28 @@
   ],
   "now": [
     {
-      "headline": "US jobs go into reverse",
-      "detail": "US payrolls fell by 6,000 in November against forecasts of an 86,000 gain, and September and October were revised down by 78,000. Unemployment dipped to 4.0%, but only because people left the workforce."
+      "headline": "The Fed hikes",
+      "detail": "The Fed raised rates by a quarter point to 4.00-4.25% on 9 December and projects two more quarter-point rises in 2027."
     },
     {
-      "headline": "Pay lags prices",
-      "detail": "Average hourly earnings are up 3% on the year, below inflation, so real pay has fallen for eight straight months."
+      "headline": "Inflation still 3.7%",
+      "detail": "US November inflation was 3.7% on the year, even though prices dipped 0.1% in the month thanks to cheaper fuel. Core inflation was 2.9%."
     },
     {
-      "headline": "The Fed hikes anyway?",
-      "detail": "Futures still put the odds of a quarter-point hike at the 8-9 December meeting at about 95%, which would take rates to 4.00-4.25%. Nomura expects hikes in December, January and March."
+      "headline": "Oil slumps on peace hopes",
+      "detail": "Brent fell about 7.5% on the week to US$84.77 a barrel and WTI to US$77.20, the lowest since August, on hopes of Middle East de-escalation after a US House vote to limit military involvement in Iran and Gadi Eisenkot replacing Benjamin Netanyahu as Israel's prime minister."
     },
     {
-      "headline": "Inflation near 4%",
-      "detail": "October PCE inflation was 3.8% a year, core 3.3%, and October CPI rose 0.4% in a month, all above forecasts."
+      "headline": "Hong Kong rates go up",
+      "detail": "The HKMA raised its base rate by 0.25 points on 10 December, and HSBC lifted its prime rate by 0.125 points to 5.125% from 11 December, its first rise in more than three years. Bank of China and Standard Chartered follow on 14 December."
     },
     {
-      "headline": "Oil eases on job losses",
-      "detail": "Brent fell about 4% on the week to US$91.63 a barrel and WTI to US$83.15, on oversupply worries after the jobs report. The 10-year Treasury yield is around 5%."
+      "headline": "China's export boom",
+      "detail": "China's November exports jumped 30.2% on the year and imports 41.8%, putting its trade surplus on track for a record year. Consumer prices rose 0.6% and factory-gate prices 5.3%."
     },
     {
-      "headline": "Hong Kong grows 5.2%",
-      "detail": "HK's Q3 GDP grew 5.2% year on year, the fastest since 2023. November unemployment (last 3.8%) is due on 17 December and inflation (last 2.2%) on 21 December."
+      "headline": "Hong Kong data due",
+      "detail": "HK's Q3 GDP grew 5.2% on the year. November unemployment (last 3.8%) is due on 17 December and inflation (last 2.2%) on 21 December."
     }
   ],
   "local": [
@@ -387,62 +387,62 @@
       "explain": "Paul Chan."
     },
     {
-      "q": "How many jobs did the US economy add in November 2026?",
+      "q": "What was US consumer price inflation in November 2026?",
       "options": [
-        "165,000",
-        "86,000",
-        "It lost 6,000",
-        "It lost 120,000"
+        "2.1%",
+        "2.9%",
+        "3.7%",
+        "4.5%"
       ],
       "answer": 2,
-      "explain": "Economists expected about 86,000; earlier months were revised down by 78,000 too.",
+      "explain": "Headline CPI was 3.7% a year; core was 2.9%.",
       "current": true
     },
     {
-      "q": "What are markets expecting from the Fed on 9 December 2026?",
+      "q": "What is HSBC's Hong Kong prime rate after its December 2026 rise?",
       "options": [
-        "A half-point cut",
-        "No change",
-        "A quarter-point hike",
-        "A quarter-point cut"
-      ],
-      "answer": 2,
-      "explain": "With inflation near 4%, futures price a hike of about 95% despite weak hiring.",
-      "current": true
-    },
-    {
-      "q": "Why did US unemployment tick down to 4.0% despite job losses?",
-      "options": [
-        "The labour force shrank",
-        "Wages rose",
-        "Government hiring",
-        "A data error"
+        "5.125%",
+        "5.875%",
+        "4.5%",
+        "6.25%"
       ],
       "answer": 0,
-      "explain": "Fewer people looking for work pushed the rate down.",
+      "explain": "It went up by 0.125 points, the first increase in over three years.",
+      "current": true
+    },
+    {
+      "q": "Why did oil fall about 7% in the week to 11 December 2026?",
+      "options": [
+        "OPEC raised output",
+        "Hopes of Middle East de-escalation",
+        "A US recession was declared",
+        "A mild hurricane season"
+      ],
+      "answer": 1,
+      "explain": "A US House vote on Iran and a new Israeli PM raised peace hopes.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "Fed funds rate",
-      "value": "3.75-4.00%"
+      "value": "4.00-4.25%"
     },
     {
-      "label": "Dec 9 hike odds",
-      "value": "~95%"
-    },
-    {
-      "label": "US payrolls (Nov)",
-      "value": "-6,000"
-    },
-    {
-      "label": "US unemployment",
-      "value": "4.0%"
+      "label": "US CPI (Nov)",
+      "value": "3.7% y/y"
     },
     {
       "label": "Brent crude",
-      "value": "US$91.63"
+      "value": "US$84.77"
+    },
+    {
+      "label": "HSBC prime rate",
+      "value": "5.125%"
+    },
+    {
+      "label": "China exports (Nov)",
+      "value": "+30.2% y/y"
     },
     {
       "label": "HK Q3 GDP",

@@ -1,10 +1,10 @@
 {
   "slug": "wine",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Wine",
   "category": "Food & drink",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Grapes, places and vintages: how to order, taste and talk without sounding lost.",
   "why": "Wine is the default drink at business dinners, weddings and celebrations in Hong Kong, which became Asia's wine hub after scrapping wine duty in 2008. Wine talk can feel intimidating, but it rests on a few ideas: grape varieties, regions, vintages and how a wine tastes. Learn those and you can order confidently, compliment the host's bottle, and ask the questions that get wine lovers talking.",
   "essentials": [
@@ -193,16 +193,24 @@
   ],
   "now": [
     {
-      "headline": "Fine wine prices slumped",
-      "detail": "After a 2022 peak, prices for top Bordeaux and Burgundy fell, and many collectors are selling."
+      "headline": "A small Hospices de Beaune",
+      "detail": "Burgundy's famous charity auction on 15 November raised €14.4 million (US$15.8 million), about 27% less than 2025, after a heat-hit harvest left about 100 fewer barrels."
+    },
+    {
+      "headline": "The earliest harvest ever",
+      "detail": "Picking began on 15 August, the earliest in the Hospices' history, after France's hottest summer on record."
+    },
+    {
+      "headline": "A €770,000 barrel",
+      "detail": "The Presidents' Barrel, a Clos de Vougeot grand cru from Maison Faiveley, sold for €770,000 to a Brazilian buyer, and the Faiveley family topped it up to €1 million for charity."
+    },
+    {
+      "headline": "Prices per barrel up",
+      "detail": "Red barrels averaged €28,931, up 5%, and the top lot was a Mazis-Chambertin grand cru at €185,000."
     },
     {
       "headline": "Young people drink less",
       "detail": "Gen Z drinks less alcohol, and wine sales are falling in many markets."
-    },
-    {
-      "headline": "Climate change",
-      "detail": "Earlier harvests and heatwaves are changing classic regions; cooler places like England benefit."
     },
     {
       "headline": "Lighter styles",
@@ -386,6 +394,42 @@
       ],
       "answer": 1,
       "explain": "Italy's 'king of wines'."
+    },
+    {
+      "q": "How much did the 2026 Hospices de Beaune auction raise?",
+      "options": [
+        "€44 million",
+        "€4.4 million",
+        "€14.4 million",
+        "€100 million"
+      ],
+      "answer": 2,
+      "explain": "Down about 27% after a tiny harvest.",
+      "current": true
+    },
+    {
+      "q": "When did the 2026 Hospices de Beaune harvest begin?",
+      "options": [
+        "15 August",
+        "15 September",
+        "1 October",
+        "1 July"
+      ],
+      "answer": 0,
+      "explain": "The earliest in its history, after a record-hot summer.",
+      "current": true
+    },
+    {
+      "q": "Which wine was in the 2026 Presidents' Barrel?",
+      "options": [
+        "Corton",
+        "Clos de Vougeot",
+        "Montrachet",
+        "Romanée-Conti"
+      ],
+      "answer": 1,
+      "explain": "From Maison Faiveley, sold for €770,000.",
+      "current": true
     }
   ],
   "gallery": [
@@ -418,6 +462,20 @@
       "name": "Decanter",
       "what": "The glass vessel used to let wine breathe.",
       "wiki": "Decanter"
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Hospices de Beaune total",
+      "value": "€14.4m (-27%)"
+    },
+    {
+      "label": "Presidents' Barrel",
+      "value": "€770,000"
+    },
+    {
+      "label": "Average red barrel",
+      "value": "€28,931 (+5%)"
     }
   ]
 }

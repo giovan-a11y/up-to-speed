@@ -1,10 +1,10 @@
 {
   "slug": "tennis",
   "refresh": "weekly",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "topic": "Tennis",
   "category": "Sports",
-  "asOf": "7 Dec 2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Four Grand Slams, one long season, and a new rivalry after the golden era.",
   "why": "Tennis is a global individual sport with a year-round tour, and its biggest events (the four Grand Slams) are cultural moments. After two decades of Federer, Nadal and Djokovic, a new generation led by Jannik Sinner and Carlos Alcaraz has taken over. It's an easy sport to talk about because the storylines are personal: rivalries, comebacks, ageing champions and rising stars.",
   "essentials": [
@@ -197,24 +197,24 @@
   ],
   "now": [
     {
-      "headline": "Is Serena coming back?",
-      "detail": "Tennis Australia boss Andrew Abdo wouldn't rule out Serena Williams playing the 2027 Australian Open, after her name showed up in the anti-doping testing pool. Only five main-draw wildcards remain."
+      "headline": "Kyrgios is back",
+      "detail": "After a one-month ban for cocaine use, Nick Kyrgios returned at a low-key team event in Frankston on 12 December, beating Omar Jasika 6-3. He and Matt Ebden lost their doubles."
     },
     {
-      "headline": "Kyrgios eyes Melbourne too",
-      "detail": "Nick Kyrgios is reportedly interested in an Australian Open wildcard, though fans are split on whether he should get one."
+      "headline": "Wildcard decision looms",
+      "detail": "Kyrgios wants an Australian Open wildcard and hopes the comeback helps. Tennis Australia hasn't decided, and reports say a doubles wildcard is more likely."
+    },
+    {
+      "headline": "Is Serena coming back?",
+      "detail": "Serena Williams isn't on the Australian Open entry list, but Tennis Australia hasn't ruled out a wildcard after her name showed up in the anti-doping testing pool."
     },
     {
       "headline": "Italy win a fourth straight Davis Cup",
-      "detail": "Italy beat Spain 2-1 in Bologna on 29 November, with Lorenzo Musetti winning his singles and the deciding doubles with Andrea Vavassori. Alcaraz has since been accused of a 'short memory' over his comments about the format."
+      "detail": "Italy beat Spain 2-1 in Bologna on 29 November, with Lorenzo Musetti winning his singles and the deciding doubles with Andrea Vavassori."
     },
     {
       "headline": "Zverev ends the year No. 1",
-      "detail": "Alexander Zverev finishes 2026 as world No. 1 for the first time despite only two titles, Roland Garros and the US Open. Five players, including Alcaraz and Sinner, won more."
-    },
-    {
-      "headline": "Alcaraz wins the ATP Finals",
-      "detail": "Alcaraz beat Zverev 6-2, 7-6(7) in Turin on 22 November for his first ATP Finals title, something Nadal never won."
+      "detail": "Alexander Zverev finishes 2026 as world No. 1 for the first time, after winning Roland Garros and the US Open. Carlos Alcaraz won the ATP Finals in Turin."
     },
     {
       "headline": "Rybakina and Andreeva lead the women",
@@ -400,39 +400,39 @@
       "explain": "The only grass Slam."
     },
     {
-      "q": "Which two titles did Alexander Zverev win in 2026 on his way to year-end No. 1?",
+      "q": "Where did Nick Kyrgios make his comeback on 12 December 2026?",
       "options": [
-        "Australian Open and Wimbledon",
-        "Roland Garros and US Open",
-        "ATP Finals and Madrid",
-        "Wimbledon and US Open"
+        "Brisbane International",
+        "A team event in Frankston, Victoria",
+        "Kooyong Classic",
+        "United Cup in Sydney"
       ],
       "answer": 1,
-      "explain": "Five players, including Alcaraz and Sinner, won more titles than Zverev this year.",
+      "explain": "He beat Omar Jasika 6-3 at a low-key Tennis Victoria event in Frankston.",
       "current": true
     },
     {
-      "q": "Which retired star's name on the anti-doping testing list sparked talk of an Australian Open return?",
+      "q": "Who did Kyrgios beat in his comeback singles match?",
       "options": [
-        "Maria Sharapova",
+        "Omar Jasika",
+        "Alex de Minaur",
+        "Thanasi Kokkinakis",
+        "Jordan Thompson"
+      ],
+      "answer": 0,
+      "explain": "Fellow Australian Omar Jasika, ranked around 234.",
+      "current": true
+    },
+    {
+      "q": "Which star has Tennis Australia not ruled out of the 2027 Australian Open after she appeared in the testing pool?",
+      "options": [
         "Venus Williams",
-        "Serena Williams",
-        "Ash Barty"
+        "Ash Barty",
+        "Naomi Osaka",
+        "Serena Williams"
       ],
-      "answer": 2,
-      "explain": "Tennis Australia's CEO wouldn't rule her out for 2027.",
-      "current": true
-    },
-    {
-      "q": "Who won the decisive doubles in Italy's 2026 Davis Cup final win over Spain?",
-      "options": [
-        "Sinner and Berrettini",
-        "Musetti and Vavassori",
-        "Cobolli and Bolelli",
-        "Musetti and Sinner"
-      ],
-      "answer": 1,
-      "explain": "Musetti also won the opening singles in Bologna.",
+      "answer": 3,
+      "explain": "Serena isn't on the entry list, but a wildcard remains possible.",
       "current": true
     }
   ],
@@ -442,12 +442,12 @@
       "value": "Alexander Zverev"
     },
     {
-      "label": "Davis Cup",
-      "value": "Italy (4th in a row)"
-    },
-    {
       "label": "ATP Finals champion",
       "value": "Carlos Alcaraz"
+    },
+    {
+      "label": "Davis Cup",
+      "value": "Italy (4th in a row)"
     },
     {
       "label": "WTA No. 1",

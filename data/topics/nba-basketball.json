@@ -1,10 +1,10 @@
 {
   "slug": "nba-basketball",
   "refresh": "weekly",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "topic": "NBA basketball",
   "category": "Sports",
-  "asOf": "7 Dec 2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Thirty teams, 82 games, and the most talked-about athletes on social media.",
   "why": "The NBA is the world's top basketball league and probably the most global American sport, hugely popular across Asia. Its stars are celebrities on and off the court, and fans argue endlessly about who's the greatest, which trades make sense, and whether the league is better than it used to be. You can follow it casually through highlights, which come out during Hong Kong mornings.",
   "essentials": [
@@ -205,24 +205,24 @@
   ],
   "now": [
     {
-      "headline": "Wemby drops 40 in the Cup",
-      "detail": "Victor Wembanyama scored 40 as the Spurs beat Dallas 129-122 in the NBA Cup quarter-finals on 4 December. Dylan Harper added 31 and De'Aaron Fox had 13 assists; Cooper Flagg scored 38 for the Mavericks."
+      "headline": "Celtics win the NBA Cup",
+      "detail": "Boston beat San Antonio 94-84 in the final in Indianapolis on 11 December. Jayson Tatum was named MVP after 14 points, 18 rebounds and 7 assists, and Paul George led Boston with 22."
     },
     {
-      "headline": "Final four set",
-      "detail": "Atlanta beat Philadelphia 107-98 despite 28 from LeBron James, Boston beat short-handed Detroit 117-103, and Memphis beat Portland 102-88."
+      "headline": "Spurs lose another Cup final",
+      "detail": "San Antonio have now lost back-to-back Cup finals, after falling to the Knicks last year."
     },
     {
-      "headline": "Semi-finals on Tuesday",
-      "detail": "Boston visit Atlanta and the Spurs go to Memphis, with the final on Friday at Hinkle Fieldhouse in Indianapolis. San Antonio lost last year's Cup final to the Knicks."
+      "headline": "How they got there",
+      "detail": "In the semi-finals on 8 December, Boston beat Atlanta 111-97 behind 33 from Tatum, and the Spurs beat an injury-hit Memphis 109-91."
     },
     {
-      "headline": "Spurs top the league",
-      "detail": "San Antonio lead the West at 19-5, ahead of Houston and the Lakers at 17-5. Philadelphia lead the East at 18-6."
+      "headline": "Spurs still top the league",
+      "detail": "The Cup final doesn't count in the standings, and San Antonio lead the league at 20-5, ahead of Houston (19-5) and the Lakers (18-6)."
     },
     {
-      "headline": "LeBron finds his range",
-      "detail": "LeBron James hit all five of his threes in a season-high 28 points for the 76ers in their Cup loss to Atlanta."
+      "headline": "Sixers lead the East",
+      "detail": "Philadelphia are top of the East at 18-8, with Boston and Miami both 16-8."
     },
     {
       "headline": "Knicks are champs",
@@ -408,58 +408,62 @@
       "explain": "First to four wins."
     },
     {
-      "q": "How many points did Wembanyama score in the Spurs' NBA Cup quarter-final win over Dallas?",
+      "q": "Who won the 2026 NBA Cup?",
       "options": [
-        "31",
-        "40",
-        "50",
-        "38"
+        "San Antonio Spurs",
+        "Boston Celtics",
+        "Atlanta Hawks",
+        "Memphis Grizzlies"
       ],
       "answer": 1,
-      "explain": "He had 40; Dylan Harper added 31 and Cooper Flagg scored 38 for Dallas.",
+      "explain": "Boston beat the Spurs 94-84 in the final.",
       "current": true
     },
     {
-      "q": "Which team knocked LeBron James's 76ers out of the 2026 NBA Cup?",
+      "q": "Who was named MVP of the 2026 NBA Cup?",
       "options": [
-        "Boston Celtics",
-        "Detroit Pistons",
-        "Memphis Grizzlies",
-        "Atlanta Hawks"
+        "Victor Wembanyama",
+        "Paul George",
+        "Jayson Tatum",
+        "Jaylen Brown"
+      ],
+      "answer": 2,
+      "explain": "Tatum had 33 in the semi and 14 points, 18 rebounds and 7 assists in the final.",
+      "current": true
+    },
+    {
+      "q": "Where was the 2026 NBA Cup final played?",
+      "options": [
+        "T-Mobile Arena, Las Vegas",
+        "Madison Square Garden",
+        "Chase Center",
+        "Hinkle Fieldhouse, Indianapolis"
       ],
       "answer": 3,
-      "explain": "Atlanta won 107-98 and host Boston in the semi-finals.",
-      "current": true
-    },
-    {
-      "q": "Where is the 2026 NBA Cup final being played?",
-      "options": [
-        "Las Vegas",
-        "Indianapolis",
-        "San Antonio",
-        "New York"
-      ],
-      "answer": 1,
-      "explain": "The final is at Hinkle Fieldhouse in Indianapolis.",
+      "explain": "The final moved to Indiana's historic Hinkle Fieldhouse.",
       "current": true
     }
   ],
   "numbers": [
     {
+      "label": "NBA Cup champions",
+      "value": "Boston Celtics"
+    },
+    {
+      "label": "Cup MVP",
+      "value": "Jayson Tatum"
+    },
+    {
       "label": "Spurs",
-      "value": "19-5 (best record)"
+      "value": "20-5 (best record)"
+    },
+    {
+      "label": "Rockets",
+      "value": "19-5"
     },
     {
       "label": "76ers",
-      "value": "18-6 (top of East)"
-    },
-    {
-      "label": "Rockets & Lakers",
-      "value": "17-5"
-    },
-    {
-      "label": "Cup semis",
-      "value": "Celtics@Hawks, Spurs@Grizzlies"
+      "value": "18-8 (top of East)"
     },
     {
       "label": "Reigning champs",

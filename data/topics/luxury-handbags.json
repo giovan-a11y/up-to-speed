@@ -1,10 +1,10 @@
 {
   "slug": "luxury-handbags",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Luxury handbags",
   "category": "Luxury & style",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "The Birkin waitlist, the Chanel price hikes, and bags as a currency.",
   "why": "Luxury handbags are the core of the fashion business and, for some models, an asset class. A Hermès Birkin can cost more on the resale market than in the store, and Chanel's classic flap has risen in price many times over. In Hong Kong, bags are a highly visible status signal and a big resale industry, so bag talk is everywhere: at work, among friends and on social media.",
   "essentials": [
@@ -181,20 +181,24 @@
   ],
   "now": [
     {
-      "headline": "The Birkin lawsuit",
-      "detail": "A 2024 US lawsuit accused Hermès of tying Birkin sales to other purchases, putting 'the game' in the headlines."
+      "headline": "A Snow Birkin tops Hong Kong's sale",
+      "detail": "A white diamond-studded Hermès Snow Faubourg Birkin 20 sold for HK$4.224 million (about US$538,600) at Christie's Hong Kong on 23 November, in a sale that made HK$59.5 million. A Night Faubourg set a design record at US$342,750."
     },
     {
-      "headline": "Price fatigue",
-      "detail": "Some buyers balk at Chanel and LV prices, boosting interest in quieter brands and pre-owned bags."
+      "headline": "Hermès bags keep growing",
+      "detail": "Hermès' Q3 sales rose 4.3% at constant currency to €4.1 billion, but leather goods jumped 10.8%. Asia outside Japan was flat."
+    },
+    {
+      "headline": "LVMH's bags shrink",
+      "detail": "LVMH's fashion and leather goods sales fell 5% in Q3 as China weakened, while the group grew just 1%."
+    },
+    {
+      "headline": "A seized Birkin in Seoul",
+      "detail": "A Birkin 30 seized in a tax case sold at Seoul Auction for 28.7 million won (about US$19,600), 4.8 times its opening bid after 57 rounds of bidding."
     },
     {
       "headline": "Pre-owned boom",
       "detail": "Second-hand luxury keeps growing, and brands themselves are entering resale."
-    },
-    {
-      "headline": "Bag charms",
-      "detail": "Decorating bags with charms and plush toys, like Labubu, became a big trend in 2025."
     }
   ],
   "local": [
@@ -374,6 +378,42 @@
       ],
       "answer": 0,
       "explain": "The Neverfull."
+    },
+    {
+      "q": "What did a white Hermès Snow Faubourg Birkin 20 fetch at Christie's Hong Kong in November 2026?",
+      "options": [
+        "HK$4.2 million",
+        "HK$420,000",
+        "HK$1.2 million",
+        "HK$12 million"
+      ],
+      "answer": 0,
+      "explain": "About US$538,600 including fees.",
+      "current": true
+    },
+    {
+      "q": "How much did Hermès' leather goods sales grow in Q3 2026?",
+      "options": [
+        "-5%",
+        "+2%",
+        "+10.8%",
+        "+25%"
+      ],
+      "answer": 2,
+      "explain": "Bags drove growth while Asia ex-Japan was flat.",
+      "current": true
+    },
+    {
+      "q": "Which group's fashion and leather goods sales fell 5% in Q3 2026?",
+      "options": [
+        "Hermès",
+        "LVMH",
+        "Prada",
+        "Chanel"
+      ],
+      "answer": 1,
+      "explain": "Weak Chinese demand hit Louis Vuitton and Dior.",
+      "current": true
     }
   ],
   "deep": [
@@ -524,6 +564,24 @@
           ]
         }
       ]
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Snow Birkin (Christie's HK)",
+      "value": "HK$4.224m"
+    },
+    {
+      "label": "Christie's HK sale total",
+      "value": "HK$59.5m"
+    },
+    {
+      "label": "Hermès leather goods, Q3",
+      "value": "+10.8%"
+    },
+    {
+      "label": "LVMH fashion & leather, Q3",
+      "value": "-5%"
     }
   ]
 }

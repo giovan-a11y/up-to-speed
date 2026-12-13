@@ -1,10 +1,10 @@
 {
   "slug": "japanese-food",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Japanese food",
   "category": "Food & drink",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Omakase, ramen, izakayas and why Hong Kong can't stop flying to Japan to eat.",
   "why": "Japanese food is Hong Kong's favourite foreign cuisine, and Japan is the city's favourite holiday destination. People talk about omakase counters, ramen queues, the best wagyu, and where they ate on their last trip to Osaka or Hokkaido. Knowing the main styles, a little etiquette and some vocabulary lets you join these conversations and order with confidence.",
   "essentials": [
@@ -197,20 +197,28 @@
   ],
   "now": [
     {
+      "headline": "Fewer mainland tourists",
+      "detail": "Mainland Chinese visitors to Japan were down 55.5% in January-September amid a diplomatic row, and total visitors fell 2.9% to 30.7 million, so some hit restaurants are easier to book."
+    },
+    {
+      "headline": "Leaving Japan costs more",
+      "detail": "Japan's departure tax tripled from ¥1,000 to ¥3,000 on 1 July 2026."
+    },
+    {
+      "headline": "Tax-free shopping changed",
+      "detail": "Since 1 November, tourists pay full price and claim the tax back at the airport, which matters for food-souvenir hauls."
+    },
+    {
+      "headline": "Kyoto's hotel tax",
+      "detail": "Kyoto's lodging tax now reaches ¥10,000 a night for rooms costing ¥100,000 or more."
+    },
+    {
       "headline": "Omakase boom",
       "detail": "Omakase counters opened all over Hong Kong; some say the market is saturated."
     },
     {
-      "headline": "Weak yen",
-      "detail": "The cheap yen made Japan trips and food cheaper, fuelling eating holidays."
-    },
-    {
       "headline": "Seafood import ban",
-      "detail": "Hong Kong's ban on seafood from 10 prefectures continues to affect restaurants' sourcing."
-    },
-    {
-      "headline": "Overtourism",
-      "detail": "Popular spots in Kyoto and Tokyo face crowding; some restaurants charge tourist prices."
+      "detail": "Hong Kong's ban on seafood from 10 Japanese prefectures continues to affect restaurants' sourcing."
     }
   ],
   "local": [
@@ -390,6 +398,42 @@
       ],
       "answer": 1,
       "explain": "In 1958."
+    },
+    {
+      "q": "What is Japan's departure tax since July 2026?",
+      "options": [
+        "¥1,000",
+        "¥3,000",
+        "¥5,000",
+        "¥10,000"
+      ],
+      "answer": 1,
+      "explain": "It tripled from ¥1,000.",
+      "current": true
+    },
+    {
+      "q": "How did tax-free shopping in Japan change on 1 November 2026?",
+      "options": [
+        "It was abolished",
+        "Only online",
+        "You claim the refund at the airport",
+        "It was capped at 20%"
+      ],
+      "answer": 2,
+      "explain": "You pay full price in the shop and reclaim on departure.",
+      "current": true
+    },
+    {
+      "q": "How much did mainland Chinese visits to Japan fall in January-September 2026?",
+      "options": [
+        "About 55%",
+        "About 5%",
+        "About 20%",
+        "About 90%"
+      ],
+      "answer": 0,
+      "explain": "A diplomatic row hit travel.",
+      "current": true
     }
   ],
   "gallery": [
@@ -432,6 +476,20 @@
       "name": "Sake",
       "what": "Japanese rice wine; Dassai is the best-known premium brand.",
       "wiki": "Sake"
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Japan departure tax",
+      "value": "¥3,000 (from 1 Jul)"
+    },
+    {
+      "label": "Visitors to Japan, Jan-Sep",
+      "value": "30.7m (-2.9%)"
+    },
+    {
+      "label": "Mainland Chinese visitors",
+      "value": "-55.5%"
     }
   ]
 }

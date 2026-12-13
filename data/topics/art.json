@@ -1,10 +1,10 @@
 {
   "slug": "art",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Art",
   "category": "Culture",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Art Basel, M+, auction records and how to talk about art without bluffing.",
   "why": "Hong Kong is Asia's art market capital, home to Art Basel Hong Kong, the M+ museum and major auction houses. Art comes up at gallery openings, dinners and in news about record-breaking sales. You don't need an art history degree; knowing the major movements, famous names, local institutions and some useful vocabulary lets you enjoy and discuss art confidently.",
   "essentials": [
@@ -189,20 +189,28 @@
   ],
   "now": [
     {
-      "headline": "Market slowdown",
-      "detail": "Auction sales fell from their 2022 peak, though top works still sell."
+      "headline": "A US$190 million Van Gogh",
+      "detail": "Van Gogh's Châtaigniers en fleurs sold for US$190.4 million at Sotheby's New York on 18 November, smashing his auction record of US$117.2 million."
+    },
+    {
+      "headline": "A US$2.4 billion week",
+      "detail": "New York's November sales at Sotheby's, Christie's and Phillips totalled about US$2.44 billion, with evening sales up about 7% on last year."
+    },
+    {
+      "headline": "Sotheby's best night ever",
+      "detail": "Sotheby's made US$777.8 million on 18 November, its highest single-evening total."
+    },
+    {
+      "headline": "Cézanne and Kandinsky soar",
+      "detail": "Cézanne's Arlequin made US$111 million, and Kandinsky's Betonte Ecken fetched US$85.8 million at Christie's, nearly double his old record."
+    },
+    {
+      "headline": "Records for women artists",
+      "detail": "Hilma af Klint hit a new high of US$12.7 million, and Yayoi Kusama and Mary Cassatt set auction records too."
     },
     {
       "headline": "Hong Kong's art week",
       "detail": "March's Art Basel week, with Art Central and gallery openings, is the city's art highlight."
-    },
-    {
-      "headline": "Immersive art",
-      "detail": "Immersive exhibitions and digital art attract big crowds."
-    },
-    {
-      "headline": "Asian collectors",
-      "detail": "Younger Asian collectors drive demand for contemporary artists."
     }
   ],
   "local": [
@@ -381,6 +389,42 @@
       ],
       "answer": 0,
       "explain": "Abstract painter."
+    },
+    {
+      "q": "What did Van Gogh's Châtaigniers en fleurs sell for in November 2026?",
+      "options": [
+        "US$45 million",
+        "US$117 million",
+        "US$190.4 million",
+        "US$450 million"
+      ],
+      "answer": 2,
+      "explain": "A new auction record for Van Gogh.",
+      "current": true
+    },
+    {
+      "q": "Whose auction record nearly doubled with a US$85.8 million sale at Christie's?",
+      "options": [
+        "Wassily Kandinsky",
+        "Piet Mondrian",
+        "Gustav Klimt",
+        "Pablo Picasso"
+      ],
+      "answer": 0,
+      "explain": "Betonte Ecken beat his old high of US$44.8 million.",
+      "current": true
+    },
+    {
+      "q": "What was Sotheby's record single-evening total on 18 November 2026?",
+      "options": [
+        "US$277.8 million",
+        "US$777.8 million",
+        "US$1.2 billion",
+        "US$95 million"
+      ],
+      "answer": 1,
+      "explain": "Its highest-ever evening, led by the Van Gogh.",
+      "current": true
     }
   ],
   "gallery": [
@@ -418,6 +462,24 @@
       "name": "M+ building",
       "what": "The museum in West Kowloon with the LED facade.",
       "wiki": "M+"
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Van Gogh record",
+      "value": "US$190.4m"
+    },
+    {
+      "label": "NY November sales",
+      "value": "~US$2.44bn"
+    },
+    {
+      "label": "Sotheby's, 18 Nov",
+      "value": "US$777.8m"
+    },
+    {
+      "label": "Cézanne's Arlequin",
+      "value": "US$111m"
     }
   ]
 }

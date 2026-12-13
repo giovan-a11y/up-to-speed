@@ -1,10 +1,10 @@
 {
   "slug": "smartphones-and-gadgets",
   "refresh": "weekly",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "topic": "Smartphones and gadgets",
   "category": "Tech",
-  "asOf": "7 Dec 2026",
+  "asOf": "14 Dec 2026",
   "tagline": "iPhone vs Android, folding phones, and the gadgets everyone's carrying.",
   "why": "Your phone is the device you use most, so phones and gadgets are an easy topic with almost anyone. People compare iPhones and Androids, cameras and batteries, and talk about new launches like foldables and AI features. In Hong Kong you'll see the latest iPhones alongside Chinese brands like Huawei and Xiaomi, so knowing the landscape helps.",
   "essentials": [
@@ -185,24 +185,24 @@
   ],
   "now": [
     {
-      "headline": "iQOO 16 goes global",
-      "detail": "The iQOO 16 launches in Malaysia on 8 December, its first launch outside China, with a Snapdragon 8 Elite Extreme Gen 6, a 6.85-inch 165Hz screen and an 8,400 mAh battery. It cost 5,999 yuan in China; India gets it mid-December."
+      "headline": "OnePlus 16 heads to India",
+      "detail": "The OnePlus 16, with a 9,000 mAh battery, a 200MP main camera and Snapdragon 8 Elite Extreme Gen 6, costs 5,999 yuan in China and is expected in India late this month or early next year."
     },
     {
-      "headline": "Motorola Signature 27 in India",
-      "detail": "Motorola's US$1,599.99 flagship, with a 200MP periscope and seven years of updates, launches in India on 9 December, probably above ₹95,000."
+      "headline": "Oppo Reno 17 goes global",
+      "detail": "Oppo's Reno 17 is expected globally on 23 December, with an 8,000 mAh battery and triple 50MP cameras; it costs 3,599 yuan in China."
     },
     {
-      "headline": "Gemini glasses arrive",
-      "detail": "Google's display-free camera glasses go on sale in the US and Korea on 10 December from US$395."
+      "headline": "Motorola's bright flagship",
+      "detail": "The Motorola Signature 27 launched in India on 9 December with a 12,000-nit screen, a 200MP periscope and a 7,000 mAh battery; it's tipped at ₹120,000-130,000."
     },
     {
-      "headline": "Claude on the Apple Watch",
-      "detail": "Anthropic launched a voice-first Claude app for Apple Watch, needing watchOS 26 and a paired iPhone."
+      "headline": "iQOO 16 rolls out",
+      "detail": "After its Malaysian launch on 8 December, the iQOO 16, with an 8,400 mAh battery and a 165Hz screen, is due in India mid-December."
     },
     {
-      "headline": "Big batteries are the trend",
-      "detail": "Vivo's X500 Pro Max (8,000 mAh) went on sale in India on 3 December, and the Vivo S70 series lands in China on 14 December."
+      "headline": "Samsung's big buy",
+      "detail": "Samsung agreed to buy Modexus for US$14.5 billion."
     },
     {
       "headline": "iPhone Duo folds in",
@@ -387,62 +387,62 @@
       "explain": "Based in Shenzhen."
     },
     {
-      "q": "Where does the iQOO 16 make its first launch outside China?",
-      "options": [
-        "India",
-        "Malaysia",
-        "Indonesia",
-        "Thailand"
-      ],
-      "answer": 1,
-      "explain": "It launches in Malaysia on 8 December, with India to follow.",
-      "current": true
-    },
-    {
-      "q": "When do Google's Gemini camera glasses go on sale in the US?",
-      "options": [
-        "10 December",
-        "1 January",
-        "25 December",
-        "They're delayed to 2027"
-      ],
-      "answer": 0,
-      "explain": "They start at US$395 in the US and Korea.",
-      "current": true
-    },
-    {
-      "q": "How big is the iQOO 16's battery?",
+      "q": "How big is the OnePlus 16's battery?",
       "options": [
         "5,000 mAh",
-        "6,500 mAh",
-        "8,400 mAh",
-        "10,000 mAh"
+        "7,000 mAh",
+        "9,000 mAh",
+        "12,000 mAh"
       ],
       "answer": 2,
-      "explain": "Huge silicon-carbon batteries are this year's big phone trend.",
+      "explain": "Huge silicon-carbon batteries are the big trend in Chinese flagships.",
+      "current": true
+    },
+    {
+      "q": "When is the Oppo Reno 17 expected to launch globally?",
+      "options": [
+        "8 December",
+        "23 December",
+        "Late January",
+        "March"
+      ],
+      "answer": 1,
+      "explain": "It's already on sale in China at 3,599 yuan.",
+      "current": true
+    },
+    {
+      "q": "Which company did Samsung agree to buy for US$14.5 billion in December 2026?",
+      "options": [
+        "Modexus",
+        "Harman",
+        "Nothing",
+        "Arm"
+      ],
+      "answer": 0,
+      "explain": "One of the biggest tech deals of the month.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "iQOO 16 (China)",
+      "label": "OnePlus 16 (China)",
       "value": "5,999 yuan"
     },
     {
-      "label": "Motorola Signature 27",
-      "value": "US$1,599.99"
+      "label": "OnePlus 16 battery",
+      "value": "9,000 mAh"
     },
     {
-      "label": "Gemini glasses",
-      "value": "from US$395, 10 Dec"
+      "label": "Oppo Reno 17 global",
+      "value": "expected 23 Dec"
+    },
+    {
+      "label": "Motorola Signature 27",
+      "value": "7,000 mAh, 12,000 nits"
     },
     {
       "label": "iPhone Duo",
       "value": "US$1,999"
-    },
-    {
-      "label": "iQOO 16 battery",
-      "value": "8,400 mAh"
     }
   ]
 }

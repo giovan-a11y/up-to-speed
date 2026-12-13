@@ -1,10 +1,10 @@
 {
   "slug": "fitness-and-running",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Fitness and running",
   "category": "Lifestyle",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Marathons, Hyrox, zone 2 and the endless search for the perfect routine.",
   "why": "Fitness is one of the most common things people talk about: their runs, gym routines, races and gadgets. Hong Kong has a big running and gym culture, from the Standard Chartered Marathon to Hyrox races and trail ultras. Knowing the training vocabulary, the big events and current trends lets you swap tips and encouragement with anyone.",
   "essentials": [
@@ -181,20 +181,24 @@
   ],
   "now": [
     {
-      "headline": "Run clubs are the new bars",
-      "detail": "Social run clubs became a popular way to meet people."
+      "headline": "A record Hong Kong Marathon",
+      "detail": "The Standard Chartered Hong Kong Marathon on 17 January 2027 expects a record 78,000 runners in the main races; the half-marathon quota rose by 4,000 to 29,000."
     },
     {
-      "headline": "Hyrox boom",
-      "detail": "Hyrox races sell out worldwide, including in Hong Kong."
+      "headline": "New 5km at Kai Tak",
+      "detail": "A new 5km Harbourfront Run from Kai Tak Sports Park debuts on 16 January with 3,000 places, and the Marathon Expo runs at Kai Tak Arena on 14-17 January."
+    },
+    {
+      "headline": "HK100 in January",
+      "detail": "The HK100 ultra series runs on 21-23 January 2027 with 34km, 53km and 100km races from Sai Kung; entries are closed."
+    },
+    {
+      "headline": "Hyrox goes mainstream",
+      "detail": "Watsons became HYROX's first health and beauty retail partner in Asia, across seven markets, as the fitness race keeps selling out."
     },
     {
       "headline": "Strength for longevity",
       "detail": "Lifting weights for health, especially as you age, is a big trend."
-    },
-    {
-      "headline": "Wearables everywhere",
-      "detail": "Garmin, Apple Watch, Whoop and Oura track everything."
     },
     {
       "headline": "GLP-1 drugs",
@@ -378,6 +382,60 @@
       ],
       "answer": 1,
       "explain": "The ache after workouts."
+    },
+    {
+      "q": "When is the 2027 Standard Chartered Hong Kong Marathon?",
+      "options": [
+        "17 January",
+        "10 January",
+        "7 February",
+        "21 February"
+      ],
+      "answer": 0,
+      "explain": "A record 78,000 are expected in the main races.",
+      "current": true
+    },
+    {
+      "q": "What new race debuts the day before the 2027 Hong Kong Marathon?",
+      "options": [
+        "A night 10K",
+        "A stair race",
+        "A 5km Harbourfront Run",
+        "A mile race"
+      ],
+      "answer": 2,
+      "explain": "It starts at Kai Tak Sports Park, with 3,000 places.",
+      "current": true
+    },
+    {
+      "q": "How many half-marathon places are there for 2027?",
+      "options": [
+        "18,000",
+        "29,000",
+        "31,000",
+        "50,000"
+      ],
+      "answer": 1,
+      "explain": "Up 4,000 on last year.",
+      "current": true
+    }
+  ],
+  "numbers": [
+    {
+      "label": "HK Marathon",
+      "value": "17 Jan 2027"
+    },
+    {
+      "label": "Main-race runners",
+      "value": "78,000 (record)"
+    },
+    {
+      "label": "Half-marathon places",
+      "value": "29,000"
+    },
+    {
+      "label": "HK100",
+      "value": "21-23 Jan 2027"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "slug": "formula-1",
   "refresh": "weekly",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "topic": "Formula 1",
   "category": "Sports",
-  "asOf": "7 Dec 2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Twenty-two drivers, 11 teams, 24 races, and more politics than a royal court.",
   "why": "Formula 1 is the top level of single-seater motor racing: the fastest circuit cars on earth, racing on a calendar that spans five continents from March to December. Netflix's Drive to Survive (2019 onward) and the 2025 Brad Pitt film F1 turned it into a mainstream obsession. Fans love the driver rivalries, the engineering arms race and the team drama as much as the racing itself.",
   "essentials": [
@@ -229,28 +229,28 @@
   ],
   "now": [
     {
-      "headline": "Verstappen steals the finale",
-      "detail": "Max Verstappen won the Abu Dhabi GP on 6 December from fourth with 10 laps left, passing Lando Norris and then Oscar Piastri at Turn 9 on the final lap. Piastri was second, 1.7s back, and champion Kimi Antonelli third."
+      "headline": "Hadjar tops the last test",
+      "detail": "At the Abu Dhabi post-season test on 8 December, Isack Hadjar drove all day for Red Bull and set the fastest time, 1:24.870 over 113 laps. Lando Norris was second and Mercedes junior Frederik Vesti third; Max Verstappen skipped it."
     },
     {
-      "headline": "Hadjar's first pole",
-      "detail": "Isack Hadjar took his first F1 pole for Red Bull but led for only a few hundred metres, picked up early damage and finished eighth."
+      "headline": "Ferrari's engine headaches",
+      "detail": "Charles Leclerc and Lewis Hamilton both lost hours to power-unit problems, and Hamilton was slowest of the 27 drivers after just 20 laps. Teams were trying Pirelli's softer 2027 tyres, so the times don't mean much."
     },
     {
-      "headline": "A penalty decides third",
-      "detail": "Norris got a five-second penalty three hours after the race for gaining an advantage while fighting George Russell, dropping him to fifth. That handed Red Bull third in the constructors' by one point, 485 to McLaren's 484."
+      "headline": "The 2027 grid barely changes",
+      "detail": "Haas is the only team with a new line-up: F2 driver Rafael Camara replaces Esteban Ocon alongside Ollie Bearman. Everyone else keeps their 2026 pairing, and Fernando Alonso stays at Aston Martin for another year."
     },
     {
-      "headline": "Final table",
-      "detail": "Antonelli finished on 442 points with 10 wins from 23 races, 101 clear of runner-up Verstappen. Russell's third place, on the back of his Abu Dhabi fourth, is his best-ever championship finish."
+      "headline": "New F2 champ eyes Alpine",
+      "detail": "Irishman Alex Dunne, the 2026 F2 champion, is reportedly in talks to be Alpine's 2027 reserve driver. Pierre Gasly and Franco Colapinto keep the race seats."
     },
     {
-      "headline": "Lambiase's farewell",
-      "detail": "It was Verstappen's last race with long-time race engineer Gianpiero Lambiase, who joins McLaren for 2027. Verstappen also revealed his uncle had died earlier in the week."
+      "headline": "Verstappen's finale win",
+      "detail": "Max Verstappen won the Abu Dhabi GP on 6 December with a last-lap pass on Oscar Piastri, and Norris's post-race penalty handed Red Bull third in the teams' table by one point, 485 to 484."
     },
     {
       "headline": "Antonelli the youngest champ",
-      "detail": "Mercedes' Antonelli clinched the title in Mexico City on 1 November at 20, the youngest champion ever, and Mercedes took the teams' title by almost 200 points from Ferrari."
+      "detail": "Mercedes' Kimi Antonelli won the 2026 title at 20, the youngest champion ever, with 442 points and 10 wins, 101 clear of Verstappen."
     }
   ],
   "local": [
@@ -441,62 +441,62 @@
       "explain": "Macau's Guia circuit hosts F3, GT and motorbike races."
     },
     {
-      "q": "Who won the 2026 season-ending Abu Dhabi Grand Prix?",
+      "q": "Who set the fastest time at the Abu Dhabi post-season test on 8 December 2026?",
       "options": [
-        "Kimi Antonelli",
-        "Oscar Piastri",
-        "Max Verstappen",
-        "Isack Hadjar"
-      ],
-      "answer": 2,
-      "explain": "Verstappen came from fourth in the last 10 laps, passing Piastri on the final lap.",
-      "current": true
-    },
-    {
-      "q": "Who started the 2026 Abu Dhabi GP from pole?",
-      "options": [
-        "Isack Hadjar",
-        "George Russell",
         "Lando Norris",
+        "Isack Hadjar",
+        "Kimi Antonelli",
         "Charles Leclerc"
       ],
-      "answer": 0,
-      "explain": "It was Hadjar's first F1 pole, but he dropped to eighth after early damage.",
+      "answer": 1,
+      "explain": "Hadjar did 113 laps for Red Bull and topped the day with a 1:24.870.",
       "current": true
     },
     {
-      "q": "Which team finished third in the 2026 constructors' championship after Norris's late penalty?",
+      "q": "Which team is the only one changing its driver line-up for 2027?",
       "options": [
-        "McLaren",
+        "Haas",
         "Ferrari",
-        "Racing Bulls",
-        "Red Bull"
+        "McLaren",
+        "Alpine"
+      ],
+      "answer": 0,
+      "explain": "Rafael Camara replaces Esteban Ocon at Haas; every other team keeps its 2026 pair.",
+      "current": true
+    },
+    {
+      "q": "Who won the 2026 Formula 2 title?",
+      "options": [
+        "Gabriele Mini",
+        "Kush Maini",
+        "Rafael Camara",
+        "Alex Dunne"
       ],
       "answer": 3,
-      "explain": "Norris's five-second penalty swung it: Red Bull 485, McLaren 484.",
+      "explain": "Irishman Alex Dunne won it in Abu Dhabi and is reportedly talking to Alpine about a reserve role.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "Champion",
-      "value": "Kimi Antonelli, 442 pts (10 wins)"
+      "value": "Kimi Antonelli, 442 pts"
     },
     {
       "label": "Runner-up",
       "value": "Max Verstappen, 341"
     },
     {
-      "label": "Abu Dhabi podium",
-      "value": "Verstappen, Piastri, Antonelli"
-    },
-    {
       "label": "Teams' champions",
       "value": "Mercedes, 734"
     },
     {
-      "label": "3rd in teams'",
-      "value": "Red Bull 485, McLaren 484"
+      "label": "Abu Dhabi test, fastest",
+      "value": "Isack Hadjar, 1:24.870"
+    },
+    {
+      "label": "Only 2027 rookie",
+      "value": "Rafael Camara (Haas)"
     }
   ],
   "deep": [

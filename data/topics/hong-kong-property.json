@@ -1,10 +1,10 @@
 {
   "slug": "hong-kong-property",
   "refresh": "weekly",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "topic": "Hong Kong property",
   "category": "Money",
-  "asOf": "7 Dec 2026",
+  "asOf": "14 Dec 2026",
   "tagline": "The world's most expensive homes, nano flats, and everyone's favourite topic.",
   "why": "Property is Hong Kong's national obsession. Homes are among the most expensive on earth relative to income, so buying, renting, mortgages and prices come up at every family dinner. After years of falling prices since 2021, the market has been trying to find a bottom. Knowing the vocabulary, the big developers and the policy changes makes you fluent in the city's favourite small talk.",
   "essentials": [
@@ -185,28 +185,28 @@
   ],
   "now": [
     {
-      "headline": "Morgan Stanley cuts its forecast",
-      "detail": "Morgan Stanley trimmed its 2026 Hong Kong home price growth forecast to 9% from 12% on 4 December and expects a cautious market at least through the first half of 2027. Prices are up 9.2% so far this year."
+      "headline": "First prime rate rise in three years",
+      "detail": "HSBC raised its prime rate by 0.125 points to 5.125% on 11 December after the HKMA followed the Fed with a 0.25-point base rate rise. Bank of China and Standard Chartered follow on 14 December."
     },
     {
-      "headline": "Mainland buyers hesitate",
-      "detail": "The bank blames new mainland outbound investment rules (NDRC Order No. 49) that took effect on 1 December, a rising one-month HIBOR and developers slowing launches. Goldman Sachs has cut its 2026 call to 10% from 15%."
+      "headline": "Buyers freeze",
+      "detail": "The ten big blue-chip estates managed just 3 second-hand deals on 12-13 December, down about 70% and the fewest in 12 weeks; seven estates had none. A Caribbean Coast flat in Tung Chung sold for HK$6.1 million, 15.6% below its 2017 price."
     },
     {
-      "headline": "A slow November",
-      "detail": "About 4,700 homes changed hands in November, down 16% on the year and the fifth month in a row below 5,500; total deal value fell 25% to HK$38.6 billion."
+      "headline": "Prices keep sliding",
+      "detail": "Centaline's CCL index fell 0.59% in the week to 156.93, a near seven-month low."
     },
     {
-      "headline": "Seven weeks of falls",
-      "detail": "Centaline's CCL fell for a seventh straight week to 157.32, a near seven-month low, and Centaline expects it to slip to about 155 by year-end. Only four second-hand deals were done at the ten blue-chip estates one weekend."
+      "headline": "Forecasts trimmed",
+      "detail": "Morgan Stanley cut its 2026 home price growth forecast to 9% from 12% and expects a cautious market at least through the first half of 2027."
+    },
+    {
+      "headline": "Vanke wins time",
+      "detail": "Mainland developer China Vanke's bondholders rejected a three-year extension on an onshore bond due 15 December but approved a 30-working-day grace period, so a default is avoided for now."
     },
     {
       "headline": "Rents keep hitting records",
       "detail": "Rents are up about 6.3% in the first ten months of 2026 and keep setting records, led by Ho Man Tin and Tseung Kwan O."
-    },
-    {
-      "headline": "Vanke vote this week",
-      "detail": "Mainland developer China Vanke's bondholders vote on 8-10 December on a plan to take just 5% upfront and push the rest of a bond to 2029. A likely Fed hike on 9 December adds to the pressure."
     }
   ],
   "local": [
@@ -387,58 +387,58 @@
       "explain": "Or the prime rate."
     },
     {
-      "q": "What did Morgan Stanley cut its 2026 Hong Kong home price growth forecast to in December 2026?",
+      "q": "By how much did HSBC raise its Hong Kong prime rate in December 2026?",
       "options": [
-        "5%",
-        "9%",
-        "12%",
-        "15%"
+        "0.25 points",
+        "0.5 points",
+        "0.125 points",
+        "1 point"
       ],
-      "answer": 1,
-      "explain": "It was 12%; the bank expects a cautious market into mid-2027.",
+      "answer": 2,
+      "explain": "It went to 5.125%, the first rise in more than three years.",
       "current": true
     },
     {
-      "q": "Roughly how many Hong Kong homes changed hands in November 2026?",
+      "q": "How many second-hand deals did the ten blue-chip estates record on 12-13 December?",
       "options": [
-        "2,000",
-        "4,700",
-        "8,500",
-        "12,000"
+        "3",
+        "15",
+        "30",
+        "50"
       ],
-      "answer": 1,
-      "explain": "About 4,700, down 16% on the year.",
+      "answer": 0,
+      "explain": "Down about 70% from the week before, the lowest in 12 weeks.",
       "current": true
     },
     {
-      "q": "Which mainland rule that took effect on 1 December is weighing on buyers?",
+      "q": "What did China Vanke's bondholders approve in December 2026?",
       "options": [
-        "A new stamp duty",
-        "NDRC Order No. 49 on outbound investment",
-        "A ban on mortgages",
-        "A capital gains tax"
+        "A three-year extension",
+        "A 30-working-day grace period",
+        "Full repayment",
+        "A debt-for-shares swap"
       ],
       "answer": 1,
-      "explain": "Analysts say some mainland buyers may wait for clarity.",
+      "explain": "They rejected the extension but gave a grace period, averting default for now.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "Morgan Stanley 2026 call",
-      "value": "+9% (was 12%)"
-    },
-    {
-      "label": "Prices year to date",
-      "value": "+9.2%"
-    },
-    {
-      "label": "Nov transactions",
-      "value": "~4,700 (-16% y/y)"
+      "label": "HSBC prime rate",
+      "value": "5.125% (+0.125)"
     },
     {
       "label": "CCL",
-      "value": "157.32 (7th weekly fall)"
+      "value": "156.93 (near 7-month low)"
+    },
+    {
+      "label": "Blue-chip weekend deals",
+      "value": "3 (-70%)"
+    },
+    {
+      "label": "Morgan Stanley 2026 call",
+      "value": "+9%"
     },
     {
       "label": "Rents (Jan-Oct)",

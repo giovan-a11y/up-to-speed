@@ -1,10 +1,10 @@
 {
   "slug": "cycling",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Cycling",
   "category": "Lifestyle",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "The Tour de France, carbon bikes and the long cycle tracks of the New Territories.",
   "why": "Cycling is both a huge pro sport, with the Tour de France as one of the world's biggest events, and a popular hobby for fitness, social rides and weekend adventures. In Hong Kong, people ride the long cycle tracks of the New Territories, tackle hill climbs, or go mountain biking. Knowing the pro stars, a bit of gear talk and local routes makes cycling chat easy.",
   "essentials": [
@@ -173,20 +173,24 @@
   ],
   "now": [
     {
-      "headline": "Pogačar era",
-      "detail": "His dominance prompts comparisons to Merckx."
+      "headline": "Pogačar's 2026",
+      "detail": "Tadej Pogačar won his fifth Tour de France, ahead of Remco Evenepoel and Isaac del Toro, plus Milan-San Remo and the Tour of Flanders, before crashing out of the Vuelta."
     },
     {
-      "headline": "Safety debates",
-      "detail": "Crashes and speeds raise concerns in the pro peloton."
+      "headline": "Going for a record sixth",
+      "detail": "Pogačar says it's 'time to get serious': his 2027 targets are the Tour, the Vuelta and the Worlds, with his full plan due at UAE Team Emirates' December camp in Spain. He's expected back at the UAE Tour in February."
+    },
+    {
+      "headline": "The 2027 Tour starts in Scotland",
+      "detail": "The Grand Départ is in Edinburgh on Friday 2 July 2027, with stages to Carlisle, Liverpool and Cardiff and 71km of time trials."
+    },
+    {
+      "headline": "Van Aert's Roubaix",
+      "detail": "Wout van Aert won Paris-Roubaix in 2026, and rival Jonas Vingegaard says he's fully recovered for 2027."
     },
     {
       "headline": "Gravel boom",
       "detail": "Gravel bikes and events are hugely popular."
-    },
-    {
-      "headline": "E-bikes",
-      "detail": "E-bikes are booming for commuting and recreation."
     }
   ],
   "local": [
@@ -361,6 +365,56 @@
       ],
       "answer": 1,
       "explain": "Hitting the wall."
+    },
+    {
+      "q": "Where does the 2027 Tour de France start?",
+      "options": [
+        "Barcelona",
+        "Edinburgh",
+        "Copenhagen",
+        "Florence"
+      ],
+      "answer": 1,
+      "explain": "The Grand Départ is on Friday 2 July 2027.",
+      "current": true
+    },
+    {
+      "q": "How many Tours de France has Tadej Pogačar won?",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "answer": 2,
+      "explain": "A sixth in 2027 would be a record.",
+      "current": true
+    },
+    {
+      "q": "Who won Paris-Roubaix in 2026?",
+      "options": [
+        "Wout van Aert",
+        "Mathieu van der Poel",
+        "Tadej Pogačar",
+        "Mads Pedersen"
+      ],
+      "answer": 0,
+      "explain": "Even Jonas Vingegaard said he cried watching it.",
+      "current": true
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Pogačar's Tour wins",
+      "value": "5"
+    },
+    {
+      "label": "2027 Tour start",
+      "value": "Edinburgh, 2 Jul"
+    },
+    {
+      "label": "2027 Tour time trials",
+      "value": "71km"
     }
   ]
 }

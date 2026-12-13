@@ -1,10 +1,10 @@
 {
   "slug": "fashion-brands",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Fashion brands",
   "category": "Luxury & style",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Who owns whom, who's designing where, and why 'quiet luxury' took over.",
   "why": "Luxury fashion is a giant business run by a few conglomerates, and its gossip is about creative directors swapping houses, prices rising, and what's 'in'. In Hong Kong luxury shopping is part of the city's identity, from Central's flagships to Harbour City. Knowing the big houses, their designers and the current trends makes it easy to talk style without being a fashionista.",
   "essentials": [
@@ -197,20 +197,24 @@
   ],
   "now": [
     {
-      "headline": "New designers everywhere",
-      "detail": "Most big houses showed their first collections under new creative directors in 2025-26. Everyone has opinions on who got it right."
+      "headline": "McQueen's new designer",
+      "detail": "Kering named Virginia Burlina, from Maison Margiela, creative director of Alexander McQueen, less than two months after Seán McGirr left in October."
     },
     {
-      "headline": "Luxury slowdown",
-      "detail": "After years of price hikes, sales slowed, especially in China, and brands are under pressure to justify prices."
+      "headline": "Blazy is Designer of the Year",
+      "detail": "Chanel's Matthieu Blazy won Designer of the Year at the 2026 Fashion Awards at London's Royal Albert Hall."
     },
     {
-      "headline": "Miu Miu's moment",
-      "detail": "Prada's younger sister brand has been one of the strongest performers."
+      "headline": "Prada becomes 1913 Group",
+      "detail": "Prada's parent company renamed itself 1913 Group, after the year the first Prada shop opened in Milan."
     },
     {
-      "headline": "Dupes",
-      "detail": "Cheap 'dupes' of luxury items are celebrated on TikTok, which annoys brands."
+      "headline": "Levi's x Saint Laurent",
+      "detail": "Levi's confirmed a Saint Laurent 501 collaboration that reworks a 1970 archival pair, sold in about 50 Saint Laurent boutiques."
+    },
+    {
+      "headline": "Luxury still sluggish",
+      "detail": "LVMH's fashion and leather goods sales fell 5% in Q3 and Hermès' growth slowed to 4.3%, with China the weak spot."
     },
     {
       "headline": "K-pop ambassadors",
@@ -393,6 +397,42 @@
       ],
       "answer": 1,
       "explain": "Along with Saint Laurent and Bottega Veneta."
+    },
+    {
+      "q": "Who is Alexander McQueen's new creative director?",
+      "options": [
+        "Seán McGirr",
+        "Haider Ackermann",
+        "Virginia Burlina",
+        "Sarah Burton"
+      ],
+      "answer": 2,
+      "explain": "She joins from Maison Margiela.",
+      "current": true
+    },
+    {
+      "q": "Who won Designer of the Year at the 2026 Fashion Awards?",
+      "options": [
+        "Matthieu Blazy",
+        "Jonathan Anderson",
+        "Demna",
+        "Alessandro Michele"
+      ],
+      "answer": 0,
+      "explain": "Blazy designs for Chanel.",
+      "current": true
+    },
+    {
+      "q": "What is Prada Group's new name?",
+      "options": [
+        "Miu Group",
+        "1913 Group",
+        "Milano Group",
+        "PR Holdings"
+      ],
+      "answer": 1,
+      "explain": "Named after the year the first Prada store opened.",
+      "current": true
     }
   ],
   "gallery": [
@@ -536,6 +576,20 @@
           ]
         }
       ]
+    }
+  ],
+  "numbers": [
+    {
+      "label": "LVMH Q3 organic growth",
+      "value": "+1%"
+    },
+    {
+      "label": "LVMH fashion & leather, Q3",
+      "value": "-5%"
+    },
+    {
+      "label": "Hermès Q3",
+      "value": "+4.3%"
     }
   ]
 }

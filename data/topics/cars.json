@@ -1,10 +1,10 @@
 {
   "slug": "cars",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Cars",
   "category": "Luxury & style",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Horsepower, heritage, and the endless argument about manual gearboxes.",
   "why": "Cars are the one hobby almost everyone has an opinion on. Car people bond over performance, design, nostalgia for the cars they grew up with, and big debates about where things are going: electric vs petrol, screens vs buttons, automatic vs manual. In Hong Kong cars are also a status statement because owning one is so expensive. You don't need to know engineering, just the vocabulary and the personalities of the brands.",
   "essentials": [
@@ -209,28 +209,28 @@
   ],
   "now": [
     {
-      "headline": "EV slowdown, hybrid comeback",
-      "detail": "Electric car growth slowed in the US and Europe, and hybrids (Toyota's long-time bet) are booming."
+      "headline": "Tesla-SpaceX merger is off",
+      "detail": "Talks to merge Tesla and SpaceX collapsed in early December when the two companies' independent committees couldn't agree terms. Tesla shares closed at US$349.17 on 11 December, about 28% below their peak."
     },
     {
-      "headline": "China is the new powerhouse",
-      "detail": "BYD, Xiaomi, Zeekr and others build impressive, cheaper EVs. Tariffs keep many out of the US and Europe charges extra duties."
+      "headline": "US buyers pick hybrids",
+      "detail": "EVs are about 5-6% of US new-car sales in 2026, down from a peak of 11.4% in September 2025 after the US$7,500 tax credit ended, while hybrids hit a record 15.4% share in the first half."
     },
     {
-      "headline": "Tesla's tough patch",
-      "detail": "Sales fell in several markets, and people debate whether it's a car company or a robotaxi and AI bet."
+      "headline": "BYD passes half a million a month",
+      "detail": "BYD sold more than 500,000 electrified cars in November, with record electric and overseas sales but weaker plug-in hybrid demand."
     },
     {
-      "headline": "Screens vs buttons",
-      "detail": "Many drivers and safety groups are pushing back on touchscreens for basic controls; some brands are bringing buttons back."
+      "headline": "China dominates EVs",
+      "detail": "Chinese makers took eight of the top 10 EV brand spots worldwide in Q3, and no European brand made the list."
     },
     {
-      "headline": "Self-driving",
-      "detail": "Robotaxis from Waymo and Chinese firms like Baidu's Apollo Go are spreading, and people argue about when it'll be normal."
+      "headline": "VW's cheap EV",
+      "detail": "Volkswagen is planning an ID. Up of about €20,000 with at least 250km of range for 2027."
     },
     {
-      "headline": "Porsche and others retreat on EVs",
-      "detail": "Several luxury brands slowed EV plans and kept petrol engines longer than promised."
+      "headline": "Robotaxis still limited",
+      "detail": "Tesla's unsupervised self-driving is approved in only a handful of US cities, while Waymo and China's Apollo Go keep expanding."
     }
   ],
   "local": [
@@ -419,6 +419,42 @@
       ],
       "answer": 1,
       "explain": "Launched in 1997."
+    },
+    {
+      "q": "Which planned merger collapsed in December 2026?",
+      "options": [
+        "Nissan and Honda",
+        "Tesla and SpaceX",
+        "BYD and Xiaomi",
+        "Volkswagen and Rivian"
+      ],
+      "answer": 1,
+      "explain": "The two sides' committees couldn't agree terms.",
+      "current": true
+    },
+    {
+      "q": "What share of US new-car sales did hybrids reach in the first half of 2026?",
+      "options": [
+        "5%",
+        "30%",
+        "15.4%",
+        "50%"
+      ],
+      "answer": 2,
+      "explain": "A record, as EV sales slumped after the tax credit ended.",
+      "current": true
+    },
+    {
+      "q": "How many cars did BYD sell in November 2026?",
+      "options": [
+        "Over 1 million",
+        "About 100,000",
+        "About 250,000",
+        "Over 500,000"
+      ],
+      "answer": 3,
+      "explain": "A record for electric and overseas sales.",
+      "current": true
     }
   ],
   "deep": [
@@ -590,6 +626,24 @@
           ]
         }
       ]
+    }
+  ],
+  "numbers": [
+    {
+      "label": "US EV share, 2026",
+      "value": "about 5-6%"
+    },
+    {
+      "label": "US hybrid share, H1",
+      "value": "15.4% (record)"
+    },
+    {
+      "label": "BYD November sales",
+      "value": "500,000+"
+    },
+    {
+      "label": "Tesla shares (11 Dec)",
+      "value": "US$349.17"
     }
   ]
 }

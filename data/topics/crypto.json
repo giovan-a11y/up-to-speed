@@ -1,10 +1,10 @@
 {
   "slug": "crypto",
   "refresh": "weekly",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "topic": "Crypto",
   "category": "Money",
-  "asOf": "7 Dec 2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Bitcoin, wild price swings, and Hong Kong's push to be a crypto hub.",
   "why": "Crypto went from a niche internet experiment to something Wall Street, governments and your colleagues talk about. Bitcoin is now held by ETFs and companies, stablecoins are being regulated, and Hong Kong has positioned itself as a licensed crypto hub. It's polarising: some see the future of money, others a casino. Knowing the basics lets you join in without being lost or preachy.",
   "essentials": [
@@ -193,28 +193,28 @@
   ],
   "now": [
     {
-      "headline": "A quantum scare crashes Bitcoin",
-      "detail": "Bitcoin fell from around US$59,000 to a low near US$40,800 this week, its weakest in more than two years, as rumours spread that AI labs had made code-breaking quantum advances that could threaten crypto's encryption."
+      "headline": "Bitcoin claws back",
+      "detail": "Bitcoin was around US$47,900 on 13 December, up about 3% on the week after last week's quantum-scare plunge to about US$40,800."
     },
     {
-      "headline": "The warnings got official",
-      "detail": "The NSA urged national security systems to speed up moves to post-quantum encryption, though a joint statement with the White House said there was no 'immediate and widespread threat'. Anthropic said current standards remain safe."
+      "headline": "A record losing streak?",
+      "detail": "Bitcoin needed to close the week above about US$46,500 to snap a nine-week run of weekly losses and avoid a record tenth."
     },
     {
-      "headline": "Sunday bounce",
-      "detail": "Bitcoin rebounded nearly 10% on 6 December to about US$46,400-46,800 after Bitcoin developers pledged to prioritise quantum-safe signatures. The whole crypto market still lost about 20% over the week."
+      "headline": "The Fed adds pressure",
+      "detail": "The Fed's quarter-point hike on 9 December, with more pencilled in for 2027, weighs on risky assets like crypto."
     },
     {
-      "headline": "US$2 billion liquidated",
-      "detail": "More than US$2 billion of leveraged bets were wiped out in 24 hours, Strategy shares fell 17% and Coinbase 12%, and old coins dormant for over a decade started moving."
+      "headline": "ETF money comes back",
+      "detail": "US spot Bitcoin ETFs took in about US$571 million over the week, despite about US$197 million leaving on Friday."
     },
     {
-      "headline": "Ether at multi-year lows",
-      "detail": "Ether briefly fell below US$1,300 before recovering to around US$1,440; it's down 13% on the week and about 51% this year. Quantum-resistant coins like Algorand and Zcash rallied."
+      "headline": "Ether up, Solana down",
+      "detail": "Ether is around US$1,478, up 2% on the week, while Solana fell about 6% to around US$58."
     },
     {
-      "headline": "Record ETF outflows",
-      "detail": "US spot Bitcoin ETFs lost about US$5.78 billion in November, a monthly record."
+      "headline": "Quantum worries linger",
+      "detail": "No quantum computer has shown it can break Bitcoin's cryptography, but last week's scare has developers prioritising quantum-safe signatures, and Zcash gave back its scare rally."
     }
   ],
   "local": [
@@ -395,66 +395,62 @@
       "explain": "Launched in 2015."
     },
     {
-      "q": "What triggered Bitcoin's crash to around US$40,800 in early December 2026?",
+      "q": "Roughly where was Bitcoin trading on 13 December 2026?",
       "options": [
-        "A Fed rate cut",
-        "Quantum code-breaking fears",
-        "An exchange hack",
-        "A US ban on ETFs"
+        "US$28,000",
+        "US$48,000",
+        "US$68,000",
+        "US$98,000"
       ],
       "answer": 1,
-      "explain": "Rumours of AI-driven quantum advances and an NSA warning hit confidence in crypto's encryption.",
+      "explain": "It bounced to about US$47,900 after falling near US$40,800 the week before.",
       "current": true
     },
     {
-      "q": "Roughly how much did the total crypto market lose in the week to 6 December 2026?",
+      "q": "How many weekly losses in a row had Bitcoin racked up going into 13 December?",
       "options": [
-        "5%",
-        "10%",
-        "20%",
-        "40%"
+        "Three",
+        "Five",
+        "Nine",
+        "Twelve"
       ],
       "answer": 2,
-      "explain": "The market shed about a fifth of its value despite a Sunday rebound.",
+      "explain": "A tenth would have been a record losing streak.",
       "current": true
     },
     {
-      "q": "About where was Ether trading after the quantum sell-off?",
+      "q": "What did the US Federal Reserve do on 9 December 2026?",
       "options": [
-        "US$1,440",
-        "US$3,000",
-        "US$900",
-        "US$2,400"
+        "Cut by half a point",
+        "Held rates",
+        "Raised by a quarter point",
+        "Raised by three-quarters of a point"
       ],
-      "answer": 0,
-      "explain": "It dipped below US$1,300 before bouncing; it's down about 51% this year.",
+      "answer": 2,
+      "explain": "It raised rates to 4.00-4.25% and signalled more hikes in 2027.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "Bitcoin",
-      "value": "~US$46,500 (6 Dec)"
+      "value": "~US$47,900 (13 Dec)"
     },
     {
-      "label": "Week's low",
-      "value": "~US$40,800"
-    },
-    {
-      "label": "Crypto market, 7 days",
-      "value": "about -20%"
+      "label": "Bitcoin, 7 days",
+      "value": "about +3%"
     },
     {
       "label": "Ethereum",
-      "value": "~US$1,440"
+      "value": "~US$1,478"
     },
     {
       "label": "Solana",
-      "value": "~US$59"
+      "value": "~US$58"
     },
     {
-      "label": "XRP",
-      "value": "~US$0.74"
+      "label": "Bitcoin ETF flows (week)",
+      "value": "+US$571m"
     }
   ]
 }

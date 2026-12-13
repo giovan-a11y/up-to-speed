@@ -1,10 +1,10 @@
 {
   "slug": "gaming",
   "refresh": "weekly",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "topic": "Gaming",
   "category": "Tech",
-  "asOf": "7 Dec 2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Consoles, mobile hits, esports and the biggest entertainment industry on earth.",
   "why": "Gaming is bigger than film and music combined, and it's no longer just teenagers: most adults play something, from mobile games on the MTR to big console releases. Gamers talk about new launches, favourite franchises, platforms and the industry's drama. Knowing the key consoles, games and terms lets you connect with the many people who play.",
   "essentials": [
@@ -201,24 +201,24 @@
   ],
   "now": [
     {
-      "headline": "Game Awards this week",
-      "detail": "The Game Awards are on Thursday 10 December in Los Angeles (Friday morning in Hong Kong). GTA VI leads with eight nominations, ahead of Resident Evil Requiem and CONTROL Resonant on six."
+      "headline": "GTA VI is Game of the Year",
+      "detail": "Grand Theft Auto VI swept The Game Awards on 10 December in Los Angeles, winning Game of the Year plus Game Direction, Narrative, Score and Music, Audio Design and Best Performance for Manni L. Perez."
     },
     {
-      "headline": "Game of the Year field",
-      "detail": "GTA VI is up against Resident Evil Requiem, CONTROL Resonant, 007 First Light, The Legend of Zelda: Ocarina of Time and Phantom Blade Zero."
+      "headline": "Big Walk the indie darling",
+      "detail": "House House's Big Walk won Best Independent Game and Games for Impact."
+    },
+    {
+      "headline": "The big reveals",
+      "detail": "A new BioShock game, Memento Mori, and a remake of the original were announced, a Witcher 4 trailer revealed Lady Gaga in the cast, and The Simpsons: Hit & Run is getting a remaster."
+    },
+    {
+      "headline": "Other winners",
+      "detail": "The Legend of Zelda: Ocarina of Time took Art Direction, Phantom Blade Zero Best Action, The Blood of Dawnwalker Best RPG, and iShowSpeed was Content Creator of the Year."
     },
     {
       "headline": "GTA VI passes 53 million",
-      "detail": "Analysts estimate GTA VI sold more than 53 million copies and about US$4.7 billion in its first nine days, though Take-Two hasn't confirmed it. About three-quarters were on PS5."
-    },
-    {
-      "headline": "GTA VI trading cards",
-      "detail": "The first GTA VI spin-off is physical: Panini is releasing a GTA VI sports trading card set this month, based on the in-game collectibles."
-    },
-    {
-      "headline": "Record launch",
-      "detail": "Take-Two said GTA VI made about US$3.79 billion on day one, 19 November. It sits at 99 on Metacritic, with a PC version reportedly planned for 2027."
+      "detail": "Analysts estimate GTA VI sold more than 53 million copies in its first nine days, though Take-Two hasn't confirmed it. It sits at 99 on Metacritic."
     }
   ],
   "local": [
@@ -400,58 +400,58 @@
       "explain": "Also Dark Souls."
     },
     {
-      "q": "How many Game Awards nominations did GTA VI get?",
+      "q": "What won Game of the Year at The Game Awards 2026?",
       "options": [
-        "Four",
-        "Six",
-        "Eight",
-        "Twelve"
-      ],
-      "answer": 2,
-      "explain": "The most of any game; Resident Evil Requiem and CONTROL Resonant have six.",
-      "current": true
-    },
-    {
-      "q": "Which of these is NOT a 2026 Game of the Year nominee?",
-      "options": [
-        "007 First Light",
-        "Phantom Blade Zero",
         "Resident Evil Requiem",
-        "Mario Kart World"
-      ],
-      "answer": 3,
-      "explain": "The six are GTA VI, RE Requiem, CONTROL Resonant, 007 First Light, Zelda: Ocarina of Time and Phantom Blade Zero.",
-      "current": true
-    },
-    {
-      "q": "What is the first official GTA VI spin-off product?",
-      "options": [
-        "A film",
-        "A trading card set",
-        "A mobile game",
-        "A soundtrack album"
+        "Grand Theft Auto VI",
+        "CONTROL Resonant",
+        "007 First Light"
       ],
       "answer": 1,
-      "explain": "Panini's GTA VI cards are out in December.",
+      "explain": "GTA VI also won direction, narrative and performance awards.",
+      "current": true
+    },
+    {
+      "q": "Which star was revealed in The Witcher 4's new trailer?",
+      "options": [
+        "Taylor Swift",
+        "Keanu Reeves",
+        "Billie Eilish",
+        "Lady Gaga"
+      ],
+      "answer": 3,
+      "explain": "One of the biggest surprises of the show.",
+      "current": true
+    },
+    {
+      "q": "Which series got both a new game and a remake of the original announced?",
+      "options": [
+        "BioShock",
+        "Half-Life",
+        "Halo",
+        "Mass Effect"
+      ],
+      "answer": 0,
+      "explain": "BioShock Memento Mori plus a remake of the 2007 original.",
       "current": true
     }
   ],
   "numbers": [
     {
+      "label": "Game of the Year",
+      "value": "Grand Theft Auto VI"
+    },
+    {
+      "label": "Best Independent Game",
+      "value": "Big Walk"
+    },
+    {
+      "label": "Best RPG",
+      "value": "The Blood of Dawnwalker"
+    },
+    {
       "label": "GTA VI copies (est.)",
       "value": "53m+ in ~9 days"
-    },
-    {
-      "label": "GTA VI Game Awards noms",
-      "value": "8"
-    },
-    {
-      "label": "Game Awards",
-      "value": "10 Dec (11 Dec HKT)"
-    },
-    {
-      "label": "Day-one sales",
-      "value": "~US$3.79bn"
     },
     {
       "label": "Metacritic",

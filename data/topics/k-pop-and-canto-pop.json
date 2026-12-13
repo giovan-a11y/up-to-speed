@@ -1,10 +1,10 @@
 {
   "slug": "k-pop-and-canto-pop",
   "refresh": "weekly",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "topic": "K-pop and Canto-pop",
   "category": "Culture",
-  "asOf": "7 Dec 2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Idols, fandoms, comeback stages and Hong Kong's own pop legends.",
   "why": "K-pop is a global cultural force, and Canto-pop is the soundtrack of Hong Kong. Fans follow groups closely, buy albums, attend concerts and debate who's best. In Hong Kong, Canto-pop has had a revival led by boy band MIRROR, while legends like Leslie Cheung and Anita Mui still define the city's culture. Knowing the key names and fan language makes music small talk easy.",
   "essentials": [
@@ -201,28 +201,28 @@
   ],
   "now": [
     {
-      "headline": "BTS top Billboard's year-end",
-      "detail": "BTS are the first group to top Billboard's year-end Top Artists - Duo/Group chart three times, ranking 18th overall. Netflix's fictional HUNTR/X were second and KATSEYE third."
+      "headline": "BTS pack out Kuala Lumpur",
+      "detail": "BTS's first Malaysia show in 11 years drew an estimated 92,000 to Bukit Jalil on 12 December, beating Coldplay's 81,812 at the same stadium. They played again on 13 December and hit Singapore from 17 December."
     },
     {
-      "headline": "Stray Kids make history",
-      "detail": "Stray Kids became the first K-pop act to top Billboard's year-end Top Album Sales Artists chart, and ILLIT were the top K-pop girl group, on five year-end charts."
+      "headline": "A US$586 million tour",
+      "detail": "Billboard's year-end Top Tours chart credits BTS's ARIRANG stadium tour with US$586.3 million from 48 shows."
     },
     {
-      "headline": "ARIRANG tour rolls through Asia",
-      "detail": "BTS played three nights at Bangkok's Rajamangala Stadium (3, 5 and 6 December), then Kuala Lumpur on 12-13 December and Singapore's National Stadium from 17 December."
+      "headline": "ILLIT on top",
+      "detail": "ILLIT's 'You're Under Arrest' is No. 1 on Soompi's K-pop chart for a third week, ahead of RESCENE's 'With' and A2O LITE's 'NEON'."
+    },
+    {
+      "headline": "BIGBANG climbing",
+      "detail": "BIGBANG's 'GiiiRIP' jumped to No. 5 as the group played Tokyo Dome on 13 December."
+    },
+    {
+      "headline": "Aaron Kwok rings in 2027 at Kai Tak",
+      "detail": "Aaron Kwok plays Kai Tak Stadium on New Year's Eve (9:30pm) and 1 January, with tickets from HK$480 to HK$1,680."
     },
     {
       "headline": "BTS at Kai Tak in March",
       "detail": "BTS play Kai Tak Stadium on 4, 6 and 7 March 2027, tickets HK$799 to HK$3,299."
-    },
-    {
-      "headline": "BIGBANG back at Tokyo Dome",
-      "detail": "BIGBANG's XX: COSMOS tour played Nagoya on 5 December and hits Tokyo Dome on 13 December, after a record four-show Kai Tak stand earlier this year."
-    },
-    {
-      "headline": "BTS swept the award shows",
-      "detail": "BTS won Artist and Album of the Year at both MAMA and the Melon Music Awards in November; CORTIS took MAMA's Song of the Year for RedRed."
     }
   ],
   "local": [
@@ -404,58 +404,62 @@
       "explain": "YG Entertainment."
     },
     {
-      "q": "Which act became the first K-pop act to top Billboard's year-end Top Album Sales Artists chart?",
+      "q": "About how many fans saw BTS's first night in Kuala Lumpur?",
       "options": [
-        "BTS",
-        "SEVENTEEN",
-        "Stray Kids",
-        "BLACKPINK"
+        "40,000",
+        "60,000",
+        "92,000",
+        "150,000"
       ],
       "answer": 2,
-      "explain": "BTS topped the Duo/Group chart for a record third time.",
+      "explain": "It beat Coldplay's record at Bukit Jalil.",
       "current": true
     },
     {
-      "q": "Which fictional group finished second on Billboard's 2026 year-end Duo/Group chart?",
+      "q": "Whose song 'You're Under Arrest' topped the K-pop chart in mid-December?",
       "options": [
-        "HUNTR/X",
-        "Saja Boys",
-        "Josie and the Pussycats",
-        "Gorillaz"
-      ],
-      "answer": 0,
-      "explain": "The KPop Demon Hunters group was behind only BTS.",
-      "current": true
-    },
-    {
-      "q": "When do BTS play Hong Kong's Kai Tak Stadium?",
-      "options": [
-        "December 2026",
-        "March 2027",
-        "June 2027",
-        "They aren't coming"
+        "IVE",
+        "ILLIT",
+        "aespa",
+        "NewJeans"
       ],
       "answer": 1,
-      "explain": "Three nights: 4, 6 and 7 March 2027.",
+      "explain": "Three weeks at No. 1 on Soompi's chart.",
+      "current": true
+    },
+    {
+      "q": "Which Canto-pop king plays Kai Tak Stadium over New Year?",
+      "options": [
+        "Aaron Kwok",
+        "Andy Lau",
+        "Jacky Cheung",
+        "Leon Lai"
+      ],
+      "answer": 0,
+      "explain": "Shows on 31 December and 1 January.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "Billboard top group (year-end)",
-      "value": "BTS (3rd time)"
+      "label": "BTS KL crowd (night 1)",
+      "value": "~92,000"
     },
     {
-      "label": "Top album sales artist",
-      "value": "Stray Kids"
+      "label": "ARIRANG tour gross",
+      "value": "US$586.3m (48 shows)"
+    },
+    {
+      "label": "K-pop No. 1",
+      "value": "ILLIT, 'You're Under Arrest'"
+    },
+    {
+      "label": "Aaron Kwok at Kai Tak",
+      "value": "31 Dec & 1 Jan"
     },
     {
       "label": "BTS at Kai Tak",
       "value": "4, 6, 7 Mar 2027"
-    },
-    {
-      "label": "BTS Singapore",
-      "value": "from 17 Dec"
     }
   ]
 }

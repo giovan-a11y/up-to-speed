@@ -1,10 +1,10 @@
 {
   "slug": "coffee",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Coffee",
   "category": "Food & drink",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "From yuenyeung to pour-over: how coffee became Hong Kong's social glue.",
   "why": "Coffee is the easiest small talk there is: almost everyone drinks it and has a favourite spot. Hong Kong has gone from instant coffee and cha chaan teng milk coffee to one of Asia's best specialty coffee scenes. Knowing the drinks, the brewing methods and a few local names lets you talk cafés, origins and trends with anyone.",
   "essentials": [
@@ -189,20 +189,28 @@
   ],
   "now": [
     {
-      "headline": "Coffee is expensive",
-      "detail": "Bad harvests in Brazil and Vietnam pushed bean prices to record highs, raising café prices."
+      "headline": "Bean prices ease",
+      "detail": "Arabica futures were around 267 US cents a pound in early December, about 2% lower on the week and near their weakest since June, though still high by historic standards."
+    },
+    {
+      "headline": "Warehouses fill up",
+      "detail": "Certified arabica stocks on ICE rose to 370,544 bags on 7 December, a five-month high."
+    },
+    {
+      "headline": "Brazil's next crop looks smaller",
+      "detail": "StoneX expects Brazil's 2027/28 crop at 71.3 million bags, down 7.6%, with arabica down 13.7% to 44.7 million."
+    },
+    {
+      "headline": "Brazil ships more",
+      "detail": "Brazil exported 4.2 million bags in November, up 15.1% on the year."
+    },
+    {
+      "headline": "Starbucks redesigns",
+      "detail": "Starbucks redesigned 1,700 US and Canadian stores this year and plans more than 2,000 by the end of fiscal 2027."
     },
     {
       "headline": "Chinese chains go global",
       "detail": "Luckin and other Chinese chains sell cheap, app-ordered coffee and are expanding abroad."
-    },
-    {
-      "headline": "Specialty everywhere",
-      "detail": "Light roasts, pour-overs and fancy origins are mainstream in Asian cities."
-    },
-    {
-      "headline": "Climate risk",
-      "detail": "Coffee farms face drought and heat; some scientists worry arabica land will shrink."
     }
   ],
   "local": [
@@ -382,6 +390,42 @@
       ],
       "answer": 1,
       "explain": "They keep origin flavours."
+    },
+    {
+      "q": "What does StoneX expect Brazil's 2027/28 coffee crop to be?",
+      "options": [
+        "50 million bags",
+        "71.3 million bags",
+        "90 million bags",
+        "120 million bags"
+      ],
+      "answer": 1,
+      "explain": "Down 7.6%, with arabica down 13.7%.",
+      "current": true
+    },
+    {
+      "q": "Roughly where were arabica futures in early December 2026?",
+      "options": [
+        "67 US cents a pound",
+        "150 US cents a pound",
+        "267 US cents a pound",
+        "500 US cents a pound"
+      ],
+      "answer": 2,
+      "explain": "Near their weakest since June but still historically high.",
+      "current": true
+    },
+    {
+      "q": "What happened to certified arabica stocks on ICE in early December?",
+      "options": [
+        "They hit a five-month high",
+        "They hit a record low",
+        "They fell to zero",
+        "They were frozen"
+      ],
+      "answer": 0,
+      "explain": "370,544 bags on 7 December.",
+      "current": true
     }
   ],
   "gallery": [
@@ -414,6 +458,20 @@
       "name": "Espresso machine",
       "what": "The lever or pump machine every café is built around.",
       "wiki": "Espresso machine"
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Arabica futures",
+      "value": "~267 US cents/lb"
+    },
+    {
+      "label": "ICE arabica stocks",
+      "value": "370,544 bags (5-month high)"
+    },
+    {
+      "label": "Brazil 2027/28 crop (StoneX)",
+      "value": "71.3m bags (-7.6%)"
     }
   ]
 }

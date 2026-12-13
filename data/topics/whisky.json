@@ -1,10 +1,10 @@
 {
   "slug": "whisky",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Whisky",
   "category": "Food & drink",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Peat, casks and age statements: the language of the world's most collected spirit.",
   "why": "Whisky is a favourite of business dinners, bars and gift-giving in Hong Kong, where Macallan and Japanese whisky are status symbols. Whisky lovers talk about regions, cask types, age and smoky 'peat', and many collect rare bottles. Learn the main styles and a few distilleries and you can order well, appreciate a gift, and enjoy a conversation at the bar.",
   "essentials": [
@@ -189,16 +189,24 @@
   ],
   "now": [
     {
-      "headline": "Whisky boom cools",
-      "detail": "After a decade of rising prices, collector demand and secondary prices for many bottles have softened."
+      "headline": "A Dalmore record in Hong Kong",
+      "detail": "A Dalmore 62 Year Old The Ardross Estate hammered at US$318,923 at Bonhams Hong Kong on 21 November, a new record for the bottle, 18% above the previous high."
+    },
+    {
+      "headline": "Collectors are back",
+      "detail": "Whisky Advocate's monthly lists of top auction bottles are worth 29% more so far this year than at the same point last year."
+    },
+    {
+      "headline": "Macallan rules the auctions",
+      "detail": "Macallan leads the year with 66 bottles worth about US$4.8 million on the top lists."
+    },
+    {
+      "headline": "India tariffs",
+      "detail": "The UK-India deal cut India's duty on bottled Scotch to 75% in July, but bulk whisky for blending still faces an effective 162.5%. The EU plans to sign its own India deal on 16 December."
     },
     {
       "headline": "Japanese whisky rules",
       "detail": "Japan introduced rules in 2024 defining 'Japanese whisky' after some brands sold imported blends."
-    },
-    {
-      "headline": "New world whisky",
-      "detail": "Taiwan, India, Australia and England produce award winners."
     },
     {
       "headline": "Highballs everywhere",
@@ -382,6 +390,42 @@
       ],
       "answer": 1,
       "explain": "Rich flavours."
+    },
+    {
+      "q": "Which bottle topped November 2026's whisky auctions at Bonhams Hong Kong?",
+      "options": [
+        "Macallan 60 Lalique",
+        "Dalmore 62 The Ardross Estate",
+        "Yamazaki 55",
+        "Hanyu Ten of Spades"
+      ],
+      "answer": 1,
+      "explain": "It hammered at US$318,923.",
+      "current": true
+    },
+    {
+      "q": "What is India's duty on bottled Scotch after the UK trade deal?",
+      "options": [
+        "150%",
+        "25%",
+        "0%",
+        "75%"
+      ],
+      "answer": 3,
+      "explain": "Down from 150%, but bulk blending whisky still faces more.",
+      "current": true
+    },
+    {
+      "q": "Which brand has the most bottles on 2026's top auction lists?",
+      "options": [
+        "Macallan",
+        "Dalmore",
+        "Bowmore",
+        "Springbank"
+      ],
+      "answer": 0,
+      "explain": "66 bottles worth about US$4.8 million.",
+      "current": true
     }
   ],
   "gallery": [
@@ -419,6 +463,20 @@
       "name": "Kavalan",
       "what": "Taiwan's award-winning whisky from Yilan.",
       "wiki": "Kavalan distillery"
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Dalmore 62 (Bonhams HK)",
+      "value": "US$318,923"
+    },
+    {
+      "label": "India duty on bottled Scotch",
+      "value": "75%"
+    },
+    {
+      "label": "Macallan on 2026 top lists",
+      "value": "66 bottles, ~US$4.8m"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "slug": "watches",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Watches",
   "category": "Luxury & style",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Little machines that tell time worse than your phone, and why people pay a fortune for them.",
   "why": "Fine watches are one of the few accessories people wear as a quiet signal: of taste, success, or nerdy appreciation for tiny engineering. A mechanical watch is a few hundred hand-finished parts with no battery. Watch talk is really about history, craftsmanship, design icons and the hype around models you can't simply walk in and buy. Hong Kong is one of the world's biggest watch markets, so it comes up constantly.",
   "essentials": [
@@ -233,28 +233,28 @@
   ],
   "now": [
     {
-      "headline": "The resale bubble cooled",
-      "detail": "Hyped models that traded far above retail in 2022 have come back down, so 'investment watch' talk is quieter."
+      "headline": "US demand bounces back",
+      "detail": "Swiss watch exports rose 9.1% in October to CHF 2.46 billion, led by a 60.8% jump to the US after tariffs eased. Hong Kong was up 7.3%, but mainland China fell 12.1%."
     },
     {
-      "headline": "Tariffs and price rises",
-      "detail": "US tariffs on Swiss imports in 2025, plus record gold prices, pushed retail prices up across the industry."
+      "headline": "Rolex's iron grip",
+      "detail": "Morgan Stanley and LuxeConsult estimate Rolex sold about CHF 11 billion of watches in 2025, roughly a third of the Swiss market by value. Cartier is a distant second on about CHF 3.5 billion."
     },
     {
-      "headline": "Smaller is cool again",
-      "detail": "Many buyers now prefer vintage-style 36 to 39mm cases over the huge watches of the 2000s."
+      "headline": "The big four rule",
+      "detail": "Rolex, Cartier, Audemars Piguet and Patek Philippe now take nearly half of industry sales, while Omega has slipped to fifth from second a few years ago."
+    },
+    {
+      "headline": "Retailers see Americans spending",
+      "detail": "Watches of Switzerland's first-half revenue rose 15% to £974 million, with US sales up 22%."
+    },
+    {
+      "headline": "Rolex prices went up for 2026",
+      "detail": "Rolex's US list prices rose about 5-6% on steel and 8-9% on gold: a Submariner Date is US$11,350 and a gold Daytona is over US$50,000."
     },
     {
       "headline": "Independents are hot",
-      "detail": "Small makers like F.P. Journe, Akrivia and Kari Voutilainen are the new connoisseur favourites."
-    },
-    {
-      "headline": "Certified pre-owned",
-      "detail": "Rolex runs its own pre-owned programme through dealers, which is changing the second-hand market."
-    },
-    {
-      "headline": "Swiss exports to China slumped",
-      "detail": "Weak demand in mainland China and Hong Kong has hurt Swiss brands since 2024."
+      "detail": "Small makers like F.P. Journe, Akrivia and Kari Voutilainen are the connoisseur favourites."
     }
   ],
   "local": [
@@ -448,6 +448,42 @@
       ],
       "answer": 1,
       "explain": "Founded by Rolex's founder Hans Wilsdorf."
+    },
+    {
+      "q": "Roughly what share of the Swiss watch market by value does Rolex hold?",
+      "options": [
+        "About 10%",
+        "About a third",
+        "About half",
+        "About two-thirds"
+      ],
+      "answer": 1,
+      "explain": "About CHF 11 billion in 2025, per Morgan Stanley and LuxeConsult.",
+      "current": true
+    },
+    {
+      "q": "Which brand is the second-biggest Swiss watch seller after Rolex?",
+      "options": [
+        "Omega",
+        "Patek Philippe",
+        "Cartier",
+        "Audemars Piguet"
+      ],
+      "answer": 2,
+      "explain": "Cartier, at about CHF 3.5 billion.",
+      "current": true
+    },
+    {
+      "q": "How did Swiss watch exports to the US change in October 2026?",
+      "options": [
+        "-20%",
+        "Flat",
+        "+9%",
+        "+60.8%"
+      ],
+      "answer": 3,
+      "explain": "A rebound after US tariffs on Swiss goods were eased.",
+      "current": true
     }
   ],
   "deep": [
@@ -718,6 +754,28 @@
           ]
         }
       ]
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Swiss exports (Oct)",
+      "value": "CHF 2.46bn (+9.1%)"
+    },
+    {
+      "label": "To the US",
+      "value": "+60.8%"
+    },
+    {
+      "label": "To China",
+      "value": "-12.1%"
+    },
+    {
+      "label": "Rolex share of Swiss market",
+      "value": "about one-third"
+    },
+    {
+      "label": "Submariner Date (US list)",
+      "value": "US$11,350"
     }
   ]
 }

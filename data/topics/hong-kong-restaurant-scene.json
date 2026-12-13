@@ -1,10 +1,10 @@
 {
   "slug": "hong-kong-restaurant-scene",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Hong Kong restaurant scene",
   "category": "Food & drink",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Michelin stars, cha chaan tengs, dim sum and a scene that's reinventing itself.",
   "why": "Eating out is Hong Kong's favourite pastime, and where you ate last weekend is a guaranteed conversation. The city has everything from Michelin three-star Cantonese to HK$40 cha chaan teng sets, and it's going through big changes as people spend more in Shenzhen and many restaurants close. Knowing the classics, the famous names and the current trends makes you an easy dinner companion.",
   "essentials": [
@@ -177,8 +177,16 @@
   ],
   "now": [
     {
-      "headline": "Restaurant closures",
-      "detail": "Many well-known restaurants closed in 2024-25. Owners blame rent, staffing and northbound spending."
+      "headline": "Gaddi's takes a break",
+      "detail": "The Peninsula's Gaddi's will close after its New Year's Eve service on 31 December for renovations before the hotel's 2028 centenary, and will reopen at a new spot in the hotel."
+    },
+    {
+      "headline": "Bar Leone is world No. 1 again",
+      "detail": "Bar Leone kept the World's Best Bar title at the 50 Best Bars 2026 in Milan on 7 October, a second year running for Hong Kong."
+    },
+    {
+      "headline": "Fukuoka comes to Causeway Bay",
+      "detail": "December openings include Ganso Hakata Yatai's Fukuoka-style yakitori omakase in Causeway Bay, alongside new hotpot, Chaoshan and Japanese-style pizza spots."
     },
     {
       "headline": "Value is king",
@@ -187,10 +195,6 @@
     {
       "headline": "Shenzhen is competition",
       "detail": "Hong Kongers go north for cheaper, trendy food."
-    },
-    {
-      "headline": "Bar scene shines",
-      "detail": "Hong Kong bars like Bar Leone keep ranking at the top of Asia's and the World's 50 Best Bars."
     }
   ],
   "local": [
@@ -370,6 +374,52 @@
       ],
       "answer": 0,
       "explain": "A cha chaan teng classic."
+    },
+    {
+      "q": "Which famous hotel restaurant closes after 31 December 2026 for renovation?",
+      "options": [
+        "Lung King Heen",
+        "Caprice",
+        "Gaddi's",
+        "T'ang Court"
+      ],
+      "answer": 2,
+      "explain": "The Peninsula's Gaddi's will reopen elsewhere in the hotel.",
+      "current": true
+    },
+    {
+      "q": "Which Hong Kong bar was named the World's Best Bar in 2026?",
+      "options": [
+        "Bar Leone",
+        "Argo",
+        "Coa",
+        "Quinary"
+      ],
+      "answer": 0,
+      "explain": "Its second year at No. 1.",
+      "current": true
+    },
+    {
+      "q": "Why is Gaddi's closing?",
+      "options": [
+        "Rising rent",
+        "Renovations ahead of The Peninsula's centenary",
+        "The chef left",
+        "A licence problem"
+      ],
+      "answer": 1,
+      "explain": "The hotel turns 100 in 2028.",
+      "current": true
+    }
+  ],
+  "numbers": [
+    {
+      "label": "World's Best Bar 2026",
+      "value": "Bar Leone (2nd year)"
+    },
+    {
+      "label": "Gaddi's last service",
+      "value": "31 Dec 2026"
     }
   ]
 }

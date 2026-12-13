@@ -1,10 +1,10 @@
 {
   "slug": "hiking-in-hong-kong",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Hiking in Hong Kong",
   "category": "Lifestyle",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Dragon's Back, Lion Rock and the four great trails: Hong Kong's green secret.",
   "why": "Most visitors don't realise that about 40% of Hong Kong is country park. Hiking is one of the city's favourite weekend activities, with dramatic peaks, beaches and trails minutes from skyscrapers. Hikers talk about routes, difficulty, views and the weather. Knowing the famous trails and some hiking lingo makes you great company and might get you invited along.",
   "essentials": [
@@ -165,16 +165,20 @@
   ],
   "now": [
     {
-      "headline": "Hiking boom continues",
-      "detail": "Covid made hiking hugely popular, and many newcomers kept going."
+      "headline": "Peak hiking season",
+      "detail": "December and January bring the cool, dry weather that fills the trails, and the HK100 ultra runs on 21-23 January from Sai Kung."
     },
     {
-      "headline": "Trail running races",
-      "detail": "Events like the Hong Kong 100 ultra attract international runners."
+      "headline": "A death on the Wilson Trail",
+      "detail": "A 62-year-old hiker collapsed and died on 6 December near the Twins on Section 1 of the Wilson Trail in Tai Tam, after setting off from Stanley. The steep steps are a classic test, so pace yourself."
+    },
+    {
+      "headline": "Race season is on",
+      "detail": "The trail-race season runs to early April, with HK100, Green Power Hike, King of the Hills, TransLantau, Oxfam Trailwalker, 4TUL, Victoria 162 and TNF100."
     },
     {
       "headline": "Rescue calls",
-      "detail": "More hikers means more rescues, especially in heat; safety campaigns are common."
+      "detail": "More hikers means more rescues; safety campaigns remind people to carry water, start early and tell someone their route."
     },
     {
       "headline": "Country park debates",
@@ -354,6 +358,52 @@
       ],
       "answer": 1,
       "explain": "Cool and dry."
+    },
+    {
+      "q": "Where did a hiker collapse and die on 6 December 2026?",
+      "options": [
+        "Dragon's Back",
+        "Near the Twins on the Wilson Trail",
+        "Lion Rock",
+        "Sunset Peak"
+      ],
+      "answer": 1,
+      "explain": "Section 1 of the Wilson Trail, which starts in Stanley.",
+      "current": true
+    },
+    {
+      "q": "When is the HK100 ultra in 2027?",
+      "options": [
+        "5-7 December",
+        "1-3 April",
+        "21-23 January",
+        "15-17 October"
+      ],
+      "answer": 2,
+      "explain": "With 34km, 53km and 100km races.",
+      "current": true
+    },
+    {
+      "q": "Which famous 100km charity hike is part of Hong Kong's trail season?",
+      "options": [
+        "Oxfam Trailwalker",
+        "Great Wall Run",
+        "Dragon Run",
+        "MacLehose Sprint"
+      ],
+      "answer": 0,
+      "explain": "It follows the MacLehose Trail.",
+      "current": true
+    }
+  ],
+  "numbers": [
+    {
+      "label": "HK100",
+      "value": "21-23 Jan 2027"
+    },
+    {
+      "label": "Trail season ends",
+      "value": "early April 2027"
     }
   ]
 }

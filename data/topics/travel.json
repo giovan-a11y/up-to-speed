@@ -1,10 +1,10 @@
 {
   "slug": "travel",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Travel",
   "category": "Culture",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Japan again, miles and lounges, and where everyone's going next.",
   "why": "Hong Kongers are some of the world's most frequent travellers, and 'where are you going next?' is a reliable conversation starter. Travel talk covers favourite destinations, airlines, points and miles, hotels and hidden gems. Knowing the popular spots, the travel-hacking vocabulary and the current trends lets you trade tips and stories with anyone.",
   "essentials": [
@@ -177,24 +177,24 @@
   ],
   "now": [
     {
-      "headline": "Japan overload",
-      "detail": "Japan is hugely popular thanks to the weak yen; some places now charge tourist taxes or limit crowds."
+      "headline": "The Christmas rush",
+      "detail": "Hong Kong airport expects its peak from 18 December to 3 January, with about 1,200 flights on the busiest day, 23 December. Full-year passenger traffic is set to rise 8-10%."
+    },
+    {
+      "headline": "Japan gets pricier",
+      "detail": "Japan's departure tax tripled to ¥3,000 in July, tax-free shopping now means claiming refunds at the airport, and Kyoto's hotel tax tops out at ¥10,000 a night."
+    },
+    {
+      "headline": "Japan's boom cools",
+      "detail": "Visitors to Japan fell 2.9% in January-September, with mainland Chinese visitors down 55.5%, after a record 42.7 million in 2025."
     },
     {
       "headline": "Shenzhen weekends",
       "detail": "Cheap, trendy and close: Hong Kongers go north for food, shopping and Sam's Club runs."
     },
     {
-      "headline": "Visa-free China",
-      "detail": "Mainland China opened visa-free entry to many countries, boosting tourism."
-    },
-    {
       "headline": "Points game",
       "detail": "Credit card and airline points are a hobby for many people."
-    },
-    {
-      "headline": "Hot destinations",
-      "detail": "Kyushu, Hokkaido, Chiang Mai, Vietnam's Da Nang and Central Asia are trending."
     }
   ],
   "local": [
@@ -374,6 +374,56 @@
       ],
       "answer": 0,
       "explain": "Often tops Skytrax lists."
+    },
+    {
+      "q": "Which day does Hong Kong airport expect to be busiest this Christmas?",
+      "options": [
+        "20 December",
+        "23 December",
+        "25 December",
+        "1 January"
+      ],
+      "answer": 1,
+      "explain": "About 1,200 flights in and out.",
+      "current": true
+    },
+    {
+      "q": "How many foreign visitors did Japan get in its record 2025?",
+      "options": [
+        "25 million",
+        "32 million",
+        "42.7 million",
+        "60 million"
+      ],
+      "answer": 2,
+      "explain": "2026 is running slightly behind.",
+      "current": true
+    },
+    {
+      "q": "What is Kyoto's top lodging tax per person per night?",
+      "options": [
+        "¥200",
+        "¥1,000",
+        "¥5,000",
+        "¥10,000"
+      ],
+      "answer": 3,
+      "explain": "For rooms costing ¥100,000 or more.",
+      "current": true
+    }
+  ],
+  "numbers": [
+    {
+      "label": "HKIA busiest day",
+      "value": "23 Dec, ~1,200 flights"
+    },
+    {
+      "label": "Japan departure tax",
+      "value": "¥3,000"
+    },
+    {
+      "label": "Japan visitors, Jan-Sep",
+      "value": "30.7m (-2.9%)"
     }
   ]
 }

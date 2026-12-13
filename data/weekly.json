@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "refreshed": [
     "formula-1",
     "premier-league-football",
@@ -15,48 +15,63 @@
     "smartphones-and-gadgets",
     "gaming",
     "films-and-tv-series",
-    "k-pop-and-canto-pop"
+    "k-pop-and-canto-pop",
+    "art",
+    "cars",
+    "coffee",
+    "cycling",
+    "fashion-brands",
+    "fitness-and-running",
+    "hiking-in-hong-kong",
+    "hong-kong-restaurant-scene",
+    "japanese-food",
+    "luxury-handbags",
+    "sneakers",
+    "travel",
+    "watches",
+    "whisky",
+    "wine"
   ],
   "highlights": [
     {
-      "slug": "investing-and-stocks",
-      "topic": "Investing and stocks",
-      "headline": "Warren Buffett died at 96, and Nvidia fell 8% after saying it would miss its quarterly filing deadline."
-    },
-    {
-      "slug": "crypto",
-      "topic": "Crypto",
-      "headline": "A quantum code-breaking scare sent Bitcoin as low as US$40,800 before a Sunday bounce."
-    },
-    {
-      "slug": "formula-1",
-      "topic": "Formula 1",
-      "headline": "Verstappen won the Abu Dhabi finale with a last-lap pass, and a Norris penalty handed Red Bull third in the teams' title."
-    },
-    {
-      "slug": "ai",
-      "topic": "AI",
-      "headline": "Anthropic paused its next frontier model for six weeks as quantum encryption fears swept tech."
-    },
-    {
-      "slug": "the-economy",
-      "topic": "The economy",
-      "headline": "US payrolls fell by 6,000 in November, but a Fed hike on 9 December is still about 95% priced."
-    },
-    {
-      "slug": "golf",
-      "topic": "Golf",
-      "headline": "Scheffler became the first three-time Hero World Challenge winner as Tiger Woods finished last on his return."
-    },
-    {
       "slug": "horse-racing",
       "topic": "Horse racing",
-      "headline": "Ka Ying Rising survived a colic scare and is still on course for a Hong Kong Sprint three-peat on 13 December."
+      "headline": "Ka Ying Rising won a record third straight Hong Kong Sprint as local horses swept all four international Group 1s for the first time since 2018."
+    },
+    {
+      "slug": "investing-and-stocks",
+      "topic": "Investing and stocks",
+      "headline": "The Fed hiked to 4.00-4.25% and the Dow lost 1,586 points in a day, leaving the S&P 500 down 3.2% for the week."
+    },
+    {
+      "slug": "hong-kong-property",
+      "topic": "Hong Kong property",
+      "headline": "HSBC raised its prime rate for the first time in three years, and blue-chip estate deals plunged 70% to just three over the weekend."
     },
     {
       "slug": "premier-league-football",
       "topic": "Premier League football",
-      "headline": "Arsenal drew at Spurs, a fourth straight draw, but still lead by four as City also dropped points."
+      "headline": "Arsenal thrashed Bournemouth 4-1 to go six points clear after City and Chelsea drew 3-3."
+    },
+    {
+      "slug": "nba-basketball",
+      "topic": "NBA basketball",
+      "headline": "Boston beat the Spurs 94-84 to win the NBA Cup, with Jayson Tatum named MVP."
+    },
+    {
+      "slug": "ai",
+      "topic": "AI",
+      "headline": "OpenAI launched GPT-6.3 Astra, and Time named Anthropic's Dario Amodei its Person of the Year."
+    },
+    {
+      "slug": "gaming",
+      "topic": "Gaming",
+      "headline": "GTA VI won Game of the Year at The Game Awards, and a new BioShock was revealed."
+    },
+    {
+      "slug": "art",
+      "topic": "Art",
+      "headline": "Van Gogh's Châtaigniers en fleurs sold for a record US$190.4 million in a US$2.4 billion New York auction week."
     }
   ]
 }

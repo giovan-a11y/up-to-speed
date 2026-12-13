@@ -1,10 +1,10 @@
 {
   "slug": "sneakers",
   "refresh": "monthly",
-  "updated": "2026-11-14",
+  "updated": "2026-12-14",
   "topic": "Sneakers",
   "category": "Luxury & style",
-  "asOf": "mid-2026",
+  "asOf": "14 Dec 2026",
   "tagline": "Rubber, hype and limited drops: why people queue overnight for shoes.",
   "why": "Sneaker culture turned sports shoes into collectibles, fashion statements and an investment market. It's tied to basketball, hip-hop, skateboarding and streetwear, and a few brands release limited models that sell out in seconds and resell for many times their price. Hong Kong has a famous sneaker street and a strong streetwear scene, so shoes are an easy, fun topic.",
   "essentials": [
@@ -197,24 +197,24 @@
   ],
   "now": [
     {
-      "headline": "Nike's comeback attempt",
-      "detail": "After sales slowed, a new CEO is refocusing on running and sport rather than endless retro drops."
+      "headline": "Nike's tough year",
+      "detail": "Nike shares are down about 44% this year. Its latest quarterly revenue fell 4% to US$11.2 billion, and Greater China sales dropped 26% as Anta and Li-Ning gained ground."
     },
     {
-      "headline": "Resale has cooled",
-      "detail": "Many hyped shoes now sell near retail. Only the rarest collabs still command big premiums."
+      "headline": "Results this week",
+      "detail": "Nike reports its second-quarter results on 17 December (18 December in Hong Kong), after a 17 November investor day with plans to 2031 left investors underwhelmed."
+    },
+    {
+      "headline": "The 7-Eleven Air Max 95 dropped",
+      "detail": "After 7-Eleven sued over its orange, red and green colours and later dropped the case, Nike released the Air Max 95 '7-Eleven' on 4 December at US$190."
+    },
+    {
+      "headline": "IShowSpeed's own shoe",
+      "detail": "Streamer IShowSpeed launched a footwear brand, Balun, with the Speedy 01 at US$60."
     },
     {
       "headline": "Running shoes as fashion",
       "detail": "On, Hoka, Asics and Salomon are worn as everyday shoes."
-    },
-    {
-      "headline": "Slim shoes are back",
-      "detail": "Low-profile shoes like the Samba, Puma Speedcat and Onitsuka Tiger Mexico 66 are in fashion."
-    },
-    {
-      "headline": "Tariffs",
-      "detail": "Most sneakers are made in Vietnam, China and Indonesia, so trade tariffs push prices up."
     }
   ],
   "local": [
@@ -390,6 +390,42 @@
       ],
       "answer": 1,
       "explain": "The 'stock market of sneakers'."
+    },
+    {
+      "q": "Which convenience-store chain sued Nike over an Air Max 95 colourway?",
+      "options": [
+        "FamilyMart",
+        "7-Eleven",
+        "Circle K",
+        "Lawson"
+      ],
+      "answer": 1,
+      "explain": "It later dropped the suit and the shoe came out on 4 December.",
+      "current": true
+    },
+    {
+      "q": "What is IShowSpeed's new shoe brand called?",
+      "options": [
+        "Speedy",
+        "Bolt",
+        "Balun",
+        "Kickz"
+      ],
+      "answer": 2,
+      "explain": "Its first shoe is the US$60 Speedy 01.",
+      "current": true
+    },
+    {
+      "q": "How much did Nike's Greater China revenue fall in its latest quarter?",
+      "options": [
+        "26%",
+        "4%",
+        "Nothing, it grew 5%",
+        "50%"
+      ],
+      "answer": 0,
+      "explain": "Anta and Li-Ning are taking share.",
+      "current": true
     }
   ],
   "gallery": [
@@ -452,6 +488,24 @@
       "name": "Travis Scott Air Jordan 1 (reverse Swoosh)",
       "what": "The backwards-tick Jordan that resells for many times retail.",
       "wiki": "Travis Scott Air Jordan 1"
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Nike shares, 2026",
+      "value": "about -44%"
+    },
+    {
+      "label": "Nike Greater China sales",
+      "value": "-26%"
+    },
+    {
+      "label": "Air Max 95 '7-Eleven'",
+      "value": "US$190"
+    },
+    {
+      "label": "Nike results",
+      "value": "17 Dec"
     }
   ]
 }
