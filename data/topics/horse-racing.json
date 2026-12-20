@@ -1,10 +1,10 @@
 {
   "slug": "horse-racing",
   "refresh": "weekly",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "topic": "Horse racing",
   "category": "Sports",
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "tagline": "Wednesday nights at Happy Valley, Sundays at Sha Tin, and the world's richest betting pools.",
   "why": "Horse racing is Hong Kong's great shared pastime. The Hong Kong Jockey Club runs some of the best-attended, highest-quality and richest racing in the world, and its betting turnover is enormous. Even people who never bet know the big horses, and an evening at Happy Valley is a classic social night out. Knowing the basics lets you join in at work, at dim sum, and at the track.",
   "essentials": [
@@ -201,24 +201,28 @@
   ],
   "now": [
     {
+      "headline": "Hall's near four-timer",
+      "detail": "At Sha Tin on 20 December David Hall won with Kempes, Flying Sniper (a HK$26.45 shot for Hollie Doyle) and Zouper Fellow, before Brownneedsfurther just missed a fourth. He is up to 17 winners this season."
+    },
+    {
+      "headline": "Crawford's drought ends",
+      "detail": "Mr Incredible won a Class 3 mile by a length and a half under Karis Teetan, ending a two-month winless run for Brett Crawford. He is aimed at the Classic Mile on 31 January."
+    },
+    {
+      "headline": "Doyle off the mark at the Valley",
+      "detail": "Hollie Doyle rode her first Happy Valley winners of her current stint on 16 December, Sugar Goodson for Danny Shum and Golden Champ for James Cummings."
+    },
+    {
+      "headline": "Voyage Bubble eyes a hat-trick",
+      "detail": "After his brave Hong Kong Cup run, Voyage Bubble will go for a third Stewards' Cup in January."
+    },
+    {
+      "headline": "Asian Games raceday",
+      "detail": "The 20 December Sha Tin card celebrated Hong Kong's Asian Games medallists, with races named after their sports."
+    },
+    {
       "headline": "Ka Ying Rising's three-peat",
       "detail": "Ka Ying Rising won the Hong Kong Sprint on 13 December for an unprecedented third year in a row, his 10th Group 1, under Zac Purton for trainer David Hayes, a week after his colic scare."
-    },
-    {
-      "headline": "A clean sweep for Hong Kong",
-      "detail": "Local horses won all four international Group 1s for the first time since 2018, in front of more than 40,000 fans despite the rain."
-    },
-    {
-      "headline": "Massive Sovereign by a short head",
-      "detail": "The 2024 Derby winner came from the back of 13 runners to win the HK$40 million Hong Kong Cup by a short head from British raider Almaqam, with Voyage Bubble a nose away in third. Purton rode him for a big-race double."
-    },
-    {
-      "headline": "Numbers lands the Vase",
-      "detail": "Frankie Lor's Numbers, ridden by Derek Leung, was the first local winner of the Hong Kong Vase in eight years, and Little Paradise narrowly won the Hong Kong Mile."
-    },
-    {
-      "headline": "Farewells at Sha Tin",
-      "detail": "Romantic Warrior, the highest-earning racehorse of all time and winner of the last four Hong Kong Cups, was farewelled after retiring. Japan's Minnie Hauk was retired after finishing last in the Cup."
     }
   ],
   "local": [
@@ -396,43 +400,47 @@
       "explain": "The 2000s sprinter."
     },
     {
-      "q": "How many Hong Kong Sprints has Ka Ying Rising now won?",
+      "q": "Which trainer was a short way from a four-timer at Sha Tin on 20 December?",
       "options": [
-        "One",
-        "Two",
-        "Three",
-        "Four"
+        "Caspar Fownes",
+        "John Size",
+        "David Hall",
+        "Frankie Lor"
       ],
       "answer": 2,
-      "explain": "He completed an unprecedented hat-trick on 13 December 2026.",
+      "explain": "Kempes, Flying Sniper and Zouper Fellow won before Brownneedsfurther was beaten.",
       "current": true
     },
     {
-      "q": "Which horse won the 2026 Hong Kong Cup?",
+      "q": "Which race is Mr Incredible being aimed at next?",
       "options": [
-        "Romantic Warrior",
-        "Massive Sovereign",
-        "Voyage Bubble",
-        "Almaqam"
+        "Hong Kong Derby",
+        "Classic Mile",
+        "Stewards' Cup",
+        "Hong Kong Gold Cup"
       ],
       "answer": 1,
-      "explain": "Massive Sovereign beat Almaqam by a short head; Romantic Warrior has retired.",
+      "explain": "The Classic Mile on 31 January.",
       "current": true
     },
     {
-      "q": "Before 2026, when did local horses last win all four HKIR Group 1s?",
+      "q": "Who rode her first Happy Valley winners of her current stint on 16 December?",
       "options": [
-        "2018",
-        "2010",
-        "2022",
-        "Never"
+        "Rachel King",
+        "Britney Wong",
+        "Jamie Kah",
+        "Hollie Doyle"
       ],
-      "answer": 0,
-      "explain": "2026 was the first local clean sweep since 2018.",
+      "answer": 3,
+      "explain": "A double on Sugar Goodson and Golden Champ.",
       "current": true
     }
   ],
   "numbers": [
+    {
+      "label": "David Hall, 20 Dec",
+      "value": "3 winners (17 this season)"
+    },
     {
       "label": "Hong Kong Sprint",
       "value": "Ka Ying Rising (3rd in a row)"
@@ -442,16 +450,12 @@
       "value": "Massive Sovereign"
     },
     {
-      "label": "Hong Kong Vase",
-      "value": "Numbers"
+      "label": "Classic Mile",
+      "value": "31 Jan 2027"
     },
     {
-      "label": "Hong Kong Mile",
-      "value": "Little Paradise"
-    },
-    {
-      "label": "Crowd",
-      "value": "40,000+"
+      "label": "Next meeting",
+      "value": "Happy Valley, 23 Dec"
     }
   ]
 }

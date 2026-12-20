@@ -1,10 +1,10 @@
 {
   "slug": "crypto",
   "refresh": "weekly",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "topic": "Crypto",
   "category": "Money",
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "tagline": "Bitcoin, wild price swings, and Hong Kong's push to be a crypto hub.",
   "why": "Crypto went from a niche internet experiment to something Wall Street, governments and your colleagues talk about. Bitcoin is now held by ETFs and companies, stablecoins are being regulated, and Hong Kong has positioned itself as a licensed crypto hub. It's polarising: some see the future of money, others a casino. Knowing the basics lets you join in without being lost or preachy.",
   "essentials": [
@@ -193,28 +193,28 @@
   ],
   "now": [
     {
-      "headline": "Bitcoin claws back",
-      "detail": "Bitcoin was around US$47,900 on 13 December, up about 3% on the week after last week's quantum-scare plunge to about US$40,800."
+      "headline": "Bitcoin drifts lower",
+      "detail": "Bitcoin was about US$46,500 on 20 December, down about 2% on the week and roughly 63% below its October 2025 record of US$126,080."
     },
     {
-      "headline": "A record losing streak?",
-      "detail": "Bitcoin needed to close the week above about US$46,500 to snap a nine-week run of weekly losses and avoid a record tenth."
+      "headline": "Still extreme fear",
+      "detail": "The Fear & Greed Index read 13 on Sunday, up from 6 a week earlier but still deep in 'extreme fear', with thin weekend trading."
     },
     {
-      "headline": "The Fed adds pressure",
-      "detail": "The Fed's quarter-point hike on 9 December, with more pencilled in for 2027, weighs on risky assets like crypto."
+      "headline": "ETF outflows and Christmas expiry",
+      "detail": "US spot Bitcoin ETFs are back on an outflow streak, and traders are eyeing a big Christmas options expiry."
     },
     {
-      "headline": "ETF money comes back",
-      "detail": "US spot Bitcoin ETFs took in about US$571 million over the week, despite about US$197 million leaving on Friday."
+      "headline": "Ether and Solana bounce",
+      "detail": "Ether rose about 6% on the week to around US$1,556 and Solana about 5% to around US$60, while Bitcoin slipped."
     },
     {
-      "headline": "Ether up, Solana down",
-      "detail": "Ether is around US$1,478, up 2% on the week, while Solana fell about 6% to around US$58."
+      "headline": "Quantum plans firm up",
+      "detail": "Ethereum developers scheduled two upgrades for the 'Hegota' fork as part of a post-quantum plan, and Bitcoin developer Pieter Wuille published a revised quantum-security proposal called Waystone."
     },
     {
-      "headline": "Quantum worries linger",
-      "detail": "No quantum computer has shown it can break Bitcoin's cryptography, but last week's scare has developers prioritising quantum-safe signatures, and Zcash gave back its scare rally."
+      "headline": "Tokenised stocks get a nod",
+      "detail": "SEC staff gave no-action relief to a Bullish and Equiniti tokenised-stock programme, which the firms expect to go live in early 2027."
     }
   ],
   "local": [
@@ -395,62 +395,66 @@
       "explain": "Launched in 2015."
     },
     {
-      "q": "Roughly where was Bitcoin trading on 13 December 2026?",
+      "q": "Roughly where was Bitcoin on 20 December 2026?",
       "options": [
-        "US$28,000",
-        "US$48,000",
-        "US$68,000",
-        "US$98,000"
+        "US$26,500",
+        "US$66,500",
+        "US$46,500",
+        "US$86,500"
+      ],
+      "answer": 2,
+      "explain": "About US$46,500, down around 2% on the week.",
+      "current": true
+    },
+    {
+      "q": "What is Pieter Wuille's revised Bitcoin quantum-security proposal called?",
+      "options": [
+        "Hegota",
+        "Waystone",
+        "Fusaka",
+        "Taproot"
       ],
       "answer": 1,
-      "explain": "It bounced to about US$47,900 after falling near US$40,800 the week before.",
+      "explain": "Hegota is Ethereum's fork; Waystone is the Bitcoin proposal.",
       "current": true
     },
     {
-      "q": "How many weekly losses in a row had Bitcoin racked up going into 13 December?",
+      "q": "What is Bitcoin's all-time high, set in October 2025?",
       "options": [
-        "Three",
-        "Five",
-        "Nine",
-        "Twelve"
+        "US$69,000",
+        "US$100,000",
+        "US$108,000",
+        "US$126,080"
       ],
-      "answer": 2,
-      "explain": "A tenth would have been a record losing streak.",
-      "current": true
-    },
-    {
-      "q": "What did the US Federal Reserve do on 9 December 2026?",
-      "options": [
-        "Cut by half a point",
-        "Held rates",
-        "Raised by a quarter point",
-        "Raised by three-quarters of a point"
-      ],
-      "answer": 2,
-      "explain": "It raised rates to 4.00-4.25% and signalled more hikes in 2027.",
+      "answer": 3,
+      "explain": "Bitcoin is about 63% below it now.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "Bitcoin",
-      "value": "~US$47,900 (13 Dec)"
+      "value": "~US$46,500 (20 Dec)"
     },
     {
       "label": "Bitcoin, 7 days",
-      "value": "about +3%"
+      "value": "about -2%"
     },
     {
       "label": "Ethereum",
-      "value": "~US$1,478"
+      "value": "~US$1,556"
     },
     {
       "label": "Solana",
-      "value": "~US$58"
+      "value": "~US$60"
     },
     {
-      "label": "Bitcoin ETF flows (week)",
-      "value": "+US$571m"
+      "label": "XRP",
+      "value": "~US$0.79"
+    },
+    {
+      "label": "Fear & Greed",
+      "value": "13 (extreme fear)"
     }
   ]
 }

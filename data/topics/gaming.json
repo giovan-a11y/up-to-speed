@@ -1,10 +1,10 @@
 {
   "slug": "gaming",
   "refresh": "weekly",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "topic": "Gaming",
   "category": "Tech",
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "tagline": "Consoles, mobile hits, esports and the biggest entertainment industry on earth.",
   "why": "Gaming is bigger than film and music combined, and it's no longer just teenagers: most adults play something, from mobile games on the MTR to big console releases. Gamers talk about new launches, favourite franchises, platforms and the industry's drama. Knowing the key consoles, games and terms lets you connect with the many people who play.",
   "essentials": [
@@ -201,24 +201,28 @@
   ],
   "now": [
     {
+      "headline": "GTA VI tops 60 million",
+      "detail": "Alinea Analytics estimates GTA VI has sold 61.8 million copies and made over US$5.4 billion in under a month, reaching 60 million in 21 days versus GTA V's 869."
+    },
+    {
+      "headline": "Everyone else goes quiet",
+      "detail": "Sensor Tower found other games' daily audiences fell 38% on PlayStation and 25% on Xbox in the 11 days after GTA VI's launch."
+    },
+    {
+      "headline": "Record US spending",
+      "detail": "Circana says US video game spending hit a record US$7.14 billion in November, up 31%, and GTA VI is the best-selling physical game of 2026."
+    },
+    {
+      "headline": "Drake breaks Fortnite",
+      "detail": "Drake's Fortnite concert drew over 19 million concurrent players, the biggest event in the game's history."
+    },
+    {
+      "headline": "Next-gen consoles pushed back",
+      "detail": "Newzoo now expects the next PlayStation and Xbox in late 2028 because of memory prices, and sees PC (US$47.4bn) edging past console this year for the first time since 2016."
+    },
+    {
       "headline": "GTA VI is Game of the Year",
       "detail": "Grand Theft Auto VI swept The Game Awards on 10 December in Los Angeles, winning Game of the Year plus Game Direction, Narrative, Score and Music, Audio Design and Best Performance for Manni L. Perez."
-    },
-    {
-      "headline": "Big Walk the indie darling",
-      "detail": "House House's Big Walk won Best Independent Game and Games for Impact."
-    },
-    {
-      "headline": "The big reveals",
-      "detail": "A new BioShock game, Memento Mori, and a remake of the original were announced, a Witcher 4 trailer revealed Lady Gaga in the cast, and The Simpsons: Hit & Run is getting a remaster."
-    },
-    {
-      "headline": "Other winners",
-      "detail": "The Legend of Zelda: Ocarina of Time took Art Direction, Phantom Blade Zero Best Action, The Blood of Dawnwalker Best RPG, and iShowSpeed was Content Creator of the Year."
-    },
-    {
-      "headline": "GTA VI passes 53 million",
-      "detail": "Analysts estimate GTA VI sold more than 53 million copies in its first nine days, though Take-Two hasn't confirmed it. It sits at 99 on Metacritic."
     }
   ],
   "local": [
@@ -400,62 +404,62 @@
       "explain": "Also Dark Souls."
     },
     {
-      "q": "What won Game of the Year at The Game Awards 2026?",
+      "q": "About how many days did GTA VI take to reach 60 million copies, according to Alinea?",
       "options": [
-        "Resident Evil Requiem",
-        "Grand Theft Auto VI",
-        "CONTROL Resonant",
-        "007 First Light"
+        "7",
+        "21",
+        "90",
+        "869"
       ],
       "answer": 1,
-      "explain": "GTA VI also won direction, narrative and performance awards.",
+      "explain": "GTA V took 869 days to reach the same number.",
       "current": true
     },
     {
-      "q": "Which star was revealed in The Witcher 4's new trailer?",
+      "q": "Whose Fortnite concert drew over 19 million concurrent players?",
       "options": [
+        "Travis Scott",
         "Taylor Swift",
-        "Keanu Reeves",
-        "Billie Eilish",
-        "Lady Gaga"
+        "Sabrina Carpenter",
+        "Drake"
       ],
       "answer": 3,
-      "explain": "One of the biggest surprises of the show.",
+      "explain": "Epic calls it the biggest event in Fortnite history.",
       "current": true
     },
     {
-      "q": "Which series got both a new game and a remake of the original announced?",
+      "q": "When does Newzoo now expect the next PlayStation and Xbox?",
       "options": [
-        "BioShock",
-        "Half-Life",
-        "Halo",
-        "Mass Effect"
+        "Late 2028",
+        "Late 2026",
+        "Late 2027",
+        "2030"
       ],
       "answer": 0,
-      "explain": "BioShock Memento Mori plus a remake of the 2007 original.",
+      "explain": "Rising memory and component prices pushed its forecast back.",
       "current": true
     }
   ],
   "numbers": [
     {
+      "label": "GTA VI copies (est.)",
+      "value": "61.8m"
+    },
+    {
+      "label": "GTA VI revenue (est.)",
+      "value": "US$5.4bn+"
+    },
+    {
       "label": "Game of the Year",
       "value": "Grand Theft Auto VI"
     },
     {
-      "label": "Best Independent Game",
-      "value": "Big Walk"
+      "label": "US Nov spending",
+      "value": "US$7.14bn (+31%)"
     },
     {
-      "label": "Best RPG",
-      "value": "The Blood of Dawnwalker"
-    },
-    {
-      "label": "GTA VI copies (est.)",
-      "value": "53m+ in ~9 days"
-    },
-    {
-      "label": "Metacritic",
-      "value": "99"
+      "label": "Drake Fortnite concert",
+      "value": "19m+ concurrent"
     }
   ]
 }

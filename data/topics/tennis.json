@@ -1,10 +1,10 @@
 {
   "slug": "tennis",
   "refresh": "weekly",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "topic": "Tennis",
   "category": "Sports",
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "tagline": "Four Grand Slams, one long season, and a new rivalry after the golden era.",
   "why": "Tennis is a global individual sport with a year-round tour, and its biggest events (the four Grand Slams) are cultural moments. After two decades of Federer, Nadal and Djokovic, a new generation led by Jannik Sinner and Carlos Alcaraz has taken over. It's an easy sport to talk about because the storylines are personal: rivalries, comebacks, ageing champions and rising stars.",
   "essentials": [
@@ -197,28 +197,28 @@
   ],
   "now": [
     {
-      "headline": "Kyrgios is back",
-      "detail": "After a one-month ban for cocaine use, Nick Kyrgios returned at a low-key team event in Frankston on 12 December, beating Omar Jasika 6-3. He and Matt Ebden lost their doubles."
+      "headline": "Kyrgios skips the wildcard race",
+      "detail": "Tennis Australia named its final Australian Open main-draw wildcards on 18 December, and Nick Kyrgios didn't apply for a singles one. He may still get a doubles wildcard."
     },
     {
-      "headline": "Wildcard decision looms",
-      "detail": "Kyrgios wants an Australian Open wildcard and hopes the comeback helps. Tennis Australia hasn't decided, and reports say a doubles wildcard is more likely."
+      "headline": "A spot kept for Serena?",
+      "detail": "One wildcard is still unfilled, possibly in case Serena Williams wants to play. She lost to Maya Joint at Wimbledon and played only doubles at the US Open."
     },
     {
-      "headline": "Is Serena coming back?",
-      "detail": "Serena Williams isn't on the Australian Open entry list, but Tennis Australia hasn't ruled out a wildcard after her name showed up in the anti-doping testing pool."
+      "headline": "Aussie wildcards",
+      "detail": "Tristan Schoolkate and Matthew Dellavedova are among the Australians handed main-draw wildcards."
     },
     {
-      "headline": "Italy win a fourth straight Davis Cup",
-      "detail": "Italy beat Spain 2-1 in Bologna on 29 November, with Lorenzo Musetti winning his singles and the deciding doubles with Andrea Vavassori."
+      "headline": "Hong Kong Open line-up",
+      "detail": "The ATP Hong Kong Open at Victoria Park runs 3-10 January, with Casper Ruud, Andrey Rublev, Karen Khachanov, Lorenzo Musetti and defending champion Alexander Bublik entered."
+    },
+    {
+      "headline": "The season starts on 1 January",
+      "detail": "The United Cup begins on 1 January in Perth and Sydney, and the Australian Open runs 17-31 January in Melbourne."
     },
     {
       "headline": "Zverev ends the year No. 1",
       "detail": "Alexander Zverev finishes 2026 as world No. 1 for the first time, after winning Roland Garros and the US Open. Carlos Alcaraz won the ATP Finals in Turin."
-    },
-    {
-      "headline": "Rybakina and Andreeva lead the women",
-      "detail": "Elena Rybakina won the Australian and US Opens and ends 2026 as WTA No. 1; 19-year-old Mirra Andreeva won the WTA Finals and is No. 2."
     }
   ],
   "local": [
@@ -400,39 +400,39 @@
       "explain": "The only grass Slam."
     },
     {
-      "q": "Where did Nick Kyrgios make his comeback on 12 December 2026?",
+      "q": "Why didn't Nick Kyrgios get an Australian Open singles wildcard?",
       "options": [
-        "Brisbane International",
-        "A team event in Frankston, Victoria",
-        "Kooyong Classic",
-        "United Cup in Sydney"
+        "He was turned down",
+        "He is injured",
+        "He didn't apply",
+        "He is suspended"
+      ],
+      "answer": 2,
+      "explain": "Tennis Australia's Paul Kilderry said he didn't apply.",
+      "current": true
+    },
+    {
+      "q": "When does the 2027 Australian Open start?",
+      "options": [
+        "10 January",
+        "17 January",
+        "24 January",
+        "3 January"
       ],
       "answer": 1,
-      "explain": "He beat Omar Jasika 6-3 at a low-key Tennis Victoria event in Frankston.",
+      "explain": "It runs 17-31 January.",
       "current": true
     },
     {
-      "q": "Who did Kyrgios beat in his comeback singles match?",
+      "q": "Who is the defending champion at the Hong Kong Open?",
       "options": [
-        "Omar Jasika",
-        "Alex de Minaur",
-        "Thanasi Kokkinakis",
-        "Jordan Thompson"
+        "Alexander Bublik",
+        "Lorenzo Musetti",
+        "Casper Ruud",
+        "Andrey Rublev"
       ],
       "answer": 0,
-      "explain": "Fellow Australian Omar Jasika, ranked around 234.",
-      "current": true
-    },
-    {
-      "q": "Which star has Tennis Australia not ruled out of the 2027 Australian Open after she appeared in the testing pool?",
-      "options": [
-        "Venus Williams",
-        "Ash Barty",
-        "Naomi Osaka",
-        "Serena Williams"
-      ],
-      "answer": 3,
-      "explain": "Serena isn't on the entry list, but a wildcard remains possible.",
+      "explain": "Bublik beat 2026 finalist Musetti.",
       "current": true
     }
   ],
@@ -442,20 +442,20 @@
       "value": "Alexander Zverev"
     },
     {
-      "label": "ATP Finals champion",
-      "value": "Carlos Alcaraz"
-    },
-    {
-      "label": "Davis Cup",
-      "value": "Italy (4th in a row)"
-    },
-    {
       "label": "WTA No. 1",
       "value": "Elena Rybakina"
     },
     {
+      "label": "ATP Finals champion",
+      "value": "Carlos Alcaraz"
+    },
+    {
+      "label": "Hong Kong Open",
+      "value": "3-10 Jan, Victoria Park"
+    },
+    {
       "label": "Australian Open 2027",
-      "value": "starts in January"
+      "value": "17-31 Jan"
     }
   ]
 }

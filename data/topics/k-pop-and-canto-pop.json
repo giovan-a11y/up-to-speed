@@ -1,10 +1,10 @@
 {
   "slug": "k-pop-and-canto-pop",
   "refresh": "weekly",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "topic": "K-pop and Canto-pop",
   "category": "Culture",
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "tagline": "Idols, fandoms, comeback stages and Hong Kong's own pop legends.",
   "why": "K-pop is a global cultural force, and Canto-pop is the soundtrack of Hong Kong. Fans follow groups closely, buy albums, attend concerts and debate who's best. In Hong Kong, Canto-pop has had a revival led by boy band MIRROR, while legends like Leslie Cheung and Anita Mui still define the city's culture. Knowing the key names and fan language makes music small talk easy.",
   "essentials": [
@@ -201,28 +201,28 @@
   ],
   "now": [
     {
-      "headline": "BTS pack out Kuala Lumpur",
-      "detail": "BTS's first Malaysia show in 11 years drew an estimated 92,000 to Bukit Jalil on 12 December, beating Coldplay's 81,812 at the same stadium. They played again on 13 December and hit Singapore from 17 December."
+      "headline": "BTS top Pollstar too",
+      "detail": "BTS are the first Korean act to top Pollstar's year-end Worldwide Top Touring Artists chart: 62 shows, about 3.82 million tickets and roughly US$771 million."
+    },
+    {
+      "headline": "Andy Lau's Coliseum marathon",
+      "detail": "Andy Lau's About Life tour opened at the Hong Kong Coliseum on 18 December and runs through 10 January."
+    },
+    {
+      "headline": "MAMA belongs to BTS and CORTIS",
+      "detail": "At the MAMA Awards in Osaka, BTS won Artist and Album of the Year (ARIRANG), CORTIS took Song of the Year for 'REDRED', and ENHYPEN won Fans' Choice."
+    },
+    {
+      "headline": "A packed January",
+      "detail": "Babymonster play AsiaWorld-Arena on 8-10 January, Joey Yung brings her Aura tour to Kai Tak on 18-24 January, and Gareth T plays the Coliseum on 20-23 January."
     },
     {
       "headline": "A US$586 million tour",
       "detail": "Billboard's year-end Top Tours chart credits BTS's ARIRANG stadium tour with US$586.3 million from 48 shows."
     },
     {
-      "headline": "ILLIT on top",
-      "detail": "ILLIT's 'You're Under Arrest' is No. 1 on Soompi's K-pop chart for a third week, ahead of RESCENE's 'With' and A2O LITE's 'NEON'."
-    },
-    {
-      "headline": "BIGBANG climbing",
-      "detail": "BIGBANG's 'GiiiRIP' jumped to No. 5 as the group played Tokyo Dome on 13 December."
-    },
-    {
       "headline": "Aaron Kwok rings in 2027 at Kai Tak",
       "detail": "Aaron Kwok plays Kai Tak Stadium on New Year's Eve (9:30pm) and 1 January, with tickets from HK$480 to HK$1,680."
-    },
-    {
-      "headline": "BTS at Kai Tak in March",
-      "detail": "BTS play Kai Tak Stadium on 4, 6 and 7 March 2027, tickets HK$799 to HK$3,299."
     }
   ],
   "local": [
@@ -404,54 +404,54 @@
       "explain": "YG Entertainment."
     },
     {
-      "q": "About how many fans saw BTS's first night in Kuala Lumpur?",
+      "q": "Who won Song of the Year at the 2026 MAMA Awards?",
       "options": [
-        "40,000",
-        "60,000",
-        "92,000",
-        "150,000"
-      ],
-      "answer": 2,
-      "explain": "It beat Coldplay's record at Bukit Jalil.",
-      "current": true
-    },
-    {
-      "q": "Whose song 'You're Under Arrest' topped the K-pop chart in mid-December?",
-      "options": [
+        "BTS",
+        "CORTIS",
         "IVE",
-        "ILLIT",
-        "aespa",
-        "NewJeans"
+        "ENHYPEN"
       ],
       "answer": 1,
-      "explain": "Three weeks at No. 1 on Soompi's chart.",
+      "explain": "For 'REDRED'; BTS won Artist and Album of the Year.",
       "current": true
     },
     {
-      "q": "Which Canto-pop king plays Kai Tak Stadium over New Year?",
+      "q": "Where is Andy Lau's About Life run in Hong Kong?",
       "options": [
-        "Aaron Kwok",
-        "Andy Lau",
-        "Jacky Cheung",
-        "Leon Lai"
+        "Kai Tak Stadium",
+        "AsiaWorld-Arena",
+        "Hong Kong Coliseum",
+        "Queen Elizabeth Stadium"
+      ],
+      "answer": 2,
+      "explain": "It runs from 18 December to 10 January.",
+      "current": true
+    },
+    {
+      "q": "Roughly how many tickets did BTS sell in Pollstar's 2026 year?",
+      "options": [
+        "3.8 million",
+        "1.2 million",
+        "2.1 million",
+        "5.5 million"
       ],
       "answer": 0,
-      "explain": "Shows on 31 December and 1 January.",
+      "explain": "About 60,000 per show across 62 shows.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "BTS KL crowd (night 1)",
-      "value": "~92,000"
+      "label": "BTS 2026 gross (Pollstar)",
+      "value": "~US$771m, 62 shows"
     },
     {
-      "label": "ARIRANG tour gross",
-      "value": "US$586.3m (48 shows)"
+      "label": "Billboard year-end",
+      "value": "BTS, US$586.3m"
     },
     {
-      "label": "K-pop No. 1",
-      "value": "ILLIT, 'You're Under Arrest'"
+      "label": "Andy Lau, Coliseum",
+      "value": "18 Dec – 10 Jan"
     },
     {
       "label": "Aaron Kwok at Kai Tak",

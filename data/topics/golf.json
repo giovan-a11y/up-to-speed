@@ -1,10 +1,10 @@
 {
   "slug": "golf",
   "refresh": "weekly",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "topic": "Golf",
   "category": "Sports",
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "tagline": "Four majors, one tiny ball, and a sport that's half networking.",
   "why": "Golf is both a pro sport with global superstars and a social and business ritual, especially in Hong Kong where club memberships are status symbols. Pro golf has been through a civil war since Saudi-backed LIV Golf launched in 2022. Even if you don't play, knowing the majors, the big names and a bit of vocabulary makes you fluent at the 19th hole.",
   "essentials": [
@@ -201,28 +201,28 @@
   ],
   "now": [
     {
-      "headline": "Fitzpatrick and Woad win in Naples",
-      "detail": "England's Alex Fitzpatrick and Lottie Woad won the mixed Grant Thornton Invitational in Florida on 13 December at 28 under, tying the event record, two ahead of Jacob Bridgeman and Esther Henseleit. Each takes home US$515,000."
+      "headline": "The Duvals win the PNC",
+      "detail": "David Duval and son Brady won the PNC Championship in Orlando on 20 December at 27 under, after an opening 58."
     },
     {
-      "headline": "A team double",
-      "detail": "Fitzpatrick also won this year's Zurich Classic with his brother Matt, so he has both of the PGA Tour's team titles in one year. He finished with a 20-foot birdie putt."
+      "headline": "No Woods this year",
+      "detail": "Tiger and Charlie Woods skipped the PNC. Tiger, back at the Hero World Challenge, says 2027 is 'quite open'."
+    },
+    {
+      "headline": "LIV's unpaid bills",
+      "detail": "After LIV Golf's collapse, Ian Poulter publicly urged LIV and Saudi Arabia's PIF to clear debts owed to small vendors."
     },
     {
       "headline": "Scheffler makes Hero history",
       "detail": "Scottie Scheffler won the Hero World Challenge in the Bahamas on 6 December at 22 under, the first three-time winner of Tiger Woods' event."
     },
     {
-      "headline": "Tiger's rusty return",
-      "detail": "Woods played his first event since the 2024 Open and finished last of the field at 12 over."
+      "headline": "Fitzpatrick and Woad win in Naples",
+      "detail": "England's Alex Fitzpatrick and Lottie Woad won the mixed Grant Thornton Invitational in Florida on 13 December at 28 under, tying the event record, two ahead of Jacob Bridgeman and Esther Henseleit. Each takes home US$515,000."
     },
     {
       "headline": "Niemann wins the Australian Open",
       "detail": "Joaquin Niemann beat Japan's Ryo Hisatsune in a play-off at Kingston Heath, both on 14 under."
-    },
-    {
-      "headline": "US seniors win the Champions Cup",
-      "detail": "The US won the Skechers World Champions Cup in Clearwater on 6 December, with George McNeill scoring a record 63½ points."
     }
   ],
   "local": [
@@ -404,46 +404,46 @@
       "explain": "The 2021 Masters."
     },
     {
-      "q": "Who won the 2026 Grant Thornton Invitational?",
+      "q": "Who won the 2026 PNC Championship?",
       "options": [
-        "Nelly Korda & partner",
-        "Alex Fitzpatrick & Lottie Woad",
-        "Akshay Bhatia & Ruoning Yin",
-        "Jacob Bridgeman & Esther Henseleit"
+        "Team Woods",
+        "Team Duval",
+        "Team Goosen",
+        "Team Stenson"
       ],
       "answer": 1,
-      "explain": "The English pair won by two shots at 28 under.",
+      "explain": "David and Brady Duval, at 27 under.",
       "current": true
     },
     {
-      "q": "Which team event did Alex Fitzpatrick win earlier in 2026 with his brother Matt?",
+      "q": "What did Team Duval shoot in the first round of the PNC?",
       "options": [
-        "The Ryder Cup",
-        "The Zurich Classic of New Orleans",
-        "The PNC Championship",
-        "The Presidents Cup"
-      ],
-      "answer": 1,
-      "explain": "That makes it a team double in one season.",
-      "current": true
-    },
-    {
-      "q": "What was Fitzpatrick and Woad's winning score?",
-      "options": [
-        "22 under",
-        "25 under",
-        "28 under",
-        "31 under"
+        "62",
+        "60",
+        "58",
+        "59"
       ],
       "answer": 2,
-      "explain": "28 under tied the tournament record.",
+      "explain": "A 58 in the scramble format.",
+      "current": true
+    },
+    {
+      "q": "Which pair did NOT play the 2026 PNC Championship?",
+      "options": [
+        "The Duvals",
+        "The Goosens",
+        "The Stensons",
+        "Tiger and Charlie Woods"
+      ],
+      "answer": 3,
+      "explain": "The Woods skipped it this year.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "Grant Thornton Invitational",
-      "value": "Fitzpatrick & Woad, -28"
+      "label": "PNC Championship",
+      "value": "Team Duval, -27"
     },
     {
       "label": "Hero World Challenge",

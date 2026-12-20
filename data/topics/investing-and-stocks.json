@@ -1,10 +1,10 @@
 {
   "slug": "investing-and-stocks",
   "refresh": "weekly",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "topic": "Investing and stocks",
   "category": "Money",
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "tagline": "Indexes, AI stocks, interest rates, and the eternal question: what are you buying?",
   "why": "Everyone in Hong Kong has an opinion on the market, from the Hang Seng to US tech stocks. Investing talk is about what's going up, what the central banks will do, and whether something is a bubble. You don't need to give advice; you just need to understand the vocabulary, the big names and the main schools of thought so you can follow along and ask good questions.",
   "essentials": [
@@ -205,28 +205,28 @@
   ],
   "now": [
     {
-      "headline": "The Fed hikes again",
-      "detail": "The Fed raised rates by a quarter point to 4.00-4.25% on 9 December in a 12-0 vote, its second hike in three meetings. Officials' median forecast now sees 4.6% by the end of 2027."
+      "headline": "Wall Street bounces back",
+      "detail": "The S&P 500 rose 3.3% in the week to 18 December, closing at 7,301, and the Nasdaq jumped 5.5% to 24,888."
     },
     {
-      "headline": "A 1,586-point drop",
-      "detail": "On 10 December the Dow fell 1,586 points (3.1%), the S&P 500 2.9% and the Nasdaq 3.0%, on sticky inflation, a hawkish Fed and doubts about AI spending."
+      "headline": "From near-correction to rally",
+      "detail": "Early in the week the S&P 500 was nearly 12% below its record; three straight up days, its best run in about 20 months, left it within 6.6%."
     },
     {
-      "headline": "A rough week overall",
-      "detail": "The S&P 500 fell 3.2% on the week to 7,066, the Dow 3.5% to 48,994 and the Nasdaq 2.5% to 23,588. The VIX fear gauge rose to about 23."
+      "headline": "Fed hawks keep talking",
+      "detail": "New York Fed's John Williams called for 'some further tightening' and St. Louis Fed's Alberto Musalem for 'a few more' hikes. Markets put about 85% odds on a January hike, and the 10-year yield is near 5.0%."
     },
     {
-      "headline": "Nvidia's bad week",
-      "detail": "Nvidia filed its delayed quarterly report on 9 December, cut Jensen Huang's salary to US$1 and warned that cash-strapped smaller cloud providers could slow AI building. The shares fell 8% on the week to US$127.53."
+      "headline": "Hang Seng stuck near 22,000",
+      "detail": "The Hang Seng closed at 22,006.64 on 18 December, its first gain in four sessions but about 1% lower on the week."
     },
     {
-      "headline": "Remembering Buffett",
-      "detail": "Warren Buffett died on 1 December at 96. Greg Abel runs Berkshire Hathaway as CEO and Howard Buffett is chairman."
+      "headline": "Japan's 31-year high",
+      "detail": "The Bank of Japan raised rates to 1.50% on 18 December, the highest since 1995, with the yen still weak near 161.7 per dollar."
     },
     {
-      "headline": "Hang Seng slips again",
-      "detail": "Hong Kong's Hang Seng fell 0.9% on 11 December to 22,227, a third straight drop and its lowest close since late November, as HSBC raised its prime rate for the first time in three years."
+      "headline": "Gold slides",
+      "detail": "Gold fell to about US$3,654 an ounce, down 15.4% this year as rates and the dollar rise."
     }
   ],
   "local": [
@@ -412,62 +412,62 @@
       "explain": "The Hongkong and Shanghai Banking Corporation."
     },
     {
-      "q": "What is the US Fed funds target range after the 9 December 2026 hike?",
+      "q": "How much did the Nasdaq gain in the week to 18 December 2026?",
       "options": [
-        "3.50-3.75%",
-        "4.00-4.25%",
-        "4.50-4.75%",
-        "5.25-5.50%"
-      ],
-      "answer": 1,
-      "explain": "A quarter-point rise, approved 12-0.",
-      "current": true
-    },
-    {
-      "q": "Roughly how far did the Dow fall on 10 December 2026?",
-      "options": [
-        "300 points",
-        "800 points",
-        "1,586 points",
-        "2,500 points"
+        "1.2%",
+        "3.3%",
+        "5.5%",
+        "8.1%"
       ],
       "answer": 2,
-      "explain": "A 3.1% drop on inflation, Fed and AI-spending worries.",
+      "explain": "It closed at 24,888.",
       "current": true
     },
     {
-      "q": "What did Nvidia cut Jensen Huang's salary to?",
+      "q": "What did the Bank of Japan raise its rate to on 18 December 2026?",
       "options": [
-        "US$1",
-        "US$1 million",
-        "Half his old salary",
-        "It froze it"
+        "0.75%",
+        "1.00%",
+        "1.25%",
+        "1.50%"
+      ],
+      "answer": 3,
+      "explain": "The highest since 1995.",
+      "current": true
+    },
+    {
+      "q": "Roughly where is the US 10-year Treasury yield?",
+      "options": [
+        "5.0%",
+        "3.0%",
+        "4.0%",
+        "6.0%"
       ],
       "answer": 0,
-      "explain": "It came with the delayed quarterly filing on 9 December.",
+      "explain": "It rose about 0.1 points this week to around 5.0%.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "S&P 500",
-      "value": "7,066 (-3.2% on the week)"
+      "value": "7,301 (+3.3% on the week)"
     },
     {
       "label": "Nasdaq",
-      "value": "23,588 (-2.5%)"
+      "value": "24,888 (+5.5%)"
     },
     {
       "label": "Dow",
-      "value": "48,994 (-3.5%)"
+      "value": "49,575 (+1.2%)"
     },
     {
       "label": "Hang Seng",
-      "value": "22,227 (11 Dec)"
+      "value": "22,007 (18 Dec)"
     },
     {
-      "label": "Nvidia",
-      "value": "US$127.53"
+      "label": "US 10-year yield",
+      "value": "~5.0%"
     },
     {
       "label": "Fed funds rate",

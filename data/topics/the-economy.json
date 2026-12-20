@@ -1,10 +1,10 @@
 {
   "slug": "the-economy",
   "refresh": "weekly",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "topic": "The economy",
   "category": "Money",
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "tagline": "Interest rates, tariffs, China's slowdown, and why your coffee costs more.",
   "why": "The economy is the backdrop to everyone's job, rent and investments, and in Hong Kong it's shaped by both the US (through the dollar peg) and mainland China. Economic small talk is about whether things are getting better or worse, interest rates, trade wars, and local issues like retail, tourism and people spending weekends in Shenzhen. You don't need to be an economist, just able to follow the main forces.",
   "essentials": [
@@ -181,28 +181,28 @@
   ],
   "now": [
     {
-      "headline": "The Fed hikes",
-      "detail": "The Fed raised rates by a quarter point to 4.00-4.25% on 9 December and projects two more quarter-point rises in 2027."
+      "headline": "Japan's highest rates since 1995",
+      "detail": "The Bank of Japan raised its policy rate to 1.50% on 18 December."
     },
     {
-      "headline": "Inflation still 3.7%",
-      "detail": "US November inflation was 3.7% on the year, even though prices dipped 0.1% in the month thanks to cheaper fuel. Core inflation was 2.9%."
+      "headline": "ECB hikes, BoE splits",
+      "detail": "The ECB raised its deposit rate to 2.75% on 17 December, its third hike this year. The Bank of England held at 4.00%, but only by 5 votes to 4."
     },
     {
-      "headline": "Oil slumps on peace hopes",
-      "detail": "Brent fell about 7.5% on the week to US$84.77 a barrel and WTI to US$77.20, the lowest since August, on hopes of Middle East de-escalation after a US House vote to limit military involvement in Iran and Gadi Eisenkot replacing Benjamin Netanyahu as Israel's prime minister."
+      "headline": "Oil back above US$90",
+      "detail": "Brent rose 6.4% on the week to about US$90 after tanker attacks in the Persian Gulf and a US blockade of sanctioned Venezuelan tankers. WTI settled at US$81.25."
     },
     {
-      "headline": "Hong Kong rates go up",
-      "detail": "The HKMA raised its base rate by 0.25 points on 10 December, and HSBC lifted its prime rate by 0.125 points to 5.125% from 11 December, its first rise in more than three years. Bank of China and Standard Chartered follow on 14 December."
+      "headline": "US prices still hot",
+      "detail": "US producer prices were up 5.7% on the year in November, and core PPI rose 0.4% in the month, double what was expected. Retail sales were flat on the month but up 6.2% on the year."
     },
     {
-      "headline": "China's export boom",
-      "detail": "China's November exports jumped 30.2% on the year and imports 41.8%, putting its trade surplus on track for a record year. Consumer prices rose 0.6% and factory-gate prices 5.3%."
+      "headline": "More Fed hikes coming?",
+      "detail": "Fed officials John Williams and Alberto Musalem both signalled more tightening, and markets see about an 85% chance of a January hike."
     },
     {
-      "headline": "Hong Kong data due",
-      "detail": "HK's Q3 GDP grew 5.2% on the year. November unemployment (last 3.8%) is due on 17 December and inflation (last 2.2%) on 21 December."
+      "headline": "China's rate watch",
+      "detail": "Mainland stocks are down about 9% (Shanghai) and 14% (CSI 300) this year, and markets are watching the PBOC's 21 December loan prime rate decision for a cut."
     }
   ],
   "local": [
@@ -387,66 +387,66 @@
       "explain": "Paul Chan."
     },
     {
-      "q": "What was US consumer price inflation in November 2026?",
+      "q": "The Bank of Japan's new 1.50% rate is its highest since when?",
       "options": [
-        "2.1%",
-        "2.9%",
-        "3.7%",
-        "4.5%"
-      ],
-      "answer": 2,
-      "explain": "Headline CPI was 3.7% a year; core was 2.9%.",
-      "current": true
-    },
-    {
-      "q": "What is HSBC's Hong Kong prime rate after its December 2026 rise?",
-      "options": [
-        "5.125%",
-        "5.875%",
-        "4.5%",
-        "6.25%"
-      ],
-      "answer": 0,
-      "explain": "It went up by 0.125 points, the first increase in over three years.",
-      "current": true
-    },
-    {
-      "q": "Why did oil fall about 7% in the week to 11 December 2026?",
-      "options": [
-        "OPEC raised output",
-        "Hopes of Middle East de-escalation",
-        "A US recession was declared",
-        "A mild hurricane season"
+        "1985",
+        "1995",
+        "2005",
+        "2008"
       ],
       "answer": 1,
-      "explain": "A US House vote on Iran and a new Israeli PM raised peace hopes.",
+      "explain": "It raised rates on 18 December 2026.",
+      "current": true
+    },
+    {
+      "q": "How did the Bank of England vote on 17 December 2026?",
+      "options": [
+        "9-0 to hold",
+        "7-2 to cut",
+        "5-4 to hold",
+        "5-4 to hike"
+      ],
+      "answer": 2,
+      "explain": "Four members wanted a hike to 4.25%.",
+      "current": true
+    },
+    {
+      "q": "What is the ECB's deposit rate after its December 2026 hike?",
+      "options": [
+        "2.75%",
+        "2.25%",
+        "3.25%",
+        "4.00%"
+      ],
+      "answer": 0,
+      "explain": "Its third hike of the year.",
       "current": true
     }
   ],
   "numbers": [
     {
+      "label": "Brent crude",
+      "value": "~US$90"
+    },
+    {
+      "label": "Bank of Japan",
+      "value": "1.50%"
+    },
+    {
+      "label": "ECB deposit rate",
+      "value": "2.75%"
+    },
+    {
+      "label": "Bank of England",
+      "value": "4.00% (5-4 hold)"
+    },
+    {
+      "label": "US PPI (Nov)",
+      "value": "+5.7% y/y"
+    },
+    {
       "label": "Fed funds rate",
       "value": "4.00-4.25%"
-    },
-    {
-      "label": "US CPI (Nov)",
-      "value": "3.7% y/y"
-    },
-    {
-      "label": "Brent crude",
-      "value": "US$84.77"
-    },
-    {
-      "label": "HSBC prime rate",
-      "value": "5.125%"
-    },
-    {
-      "label": "China exports (Nov)",
-      "value": "+30.2% y/y"
-    },
-    {
-      "label": "HK Q3 GDP",
-      "value": "+5.2% y/y"
     }
   ]
 }

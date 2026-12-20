@@ -1,10 +1,10 @@
 {
   "slug": "films-and-tv-series",
   "refresh": "weekly",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "topic": "Films and TV series",
   "category": "Culture",
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "tagline": "What everyone's streaming, the films worth seeing, and Hong Kong cinema's comeback.",
   "why": "'Watched anything good lately?' is the safest question in small talk. Streaming has turned TV into a global water-cooler, with Korean, Japanese and Hong Kong shows competing with Hollywood. Knowing the big franchises, the prestige series, the directors people admire and what's trending lets you recommend, react and swap opinions easily.",
   "essentials": [
@@ -197,24 +197,24 @@
   ],
   "now": [
     {
-      "headline": "Zero A.D. ends the Hunger Games run",
-      "detail": "Angel Studios' Nativity thriller Zero A.D. opened at No. 1 in the US with about US$14 million on 11-13 December, Angel's first No. 1 opening."
+      "headline": "Doomsday breaks the record",
+      "detail": "Avengers: Doomsday opened to an estimated US$365 million in North America, the biggest debut ever, ahead of Spider-Man: Brand New Day (US$360.1m) and Endgame (US$357.1m)."
     },
     {
-      "headline": "Hunger Games passes US$550 million",
-      "detail": "Sunrise on the Reaping made US$13.2 million (down 40%) for US$289.9 million in the US and about US$555 million worldwide."
+      "headline": "Nearly a billion worldwide",
+      "detail": "Doomsday's US$975 million global opening is second only to Endgame's US$1.22 billion."
     },
     {
-      "headline": "The holiday line-up",
-      "detail": "Focker-In-Law made US$6 million (US$63.9 million total), Hexed US$4.5 million (US$47.8 million) and Ebenezer US$3.6 million (US$60 million)."
+      "headline": "Biggest single day ever",
+      "detail": "It made US$180 million on Friday including US$75 million from previews, beating Brand New Day's US$169.8 million."
     },
     {
-      "headline": "'Dunesday' is Friday",
-      "detail": "Avengers: Doomsday and Dune: Part Three both open on 18 December, and cinemas are bracing for a 'Dunesday' rush, with projections for the pair topping US$1 billion combined worldwide."
+      "headline": "Dune: Part Three holds its own",
+      "detail": "Dune: Part Three opened to about US$78 million in North America and US$181 million worldwide on 'Dunesday' weekend."
     },
     {
-      "headline": "Violent Night 2 fades",
-      "detail": "David Harbour's Santa sequel opened soft the week before with about US$7.5 million."
+      "headline": "China turns out",
+      "detail": "Doomsday took US$70.5 million in China by Friday alone, its biggest market, followed by the UK."
     }
   ],
   "local": [
@@ -396,58 +396,62 @@
       "explain": "A record-breaking action film."
     },
     {
-      "q": "Which film ended The Hunger Games: Sunrise on the Reaping's run at No. 1?",
+      "q": "Roughly what did Avengers: Doomsday make in its North American opening weekend?",
       "options": [
-        "Violent Night 2",
-        "Hexed",
-        "Zero A.D.",
-        "Focker-In-Law"
-      ],
-      "answer": 2,
-      "explain": "It opened with about US$14 million on 11-13 December.",
-      "current": true
-    },
-    {
-      "q": "Which studio released Zero A.D.?",
-      "options": [
-        "Disney",
-        "Angel Studios",
-        "A24",
-        "Lionsgate"
+        "US$265 million",
+        "US$365 million",
+        "US$465 million",
+        "US$180 million"
       ],
       "answer": 1,
-      "explain": "It's Angel's first No. 1 opening.",
+      "explain": "An all-time record before inflation.",
       "current": true
     },
     {
-      "q": "When do Avengers: Doomsday and Dune: Part Three open?",
+      "q": "Whose opening-day record did Doomsday break?",
       "options": [
-        "4 December",
-        "11 December",
-        "25 December",
-        "18 December"
+        "Avengers: Endgame",
+        "Avatar: Fire and Ash",
+        "Spider-Man: Brand New Day",
+        "Barbie"
+      ],
+      "answer": 2,
+      "explain": "US$180 million beat Brand New Day's US$169.8 million.",
+      "current": true
+    },
+    {
+      "q": "Which film still has the biggest worldwide opening ever?",
+      "options": [
+        "Avengers: Doomsday",
+        "Spider-Man: No Way Home",
+        "Avengers: Infinity War",
+        "Avengers: Endgame"
       ],
       "answer": 3,
-      "explain": "Same-day releases dubbed 'Dunesday'.",
+      "explain": "Endgame's US$1.22 billion beats Doomsday's US$975 million.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "US No. 1",
-      "value": "Zero A.D., ~US$14m"
+      "label": "Doomsday US opening",
+      "value": "US$365m (record)"
     },
     {
-      "label": "Hunger Games US total",
-      "value": "US$289.9m"
+      "label": "Doomsday worldwide",
+      "value": "US$975m"
     },
     {
-      "label": "Hunger Games worldwide",
-      "value": "~US$555m"
+      "label": "Dune: Part Three US",
+      "value": "US$78m"
     },
     {
-      "label": "Doomsday & Dune 3",
-      "value": "18 Dec"
+      "label": "Dune: Part Three worldwide",
+      "value": "US$181m"
+    },
+    {
+      "label": "Doomsday opening day",
+      "value": "US$180m (record)"
     }
   ]
 }

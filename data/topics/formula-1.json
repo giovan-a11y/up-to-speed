@@ -1,10 +1,10 @@
 {
   "slug": "formula-1",
   "refresh": "weekly",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "topic": "Formula 1",
   "category": "Sports",
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "tagline": "Twenty-two drivers, 11 teams, 24 races, and more politics than a royal court.",
   "why": "Formula 1 is the top level of single-seater motor racing: the fastest circuit cars on earth, racing on a calendar that spans five continents from March to December. Netflix's Drive to Survive (2019 onward) and the 2025 Brad Pitt film F1 turned it into a mainstream obsession. Fans love the driver rivalries, the engineering arms race and the team drama as much as the racing itself.",
   "essentials": [
@@ -229,28 +229,28 @@
   ],
   "now": [
     {
-      "headline": "Hadjar tops the last test",
-      "detail": "At the Abu Dhabi post-season test on 8 December, Isack Hadjar drove all day for Red Bull and set the fastest time, 1:24.870 over 113 laps. Lando Norris was second and Mercedes junior Frederik Vesti third; Max Verstappen skipped it."
+      "headline": "Vasseur quits Ferrari",
+      "detail": "Fred Vasseur resigned as Ferrari team principal on 14 December with immediate effect, citing personal reasons. CEO Benedetto Vigna is in charge for now, and a new boss will be named before 2027; Christian Horner has said he is interested."
     },
     {
-      "headline": "Ferrari's engine headaches",
-      "detail": "Charles Leclerc and Lewis Hamilton both lost hours to power-unit problems, and Hamilton was slowest of the 27 drivers after just 20 laps. Teams were trying Pirelli's softer 2027 tyres, so the times don't mean much."
+      "headline": "Ferrari's long wait",
+      "detail": "Ferrari finished second to Mercedes in 2026, now 18 years without a title, and Vasseur took flak for the Hamilton-Leclerc clashes in Mexico and Las Vegas."
+    },
+    {
+      "headline": "Lambiase leaves Red Bull",
+      "detail": "Verstappen's long-time engineer Gianpiero Lambiase had his last day on 15 December and joins McLaren as chief racing officer on 1 July 2027. Tom Hart becomes Verstappen's race engineer."
+    },
+    {
+      "headline": "Antonelli the youngest champ",
+      "detail": "Mercedes' Kimi Antonelli won the 2026 title at 20, the youngest champion ever, with 442 points and 10 wins, 101 clear of Verstappen."
     },
     {
       "headline": "The 2027 grid barely changes",
       "detail": "Haas is the only team with a new line-up: F2 driver Rafael Camara replaces Esteban Ocon alongside Ollie Bearman. Everyone else keeps their 2026 pairing, and Fernando Alonso stays at Aston Martin for another year."
     },
     {
-      "headline": "New F2 champ eyes Alpine",
-      "detail": "Irishman Alex Dunne, the 2026 F2 champion, is reportedly in talks to be Alpine's 2027 reserve driver. Pierre Gasly and Franco Colapinto keep the race seats."
-    },
-    {
-      "headline": "Verstappen's finale win",
-      "detail": "Max Verstappen won the Abu Dhabi GP on 6 December with a last-lap pass on Oscar Piastri, and Norris's post-race penalty handed Red Bull third in the teams' table by one point, 485 to 484."
-    },
-    {
-      "headline": "Antonelli the youngest champ",
-      "detail": "Mercedes' Kimi Antonelli won the 2026 title at 20, the youngest champion ever, with 442 points and 10 wins, 101 clear of Verstappen."
+      "headline": "Hadjar tops the last test",
+      "detail": "At the Abu Dhabi post-season test on 8 December, Isack Hadjar drove all day for Red Bull and set the fastest time, 1:24.870 over 113 laps. Lando Norris was second and Mercedes junior Frederik Vesti third; Max Verstappen skipped it."
     }
   ],
   "local": [
@@ -441,39 +441,39 @@
       "explain": "Macau's Guia circuit hosts F3, GT and motorbike races."
     },
     {
-      "q": "Who set the fastest time at the Abu Dhabi post-season test on 8 December 2026?",
+      "q": "Who is running Ferrari's F1 team after Fred Vasseur's resignation?",
       "options": [
-        "Lando Norris",
-        "Isack Hadjar",
-        "Kimi Antonelli",
-        "Charles Leclerc"
+        "John Elkann",
+        "Benedetto Vigna",
+        "Christian Horner",
+        "Mattia Binotto"
       ],
       "answer": 1,
-      "explain": "Hadjar did 113 laps for Red Bull and topped the day with a 1:24.870.",
+      "explain": "The Ferrari CEO is in interim charge until a new team principal is named.",
       "current": true
     },
     {
-      "q": "Which team is the only one changing its driver line-up for 2027?",
+      "q": "Which team is Gianpiero Lambiase joining?",
       "options": [
-        "Haas",
         "Ferrari",
+        "Aston Martin",
         "McLaren",
-        "Alpine"
+        "Cadillac"
       ],
-      "answer": 0,
-      "explain": "Rafael Camara replaces Esteban Ocon at Haas; every other team keeps its 2026 pair.",
+      "answer": 2,
+      "explain": "As chief racing officer from 1 July 2027.",
       "current": true
     },
     {
-      "q": "Who won the 2026 Formula 2 title?",
+      "q": "Who becomes Max Verstappen's race engineer in 2027?",
       "options": [
-        "Gabriele Mini",
-        "Kush Maini",
-        "Rafael Camara",
-        "Alex Dunne"
+        "Tom McCullough",
+        "Hugh Bird",
+        "Simon Rennie",
+        "Tom Hart"
       ],
       "answer": 3,
-      "explain": "Irishman Alex Dunne won it in Abu Dhabi and is reportedly talking to Alpine about a reserve role.",
+      "explain": "McCullough becomes Red Bull's head of racing.",
       "current": true
     }
   ],
@@ -491,12 +491,12 @@
       "value": "Mercedes, 734"
     },
     {
-      "label": "Abu Dhabi test, fastest",
-      "value": "Isack Hadjar, 1:24.870"
+      "label": "Ferrari interim boss",
+      "value": "Benedetto Vigna (CEO)"
     },
     {
-      "label": "Only 2027 rookie",
-      "value": "Rafael Camara (Haas)"
+      "label": "Ferrari title drought",
+      "value": "18 years"
     }
   ],
   "deep": [

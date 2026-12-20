@@ -1,10 +1,10 @@
 {
   "slug": "ai",
   "refresh": "weekly",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "topic": "AI",
   "category": "Tech",
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "tagline": "Chatbots, chips and the trillion-dollar race everyone has an opinion on.",
   "why": "Artificial intelligence went from a research topic to everyday life when ChatGPT launched in late 2022. Now it's in workplaces, phones and the stock market, and everyone talks about which tools they use, whether AI will take jobs, and how fast it's improving. You don't need to be technical; knowing the key players, terms and debates is enough to hold your own.",
   "essentials": [
@@ -189,28 +189,28 @@
   ],
   "now": [
     {
-      "headline": "GPT-6.3 Astra arrives",
-      "detail": "OpenAI released GPT-6.3 Astra on 11 December. It handles video and audio natively, keeps the same API price (US$8/US$40 per million tokens) and edges Claude Fable 5.2 on Terminal-Bench 4.1, 67.3% to 65.8%, at a fraction of the cost per task."
+      "headline": "Anthropic draws a line",
+      "detail": "Anthropic says its next Opus model will refuse work on pretraining large language models (data, tokenizers, architectures, optimizers, scaling); blocked requests fall back to Claude Opus 5.5."
+    },
+    {
+      "headline": "OpenAI's new voice",
+      "detail": "OpenAI launched GPT-Live-1.2 on 18 December, a full-duplex voice model that can also see video. It's ChatGPT's new default voice, with 41 voices in 11 languages."
+    },
+    {
+      "headline": "Google goes cheap",
+      "detail": "Google's Gemini Helium costs US$1.50/US$7.50 per million tokens with a 1M-token context, and Google says its Gemini Titanium security model has found over 100 zero-day bugs."
+    },
+    {
+      "headline": "Apple Intelligence reaches China",
+      "detail": "Apple Intelligence launched in mainland China on 15 December with Alibaba's Qwen built into Siri and Writing Tools, though the next-generation Siri is held back."
+    },
+    {
+      "headline": "Lawsuits pile up",
+      "detail": "Newsweek filed the first US publisher copyright class action against OpenAI, and four US state attorneys general sued to halt training of new frontier models."
     },
     {
       "headline": "Amodei is Person of the Year",
       "detail": "Time named Anthropic CEO Dario Amodei its 2026 Person of the Year on 10 December."
-    },
-    {
-      "headline": "Anthropic slows down",
-      "detail": "Anthropic pushed pretraining of its next frontier model to January, said the risk of automated AI research has moved from low to uncertain, and is testing a 14-day wait before new models are used for capabilities research. It also barred Claude from research into breaking widely used encryption."
-    },
-    {
-      "headline": "Nvidia pays the price",
-      "detail": "After its delayed filing, Nvidia cut Jensen Huang's salary to US$1. Huang told a House committee Nvidia will keep ownership of systems sold to regional cloud providers to stop chips being diverted, and the shares fell 5.5% that day."
-    },
-    {
-      "headline": "AI funding jitters",
-      "detail": "Nscale paused a West Virginia data-centre campus linked to Anthropic while it looks for funding, and Nvidia warned that cash-strapped 'neoclouds' could slow AI building."
-    },
-    {
-      "headline": "Images and lawsuits",
-      "detail": "Google launched its Nano Banana 3 image model with layers and transparency, and the New York Times sued SpaceX's AI unit, claiming Grok infringes its copyright."
     }
   ],
   "local": [
@@ -391,62 +391,62 @@
       "explain": "Nobel laureate 2024."
     },
     {
-      "q": "Who did Time name its 2026 Person of the Year?",
+      "q": "What kind of work will Anthropic's next Opus model refuse?",
       "options": [
-        "Sam Altman",
-        "Jensen Huang",
-        "Dario Amodei",
-        "Demis Hassabis"
-      ],
-      "answer": 2,
-      "explain": "The Anthropic CEO was named on 10 December.",
-      "current": true
-    },
-    {
-      "q": "What did OpenAI release on 11 December 2026?",
-      "options": [
-        "GPT-6.3 Astra",
-        "GPT-7",
-        "o5",
-        "GPT-6.2 Cyber"
-      ],
-      "answer": 0,
-      "explain": "Its new flagship handles video and audio natively.",
-      "current": true
-    },
-    {
-      "q": "What did Anthropic bar Claude from helping with on 8 December?",
-      "options": [
-        "Biology homework",
-        "Research into breaking widely used encryption",
-        "Political ads",
-        "Chip design"
+        "Writing code",
+        "Pretraining large language models",
+        "Generating images",
+        "Medical advice"
       ],
       "answer": 1,
-      "explain": "It followed the quantum code-breaking scare.",
+      "explain": "Other machine-learning work is unaffected.",
+      "current": true
+    },
+    {
+      "q": "Which Google model is priced at US$1.50 per million input tokens?",
+      "options": [
+        "Gemini Titanium",
+        "Gemini Neon",
+        "Gemini Hydrogen",
+        "Gemini Helium"
+      ],
+      "answer": 3,
+      "explain": "Google says it uses 40% fewer output tokens than Hydrogen.",
+      "current": true
+    },
+    {
+      "q": "Whose AI model powers Apple Intelligence in mainland China?",
+      "options": [
+        "Baidu's Ernie",
+        "DeepSeek",
+        "Alibaba's Qwen",
+        "Tencent's Hunyuan"
+      ],
+      "answer": 2,
+      "explain": "It replaces ChatGPT there.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "OpenAI flagship",
-      "value": "GPT-6.3 Astra (11 Dec)"
+      "value": "GPT-6.3 Astra"
     },
     {
-      "label": "Terminal-Bench 4.1",
-      "value": "GPT-6.3 67.3%, Fable 5.2 65.8%"
+      "label": "Gemini Helium price",
+      "value": "US$1.50 / US$7.50 per M tokens"
     },
     {
-      "label": "GPT-6.3 API price",
-      "value": "US$8 / US$40 per M tokens"
+      "label": "GPT-Live-1.2",
+      "value": "41 voices, 11 languages"
     },
     {
       "label": "Time Person of the Year",
       "value": "Dario Amodei"
     },
     {
-      "label": "Nvidia, 10 Dec",
-      "value": "-5.5%"
+      "label": "Anthropic science grants",
+      "value": "US$100m"
     }
   ]
 }

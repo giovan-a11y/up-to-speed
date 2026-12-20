@@ -1,77 +1,62 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "refreshed": [
-    "formula-1",
     "premier-league-football",
     "nba-basketball",
-    "tennis",
-    "golf",
-    "horse-racing",
     "crypto",
     "investing-and-stocks",
     "the-economy",
     "hong-kong-property",
+    "horse-racing",
+    "formula-1",
+    "golf",
+    "tennis",
     "ai",
     "smartphones-and-gadgets",
     "gaming",
     "films-and-tv-series",
-    "k-pop-and-canto-pop",
-    "art",
-    "cars",
-    "coffee",
-    "cycling",
-    "fashion-brands",
-    "fitness-and-running",
-    "hiking-in-hong-kong",
-    "hong-kong-restaurant-scene",
-    "japanese-food",
-    "luxury-handbags",
-    "sneakers",
-    "travel",
-    "watches",
-    "whisky",
-    "wine"
+    "k-pop-and-canto-pop"
   ],
   "highlights": [
     {
-      "slug": "horse-racing",
-      "topic": "Horse racing",
-      "headline": "Ka Ying Rising won a record third straight Hong Kong Sprint as local horses swept all four international Group 1s for the first time since 2018."
+      "slug": "films-and-tv-series",
+      "topic": "Films and TV series",
+      "headline": "Avengers: Doomsday opened to a record US$365 million in North America and US$975 million worldwide."
+    },
+    {
+      "slug": "formula-1",
+      "topic": "Formula 1",
+      "headline": "Fred Vasseur quit as Ferrari team principal with immediate effect, and CEO Benedetto Vigna is in charge for now."
     },
     {
       "slug": "investing-and-stocks",
       "topic": "Investing and stocks",
-      "headline": "The Fed hiked to 4.00-4.25% and the Dow lost 1,586 points in a day, leaving the S&P 500 down 3.2% for the week."
+      "headline": "Wall Street bounced back, with the Nasdaq up 5.5% and the S&P 500 up 3.3% on the week."
     },
     {
-      "slug": "hong-kong-property",
-      "topic": "Hong Kong property",
-      "headline": "HSBC raised its prime rate for the first time in three years, and blue-chip estate deals plunged 70% to just three over the weekend."
+      "slug": "the-economy",
+      "topic": "The economy",
+      "headline": "Japan raised rates to their highest since 1995, the ECB hiked again and Brent climbed back to about US$90."
     },
     {
       "slug": "premier-league-football",
       "topic": "Premier League football",
-      "headline": "Arsenal thrashed Bournemouth 4-1 to go six points clear after City and Chelsea drew 3-3."
+      "headline": "Arsenal edged Manchester United 3-2 to go six clear, leaving United bottom of the table."
     },
     {
-      "slug": "nba-basketball",
-      "topic": "NBA basketball",
-      "headline": "Boston beat the Spurs 94-84 to win the NBA Cup, with Jayson Tatum named MVP."
+      "slug": "hong-kong-property",
+      "topic": "Hong Kong property",
+      "headline": "Centaline forecast a 12% rise in home prices for 2027 as the CCL ticked up from a seven-month low."
     },
     {
       "slug": "ai",
       "topic": "AI",
-      "headline": "OpenAI launched GPT-6.3 Astra, and Time named Anthropic's Dario Amodei its Person of the Year."
+      "headline": "Anthropic said its next Opus model will refuse LLM pretraining work, and Apple Intelligence launched in China with Alibaba's Qwen."
     },
     {
       "slug": "gaming",
       "topic": "Gaming",
-      "headline": "GTA VI won Game of the Year at The Game Awards, and a new BioShock was revealed."
-    },
-    {
-      "slug": "art",
-      "topic": "Art",
-      "headline": "Van Gogh's Châtaigniers en fleurs sold for a record US$190.4 million in a US$2.4 billion New York auction week."
+      "headline": "GTA VI is estimated at 61.8 million copies and over US$5.4 billion in under a month."
     }
   ]
 }

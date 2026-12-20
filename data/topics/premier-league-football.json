@@ -1,10 +1,10 @@
 {
   "slug": "premier-league-football",
   "refresh": "weekly",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "topic": "Premier League football",
   "category": "Sports",
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "tagline": "Twenty clubs, 38 games each, and the most-watched league on the planet.",
   "why": "The Premier League is England's top football division and the most popular sports league in the world, watched in almost every country. In Hong Kong it's the default sports small talk: people stay up for 10pm, midnight and 3am kick-offs and support a club for life, often one they picked as a kid in the 1990s or 2000s. You don't need to know tactics. Knowing which club someone supports, how that club is doing, and a few big names gets you a long way.",
   "essentials": [
@@ -213,28 +213,28 @@
   ],
   "now": [
     {
-      "headline": "Arsenal end the drought",
-      "detail": "Arsenal beat Bournemouth 4-1 on 13 December to end their winless run. Kai Havertz and Martin Ødegaard scored penalties, Bruno Guimarães added a third and Ødegaard got his 50th Arsenal goal; James Hill scored for Bournemouth."
+      "headline": "Arsenal survive a United scare",
+      "detail": "Arsenal beat Manchester United 3-2 at the Emirates on 20 December. Christos Tzolis (his first Arsenal goal), Piero Hincapié and Kai Havertz scored, and Bruno Fernandes got both of United's."
     },
     {
-      "headline": "Six clear at the top",
-      "detail": "Arsenal have 34 points from 15 games, six ahead of Manchester City on 28. Brighton have 27, Liverpool 26 and Brentford 25."
+      "headline": "Six clear again",
+      "detail": "Arsenal have 37 points from 16 games, six ahead of Manchester City, who scraped past promoted Hull 2-1 on 19 December."
     },
     {
-      "headline": "Six goals at the Etihad",
-      "detail": "City and Chelsea drew 3-3 on 12 December. Chelsea led 3-2 through Rogers and Cole Palmer before Levi Colwill, who had opened the scoring, turned in an 84th-minute own goal."
+      "headline": "Gakpo sinks Spurs",
+      "detail": "Cody Gakpo scored twice as Liverpool beat Tottenham 2-1 to move to 29 points."
     },
     {
-      "headline": "Liverpool held, Newcastle rampant",
-      "detail": "Liverpool drew 0-0 with Leeds, Brentford won 2-0 at Fulham, and Newcastle were 3-0 up at Ipswich inside nine minutes, with two from Fernández-Pardo."
+      "headline": "Brighton up to third",
+      "detail": "Brighton thrashed Ipswich 4-0 to climb to third on 30 points, a point above Liverpool."
     },
     {
-      "headline": "United still in trouble",
-      "detail": "Manchester United are 19th on 11 points from 14 games, with Crystal Palace bottom on 8."
+      "headline": "Leeds and Newcastle roll on",
+      "detail": "Leeds beat Fulham 3-0 to sit fifth on 27 points, and Newcastle won 4-1 at Brentford."
     },
     {
-      "headline": "City's 115 charges verdict",
-      "detail": "Manchester City were found guilty of breaching financial rules between 2009 and 2018 and are appealing, with a points deduction possible."
+      "headline": "United rock bottom",
+      "detail": "Manchester United are 20th with 11 points from 16 games, a point behind Ipswich and Crystal Palace going into Christmas."
     }
   ],
   "local": [
@@ -430,66 +430,66 @@
       "explain": "One of the fiercest rivalries in England."
     },
     {
-      "q": "How far clear were Arsenal after beating Bournemouth on 13 December 2026?",
+      "q": "Who scored his first Arsenal goal in the 3-2 win over Manchester United on 20 December?",
       "options": [
-        "Two points",
-        "Four points",
-        "Six points",
-        "Nine points"
+        "Kai Havertz",
+        "Christos Tzolis",
+        "Piero Hincapié",
+        "Bukayo Saka"
+      ],
+      "answer": 1,
+      "explain": "Tzolis opened the scoring in the 7th minute.",
+      "current": true
+    },
+    {
+      "q": "Who scored twice as Liverpool beat Spurs 2-1?",
+      "options": [
+        "Mohamed Salah",
+        "Florian Wirtz",
+        "Cody Gakpo",
+        "Alexander Isak"
       ],
       "answer": 2,
-      "explain": "Arsenal moved to 34 points, six ahead of Manchester City.",
+      "explain": "Gakpo's double took Liverpool to 29 points.",
       "current": true
     },
     {
-      "q": "What was the score when Manchester City played Chelsea on 12 December 2026?",
+      "q": "Where are Manchester United in the table going into Christmas 2026?",
       "options": [
-        "3-3",
-        "1-0 to City",
-        "2-2",
-        "3-0 to Chelsea"
-      ],
-      "answer": 0,
-      "explain": "A wild 3-3, settled by a late Levi Colwill own goal.",
-      "current": true
-    },
-    {
-      "q": "Which Arsenal player scored twice against Bournemouth, including his 50th goal for the club?",
-      "options": [
-        "Bukayo Saka",
-        "Kai Havertz",
-        "Declan Rice",
-        "Martin Ødegaard"
+        "17th",
+        "18th",
+        "19th",
+        "20th"
       ],
       "answer": 3,
-      "explain": "The captain scored a penalty and a second goal for his 50th for Arsenal.",
+      "explain": "Bottom, with 11 points from 16 games.",
       "current": true
     }
   ],
   "numbers": [
     {
       "label": "Leaders",
-      "value": "Arsenal 34 pts (15 games)"
+      "value": "Arsenal 37 pts (16 games)"
     },
     {
       "label": "2nd",
-      "value": "Man City 28"
+      "value": "Man City 31"
     },
     {
       "label": "3rd",
-      "value": "Brighton 27"
+      "value": "Brighton 30"
     },
     {
       "label": "4th",
-      "value": "Liverpool 26"
+      "value": "Liverpool 29"
     },
     {
-      "label": "Man Utd",
-      "value": "19th, 11 pts"
+      "label": "Bottom",
+      "value": "Man Utd 11 pts"
     },
     {
-      "label": "Arsenal v Bournemouth",
-      "value": "4-1"
+      "label": "Arsenal v Man Utd",
+      "value": "3-2"
     }
   ],
   "deep": [

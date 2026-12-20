@@ -1,10 +1,10 @@
 {
   "slug": "smartphones-and-gadgets",
   "refresh": "weekly",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "topic": "Smartphones and gadgets",
   "category": "Tech",
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "tagline": "iPhone vs Android, folding phones, and the gadgets everyone's carrying.",
   "why": "Your phone is the device you use most, so phones and gadgets are an easy topic with almost anyone. People compare iPhones and Androids, cameras and batteries, and talk about new launches like foldables and AI features. In Hong Kong you'll see the latest iPhones alongside Chinese brands like Huawei and Xiaomi, so knowing the landscape helps.",
   "essentials": [
@@ -185,24 +185,20 @@
   ],
   "now": [
     {
-      "headline": "OnePlus 16 heads to India",
-      "detail": "The OnePlus 16, with a 9,000 mAh battery, a 200MP main camera and Snapdragon 8 Elite Extreme Gen 6, costs 5,999 yuan in China and is expected in India late this month or early next year."
+      "headline": "Apple Intelligence lands in China",
+      "detail": "iOS 27.3 brought Apple Intelligence to mainland China on 15 December, with Alibaba's Qwen in Siri, Writing Tools and Visual Intelligence, on iPhone 15 Pro and later. The next-gen Siri is withheld."
+    },
+    {
+      "headline": "Redmi Note 18 arrives",
+      "detail": "Xiaomi launches the Redmi Note 18 series in China on 22 December. The first China Note 18 Pro Max is tipped to have a battery of around 10,000 mAh and a back that turns pink and orange in sunlight."
     },
     {
       "headline": "Oppo Reno 17 goes global",
-      "detail": "Oppo's Reno 17 is expected globally on 23 December, with an 8,000 mAh battery and triple 50MP cameras; it costs 3,599 yuan in China."
+      "detail": "Oppo's Reno 17 series has its global launch on 23 December."
     },
     {
-      "headline": "Motorola's bright flagship",
-      "detail": "The Motorola Signature 27 launched in India on 9 December with a 12,000-nit screen, a 200MP periscope and a 7,000 mAh battery; it's tipped at ₹120,000-130,000."
-    },
-    {
-      "headline": "iQOO 16 rolls out",
-      "detail": "After its Malaysian launch on 8 December, the iQOO 16, with an 8,400 mAh battery and a 165Hz screen, is due in India mid-December."
-    },
-    {
-      "headline": "Samsung's big buy",
-      "detail": "Samsung agreed to buy Modexus for US$14.5 billion."
+      "headline": "India's January wave",
+      "detail": "The iQOO 16, iQOO 16s and Xiaomi 18 Pro launch in India on 7 January."
     },
     {
       "headline": "iPhone Duo folds in",
@@ -387,58 +383,58 @@
       "explain": "Based in Shenzhen."
     },
     {
-      "q": "How big is the OnePlus 16's battery?",
+      "q": "Which iOS update brought Apple Intelligence to mainland China?",
       "options": [
-        "5,000 mAh",
-        "7,000 mAh",
-        "9,000 mAh",
-        "12,000 mAh"
+        "iOS 27.1",
+        "iOS 27.2",
+        "iOS 27.3",
+        "iOS 28"
       ],
       "answer": 2,
-      "explain": "Huge silicon-carbon batteries are the big trend in Chinese flagships.",
+      "explain": "Launched on 15 December 2026.",
       "current": true
     },
     {
-      "q": "When is the Oppo Reno 17 expected to launch globally?",
+      "q": "What is the Redmi Note 18 Pro Max's back panel trick?",
       "options": [
-        "8 December",
-        "23 December",
-        "Late January",
-        "March"
+        "It glows in the dark",
+        "It changes colour in sunlight",
+        "It's an e-ink screen",
+        "It's transparent"
       ],
       "answer": 1,
-      "explain": "It's already on sale in China at 3,599 yuan.",
+      "explain": "Photochromic: pink and orange outdoors, white indoors.",
       "current": true
     },
     {
-      "q": "Which company did Samsung agree to buy for US$14.5 billion in December 2026?",
+      "q": "When does the Oppo Reno 17 series launch globally?",
       "options": [
-        "Modexus",
-        "Harman",
-        "Nothing",
-        "Arm"
+        "23 December",
+        "1 January",
+        "7 January",
+        "15 December"
       ],
       "answer": 0,
-      "explain": "One of the biggest tech deals of the month.",
+      "explain": "Ahead of a later India launch.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "OnePlus 16 (China)",
-      "value": "5,999 yuan"
-    },
-    {
-      "label": "OnePlus 16 battery",
-      "value": "9,000 mAh"
+      "label": "Redmi Note 18 (China)",
+      "value": "22 Dec"
     },
     {
       "label": "Oppo Reno 17 global",
-      "value": "expected 23 Dec"
+      "value": "23 Dec"
     },
     {
-      "label": "Motorola Signature 27",
-      "value": "7,000 mAh, 12,000 nits"
+      "label": "Note 18 Pro Max battery",
+      "value": "~10,000 mAh (tipped)"
+    },
+    {
+      "label": "Xiaomi 18 Pro in India",
+      "value": "7 Jan"
     },
     {
       "label": "iPhone Duo",

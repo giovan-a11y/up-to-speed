@@ -1,10 +1,10 @@
 {
   "slug": "nba-basketball",
   "refresh": "weekly",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "topic": "NBA basketball",
   "category": "Sports",
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "tagline": "Thirty teams, 82 games, and the most talked-about athletes on social media.",
   "why": "The NBA is the world's top basketball league and probably the most global American sport, hugely popular across Asia. Its stars are celebrities on and off the court, and fans argue endlessly about who's the greatest, which trades make sense, and whether the league is better than it used to be. You can follow it casually through highlights, which come out during Hong Kong mornings.",
   "essentials": [
@@ -205,28 +205,28 @@
   ],
   "now": [
     {
+      "headline": "Spurs still set the pace",
+      "detail": "San Antonio have the NBA's best record at 23-6, even after a 111-107 loss to Chicago in which Victor Wembanyama missed two late free throws."
+    },
+    {
+      "headline": "Lakers on a roll",
+      "detail": "The Lakers won 114-106 in Denver on 19 December to go 22-6, second in the West and 12-3 on the road."
+    },
+    {
+      "headline": "Celtics top the East",
+      "detail": "Fresh from winning the NBA Cup, Boston lead the East at 20-8, a game ahead of Philadelphia (19-9)."
+    },
+    {
+      "headline": "Heat and Hawks climb",
+      "detail": "Miami (18-9) and Atlanta (16-10) round out the East's top four, with Houston (21-7) and Minnesota (20-9) chasing in the West."
+    },
+    {
+      "headline": "Champs stuck in the middle",
+      "detail": "The reigning champion Knicks are only 15-13, seventh in the East."
+    },
+    {
       "headline": "Celtics win the NBA Cup",
       "detail": "Boston beat San Antonio 94-84 in the final in Indianapolis on 11 December. Jayson Tatum was named MVP after 14 points, 18 rebounds and 7 assists, and Paul George led Boston with 22."
-    },
-    {
-      "headline": "Spurs lose another Cup final",
-      "detail": "San Antonio have now lost back-to-back Cup finals, after falling to the Knicks last year."
-    },
-    {
-      "headline": "How they got there",
-      "detail": "In the semi-finals on 8 December, Boston beat Atlanta 111-97 behind 33 from Tatum, and the Spurs beat an injury-hit Memphis 109-91."
-    },
-    {
-      "headline": "Spurs still top the league",
-      "detail": "The Cup final doesn't count in the standings, and San Antonio lead the league at 20-5, ahead of Houston (19-5) and the Lakers (18-6)."
-    },
-    {
-      "headline": "Sixers lead the East",
-      "detail": "Philadelphia are top of the East at 18-8, with Boston and Miami both 16-8."
-    },
-    {
-      "headline": "Knicks are champs",
-      "detail": "New York won the 2026 title over the Spurs in June, their first since 1973."
     }
   ],
   "local": [
@@ -408,66 +408,66 @@
       "explain": "First to four wins."
     },
     {
-      "q": "Who won the 2026 NBA Cup?",
-      "options": [
-        "San Antonio Spurs",
-        "Boston Celtics",
-        "Atlanta Hawks",
-        "Memphis Grizzlies"
-      ],
-      "answer": 1,
-      "explain": "Boston beat the Spurs 94-84 in the final.",
-      "current": true
-    },
-    {
-      "q": "Who was named MVP of the 2026 NBA Cup?",
+      "q": "Who missed two late free throws as the Spurs lost 111-107 to the Bulls?",
       "options": [
         "Victor Wembanyama",
-        "Paul George",
-        "Jayson Tatum",
-        "Jaylen Brown"
+        "De'Aaron Fox",
+        "Stephon Castle",
+        "Dylan Harper"
       ],
-      "answer": 2,
-      "explain": "Tatum had 33 in the semi and 14 points, 18 rebounds and 7 assists in the final.",
+      "answer": 0,
+      "explain": "A rare off night at the line for the league leaders' star.",
       "current": true
     },
     {
-      "q": "Where was the 2026 NBA Cup final played?",
+      "q": "Which team led the Eastern Conference on 19 December 2026?",
       "options": [
-        "T-Mobile Arena, Las Vegas",
-        "Madison Square Garden",
-        "Chase Center",
-        "Hinkle Fieldhouse, Indianapolis"
+        "Philadelphia 76ers",
+        "Miami Heat",
+        "Boston Celtics",
+        "New York Knicks"
+      ],
+      "answer": 2,
+      "explain": "Boston were 20-8, a game clear of the 76ers.",
+      "current": true
+    },
+    {
+      "q": "Who did the Lakers beat 114-106 on the road on 19 December?",
+      "options": [
+        "Phoenix Suns",
+        "Golden State Warriors",
+        "LA Clippers",
+        "Denver Nuggets"
       ],
       "answer": 3,
-      "explain": "The final moved to Indiana's historic Hinkle Fieldhouse.",
+      "explain": "It took them to 22-6.",
       "current": true
     }
   ],
   "numbers": [
     {
-      "label": "NBA Cup champions",
-      "value": "Boston Celtics"
-    },
-    {
-      "label": "Cup MVP",
-      "value": "Jayson Tatum"
-    },
-    {
       "label": "Spurs",
-      "value": "20-5 (best record)"
+      "value": "23-6 (best record)"
+    },
+    {
+      "label": "Lakers",
+      "value": "22-6"
     },
     {
       "label": "Rockets",
-      "value": "19-5"
+      "value": "21-7"
+    },
+    {
+      "label": "Celtics",
+      "value": "20-8 (top of East)"
     },
     {
       "label": "76ers",
-      "value": "18-8 (top of East)"
+      "value": "19-9"
     },
     {
-      "label": "Reigning champs",
-      "value": "New York Knicks"
+      "label": "Knicks",
+      "value": "15-13 (7th in East)"
     }
   ]
 }
